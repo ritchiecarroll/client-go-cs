@@ -6,6 +6,23 @@
 [go2cs](https://github.com/ritchiecarroll/go2cs), together with the two modules its API is made of, `k8s.io/api` and
 `k8s.io/apimachinery`.
 
+This is C#, written by hand, over the converted library: creating two Pods and listing one by label, from
+[demo/csharp/Program.cs](demo/csharp/Program.cs). No Kubernetes cluster was used: the client is the fake clientset.
+
+```csharp
+var client = fake.NewClientset();
+var pods = client.CoreV1().Pods("default");
+
+foreach (var p in new[] { Pod("front", "shop"), Pod("back", "stock") })
+{
+    var (created, createError) = pods.Create(ctx, p, new metav1.CreateOptions());
+    Check("create", createError);
+    Console.Write($"created {created.Value.Name}\n");
+}
+
+(var list, err) = pods.List(ctx, new metav1.ListOptions(LabelSelector: "app=shop"));
+```
+
 > [!IMPORTANT]
 > **This is a work in progress, and a proof of what go2cs can do, i.e., produce operational .NET code transpiled from Go
 > source, here the client library that Kubernetes itself is built on: a C# API generated from the Go code, not from an
@@ -40,26 +57,37 @@ The collision: the Go directory `discovery/cached` holds `package memory`, a dep
 same bytes: a fake clientset, a watch, two Pods, a list by label, an update, the three events, a not-found error, and a
 round trip through JSON and through protobuf.
 
-```csharp
-var client = fake.NewClientset();
-var pods = client.CoreV1().Pods("default");
+## What calling it from C# looks like today
 
-var (watcher, err) = pods.Watch(ctx, new metav1.ListOptions());
-(var list, err) = pods.List(ctx, new metav1.ListOptions(LabelSelector: "app=shop"));
+The C# API is the Go API, and some of Go shows through.
+
+**Methods are extension methods.** Each parent namespace needs its own `using`; without this one the compiler reports
+that the clientset has no `CoreV1`:
+
+```csharp
+using go.k8s.io.client_go.kubernetes;
 ```
 
-### What is awkward to call from C#
+**Pointers are `ж<T>`.** `Ꮡ(value)` is the address of a value and `.Value` reads through a pointer. Neither `ж` nor `Ꮡ`
+is on a common keyboard.
 
-The C# API is the Go API, and some of Go shows through:
+```csharp
+var back = Ꮡ(new corev1.Pod());
+```
 
-1. **Methods are extension methods.** C# sees one only when its namespace is imported, so each parent namespace needs its
-   own `using`. Without `using go.k8s.io.client_go.kubernetes;` the compiler reports that the clientset has no `CoreV1`.
-2. **Pointers are `ж<T>`.** The address of a value is `Ꮡ(value)` and reading through a pointer is `.Value`. Neither name
-   can be typed on a common keyboard.
-3. **Interfaces are not implicit.** Where Go passes a `*Pod` as a `runtime.Object`, C# must convert it. The demo does so
-   with a one-line helper, `As<T>`.
-4. **Go's own types.** Strings are `@string`, slices `slice<T>`, maps `map<K, V>`, `nil` is `default!`, receiving from a
-   channel is `ᐸꟷ(channel)`, and a function with several results returns a tuple.
+**Interfaces are not implicit.** Where Go passes a `*Pod` as a `runtime.Object`, C# converts it. `As<T>` is a one-line
+helper in the demo.
+
+```csharp
+Check("encode", codec.Encode(As<runtime.Object>(original), As<io.Writer>(text)));
+```
+
+**Go's own types.** Strings are `@string`, `nil` is `default!`, several results are a tuple, and receiving from a channel
+is `ᐸꟷ`:
+
+```csharp
+var ev = ᐸꟷ(watcher.ResultChan());
+```
 
 ## What is converted
 
@@ -69,8 +97,8 @@ rest of `pkg/` is what they need. [all/main.go](all/main.go) is the program the 
 importable, non-internal package of the three modules. The program's own converted form is not included, for the
 collision above.
 
-The Go code converted is 3,952 non-test files, 36.5 MB, from 55 modules. `github.com/google/uuid` is not converted here:
-go2cs references it as the package `nugetgo.github.com.google.uuid`. The checkout is about 320 MB, about 220 MB of it
+The Go code behind it is 3,952 non-test files, 36.5 MB, from 55 modules. One of them, `github.com/google/uuid`, is not
+converted here: go2cs references it as the package `nugetgo.github.com.google.uuid`. The checkout is about 320 MB, about 220 MB of it
 one icon that the converter writes beside every library (git stores it once).
 
 > [!NOTE]
@@ -81,8 +109,8 @@ The tree is converted for linux/amd64.
 
 ## Reproduce
 
-Requirements: Go 1.26.12, the .NET 10 SDK, and, to convert again, the go2cs tool 1.26.12.1 (`dotnet tool install -g
-go2cs --version 1.26.12.1`). No clone of go2cs is needed.
+Requirements: Go 1.26.12, the .NET 10 SDK, and, to convert again, the go2cs tool 1.26.12.1
+(`dotnet tool install -g go2cs --version 1.26.12.1`). No clone of go2cs is needed.
 
 ```
 # the native oracle
@@ -91,18 +119,18 @@ go run .
 
 # the C# demo, over the converted tree
 cd ../csharp
-dotnet build demo.csproj -c Release -p:CustomAfterMicrosoftCommonTargets=$PWD/../no-library-copies.targets -p:CopyDebugSymbolFilesFromPackages=false
+dotnet build demo.csproj -c Release
 dotnet ../../.artifacts/bin/<...>/Release/net10.0/demo.dll
 ```
 
-> [!WARNING]
-> The demo needs 422 of the 686 libraries, and a full build takes time and disk. A plain `dotnet build` copies each
-> project's references into that project's folder: a plain build of the whole tree reached 12 GB at 192 projects and was
-> stopped there. [no-library-copies.targets](demo/no-library-copies.targets) turns those copies off; with it (and package
-> debug symbols off), the build of all the libraries took about 43 minutes on 4 cores with `-m:2`, and its output was
-> under 5 GB. The demo's own output folder is about 500 MB.
+**It is not a small build.** The demo needs 422 of the 686 converted libraries, and the `uuid` package. Measured on
+linux/amd64 with 4 cores (`-m:2`), from a fresh copy of this tree and an empty package cache: the build took 33 minutes,
+the build folders took 3.3 GB, and the demo's own output folder is 504 MB. The demo's project applies
+[no-library-copies.targets](demo/no-library-copies.targets) to the libraries it references, and leaves out the packages'
+debug symbols, so a plain `dotnet build` is enough. Without that file, each library copies its references into its own
+folder: a plain build of the whole tree had reached 12 GB at 192 projects when it was stopped.
 
-To convert the tree again, run go2cs from inside [all/](all/) with an empty output folder, then build as above:
+To convert the tree again, run go2cs from inside [all/](all/) with an empty output folder:
 
 ```
 cd all
