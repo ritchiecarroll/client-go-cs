@@ -1,5 +1,7 @@
 <Project>
-  <!-- Saves disk: a library project does not copy its references beside its own dll. The program still gets them. -->
+  <!-- Saves disk: a library project does not copy its references beside its own dll. The program still gets them.
+       Not for a project that sets DisableTransitiveProjectReferences, as go2cs's test projects do: it then misses
+       indirect libraries at run time. -->
   <Target Name="NoCopiesForLibraries" BeforeTargets="_CopyFilesMarkedCopyLocal" Condition="'$(OutputType)'=='Library'">
     <ItemGroup>
       <ReferenceCopyLocalPaths Remove="@(ReferenceCopyLocalPaths)" />

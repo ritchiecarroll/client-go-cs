@@ -36,7 +36,8 @@ foreach (var p in new[] { Pod("front", "shop"), Pod("back", "stock") })
 
 The status below is measured, and it changes as the work moves. It is stated as it is today, failures included. All
 readings are linux/amd64, 2026-12-26 and 27, with the go2cs 1.26.12.1 tool and packages from nuget.org, Go 1.26.12, the
-.NET 10 SDK and client-go, api and apimachinery v0.37.0. No Kubernetes cluster was used.
+.NET 10 SDK and client-go, api and apimachinery v0.37.0. The tests also use go2cs's source, see [TESTS.md](TESTS.md). No
+Kubernetes cluster was used.
 
 | Stage | Reading |
 |---|---|
@@ -44,7 +45,7 @@ readings are linux/amd64, 2026-12-26 and 27, with the go2cs 1.26.12.1 tool and p
 | C# build of the 686 libraries | **builds**, 0 errors |
 | C# build of the program that imports them all | **fails**, one name collision, see below |
 | [The demo](demo/), written by hand in C# | output **byte-identical** to the same program in Go |
-| [The modules' own tests](TESTS.md) | not yet run |
+| [The modules' own tests](TESTS.md) | `k8s.io/api`: all 2,477 results match `go test`; apimachinery and client-go not yet run |
 | windows and darwin | not measured |
 
 The collision: the Go directory `discovery/cached` holds `package memory`, a deprecated forwarder, and has a child package
