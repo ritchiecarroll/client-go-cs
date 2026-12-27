@@ -1,10 +1,33 @@
 # client-go-cs
 
-[![converted by go2cs](https://cdn.jsdelivr.net/gh/ritchiecarroll/go2cs@master/docs/images/go2cs-badge.svg)](https://go2cs.net)
+[![converted by go2cs](https://cdn.jsdelivr.net/gh/ritchiecarroll/go2cs@master/docs/images/go2cs-badge.svg)](https://go2cs.net) [![Tests](https://img.shields.io/badge/Tests-15,940_of_16,062_match-brightgreen?logo=go)](TESTS.md) [![C# Source](https://img.shields.io/badge/C%23_Source-@master-512BD4?logo=dotnet)](https://github.com/ritchiecarroll/client-go-cs)
+[![Go module](https://img.shields.io/badge/Go_module-@v0.37.0-00ADD8?logo=go)](https://pkg.go.dev/k8s.io/client-go@v0.37.0) [![go2cs](https://img.shields.io/badge/go2cs-@1.26.12.1-512BD4?logo=dotnet)](https://github.com/ritchiecarroll/go2cs/tree/nuget-1.26.12.1)
 
 [k8s.io/client-go](https://pkg.go.dev/k8s.io/client-go), the Go client library for Kubernetes, converted to C# by
 [go2cs](https://github.com/ritchiecarroll/go2cs), together with the two modules its API is made of, `k8s.io/api` and
 `k8s.io/apimachinery`.
+
+> [!IMPORTANT]
+> **This is a work in progress, and a proof of what go2cs can do, i.e., produce operational .NET code transpiled from Go
+> source, here the client library that Kubernetes itself is built on: a C# API generated from the Go code, not from an
+> OpenAPI description. The code in this repository is _not_ intended to replace any existing Kubernetes client for
+> .NET.** To work with Kubernetes in .NET, use the official
+> [KubernetesClient](https://github.com/kubernetes-client/csharp). This repository is not affiliated with or endorsed by
+> the Kubernetes project, the Cloud Native Computing Foundation or The Linux Foundation. Kubernetes is a registered
+> trademark of The Linux Foundation; its name is used here only to say what was converted.
+
+## Install
+
+There is no NuGet package. The converted C# is in this repository, and needs the .NET 10 SDK:
+
+```
+git clone https://github.com/ritchiecarroll/client-go-cs
+cd client-go-cs
+```
+
+The checkout is about 320 MB, and the demo is not a small build: see the next section.
+
+## Example
 
 This is C#, written by hand, over the converted library: creating two Pods and listing one by label, from
 [demo/csharp/Program.cs](demo/csharp/Program.cs). No Kubernetes cluster was used: the client is the fake clientset.
@@ -23,16 +46,29 @@ foreach (var p in new[] { Pod("front", "shop"), Pod("back", "stock") })
 (var list, err) = pods.List(ctx, new metav1.ListOptions(LabelSelector: "app=shop"));
 ```
 
-> [!IMPORTANT]
-> **This is a work in progress, and a proof of what go2cs can do, i.e., produce operational .NET code transpiled from Go
-> source, here the client library that Kubernetes itself is built on: a C# API generated from the Go code, not from an
-> OpenAPI description. The code in this repository is _not_ intended to replace any existing Kubernetes client for
-> .NET.** To work with Kubernetes in .NET, use the official
-> [KubernetesClient](https://github.com/kubernetes-client/csharp). This repository is not affiliated with or endorsed by
-> the Kubernetes project, the Cloud Native Computing Foundation or The Linux Foundation. Kubernetes is a registered
-> trademark of The Linux Foundation; its name is used here only to say what was converted.
+[demo/go/main.go](demo/go/main.go) and [demo/csharp/Program.cs](demo/csharp/Program.cs) do the same work and print the
+same bytes: a fake clientset, a watch, two Pods, a list by label, an update, the three events, a not-found error, and a
+round trip through JSON and through protobuf.
 
-## Status
+```
+# the native oracle
+cd demo/go
+go run .
+
+# the C# demo, over the converted tree
+cd ../csharp
+dotnet build demo.csproj -c Release
+dotnet ../../.artifacts/bin/<...>/Release/net10.0/demo.dll
+```
+
+**It is not a small build.** The demo needs 422 of the 686 converted libraries, and the `uuid` package. Measured on
+linux/amd64 on 2026-12-26 and 27 with 4 cores (`-m:2`), from a fresh copy of this tree and an empty package cache: the
+build took 33 minutes, the build folders took 3.3 GB, and the demo's own output folder is 504 MB. The demo's project
+applies [no-library-copies.targets](demo/no-library-copies.targets) to the libraries it references, and leaves out the
+packages' debug symbols, so a plain `dotnet build` is enough. Without that file, each library copies its references
+into its own folder: a plain build of the whole tree had reached 12 GB at 192 projects when it was stopped.
+
+## What was tested
 
 The status below is measured, and it changes as the work moves. It is stated as it is today, failures included. All
 readings are linux/amd64, 2026-12-26 and 27, with the go2cs 1.26.12.1 tool and packages from nuget.org, Go 1.26.12, the
@@ -48,17 +84,31 @@ Kubernetes cluster was used.
 | [The modules' own tests](TESTS.md) | `api`: all 2,477 results match `go test`; `apimachinery`: 11,570 of 11,675 match, the rest are listed; `client-go`: 1,893 of 1,910 match, the rest are listed |
 | windows and darwin | not measured |
 
-The collision: the Go directory `discovery/cached` holds `package memory`, a deprecated forwarder, and has a child package
+## Versions
+
+| | |
+|:--|:--|
+| Go modules | `k8s.io/client-go`, `k8s.io/api` and `k8s.io/apimachinery`, v0.37.0 |
+| go2cs | 1.26.12.1 |
+| Go standard library | Go 1.26.12 |
+
+## Differences and limits
+
+- No Kubernetes cluster was used: the demo works with the fake clientset. Windows and macOS have not been measured.
+- The Go standard library in it is that of Go 1.26.12, without the security fixes that Go released later.
+- Converted code is usually slower than Go ([why](https://go2cs.net/FAQ.html#is-converted-code-slower-than-go)). The
+  speed of this conversion has not been measured.
+
+[Consuming converted Go from C#](https://go2cs.net/ConsumingGoFromCSharp.html) shows how each part of Go looks in C#,
+and [Limitations](https://go2cs.net/Limitations.html) has the differences in general.
+
+### Two packages with one name
+
+The Go directory `discovery/cached` holds `package memory`, a deprecated forwarder, and has a child package
 `memory`. go2cs gives both the C# name `memory_package` in one namespace, so a program that imports both does not build
 (error CS0433). The libraries themselves build, and the demo imports neither.
 
-## The demo
-
-[demo/go/main.go](demo/go/main.go) and [demo/csharp/Program.cs](demo/csharp/Program.cs) do the same work and print the
-same bytes: a fake clientset, a watch, two Pods, a list by label, an update, the three events, a not-found error, and a
-round trip through JSON and through protobuf.
-
-## What calling it from C# looks like today
+### What calling it from C# looks like today
 
 The C# API is the Go API, and some of Go shows through.
 
@@ -108,28 +158,10 @@ one icon that the converter writes beside every library (git stores it once).
 
 The tree is converted for linux/amd64.
 
-## Reproduce
+## Convert it yourself
 
 Requirements: Go 1.26.12, the .NET 10 SDK, and, to convert again, the go2cs tool 1.26.12.1
 (`dotnet tool install -g go2cs --version 1.26.12.1`). No clone of go2cs is needed.
-
-```
-# the native oracle
-cd demo/go
-go run .
-
-# the C# demo, over the converted tree
-cd ../csharp
-dotnet build demo.csproj -c Release
-dotnet ../../.artifacts/bin/<...>/Release/net10.0/demo.dll
-```
-
-**It is not a small build.** The demo needs 422 of the 686 converted libraries, and the `uuid` package. Measured on
-linux/amd64 with 4 cores (`-m:2`), from a fresh copy of this tree and an empty package cache: the build took 33 minutes,
-the build folders took 3.3 GB, and the demo's own output folder is 504 MB. The demo's project applies
-[no-library-copies.targets](demo/no-library-copies.targets) to the libraries it references, and leaves out the packages'
-debug symbols, so a plain `dotnet build` is enough. Without that file, each library copies its references into its own
-folder: a plain build of the whole tree had reached 12 GB at 192 projects when it was stopped.
 
 To convert the tree again, run go2cs from inside [all/](all/) with an empty output folder:
 
@@ -138,8 +170,10 @@ cd all
 go2cs -recurse=nuget . <out>
 ```
 
-## Licenses
+## License and thanks
 
 The converted code is a derivative of the Go modules it comes from. [NOTICE.md](NOTICE.md) lists each module, its license
 and where its notices are kept; the texts are in [LICENSES/](LICENSES/). This repository's own files are under the Apache
 License 2.0 in [LICENSE](LICENSE).
+
+client-go, api and apimachinery are the work of The Kubernetes Authors. Thank you.
