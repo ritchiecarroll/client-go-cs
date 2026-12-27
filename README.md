@@ -45,7 +45,7 @@ Kubernetes cluster was used.
 | C# build of the 686 libraries | **builds**, 0 errors |
 | C# build of the program that imports them all | **fails**, one name collision, see below |
 | [The demo](demo/), written by hand in C# | output **byte-identical** to the same program in Go |
-| [The modules' own tests](TESTS.md) | `api`: all 2,477 results match `go test`; `apimachinery`: 11,570 of 11,675 match, the rest are listed; `client-go`: not yet run |
+| [The modules' own tests](TESTS.md) | `api`: all 2,477 results match `go test`; `apimachinery`: 11,570 of 11,675 match, the rest are listed; `client-go`: 1,893 of 1,910 match, the rest are listed |
 | windows and darwin | not measured |
 
 The collision: the Go directory `discovery/cached` holds `package memory`, a deprecated forwarder, and has a child package
