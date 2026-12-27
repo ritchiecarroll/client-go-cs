@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../internal/third_party/forked/golang/golang-lru/k8s.io.utils.internal.third_party.forked.golang.golang-lru.csproj" />
+    <Project Path="k8s.io.utils.lru.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

@@ -1,0 +1,142 @@
+/*
+Copyright The Kubernetes Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+*/
+
+namespace go.k8s.io.client_go.applyconfigurations.admissionregistration;
+
+using admissionregistrationv1 = global::go.k8s.io.api.admissionregistration.v1_package;
+using metav1 = global::go.k8s.io.client_go.applyconfigurations.meta.v1_package;
+using ꓸꓸꓸstring = variadic<@string>;
+using ꓸꓸꓸжMatchConditionApplyConfiguration = variadic<ж<v1_package.MatchConditionApplyConfiguration>>;
+using ꓸꓸꓸжRuleWithOperationsApplyConfiguration = variadic<ж<v1_package.RuleWithOperationsApplyConfiguration>>;
+
+partial class v1_package {
+
+partial struct ValidatingWebhookApplyConfiguration {
+    public ж<@string> Name; /*`json:"name,omitempty"`*/
+    public ж<WebhookClientConfigApplyConfiguration> ClientConfig; /*`json:"clientConfig,omitempty"`*/
+    public slice<RuleWithOperationsApplyConfiguration> Rules; /*`json:"rules,omitempty"`*/
+    public ж<admissionregistrationv1.FailurePolicyType> FailurePolicy; /*`json:"failurePolicy,omitempty"`*/
+    public ж<admissionregistrationv1.MatchPolicyType> MatchPolicy; /*`json:"matchPolicy,omitempty"`*/
+    public ж<metav1.LabelSelectorApplyConfiguration> NamespaceSelector; /*`json:"namespaceSelector,omitempty"`*/
+    public ж<metav1.LabelSelectorApplyConfiguration> ObjectSelector; /*`json:"objectSelector,omitempty"`*/
+    public ж<admissionregistrationv1.SideEffectClass> SideEffects; /*`json:"sideEffects,omitempty"`*/
+    public ж<int32> TimeoutSeconds; /*`json:"timeoutSeconds,omitempty"`*/
+    public slice<@string> AdmissionReviewVersions; /*`json:"admissionReviewVersions,omitempty"`*/
+    public slice<MatchConditionApplyConfiguration> MatchConditions; /*`json:"matchConditions,omitempty"`*/
+}
+
+public static ж<ValidatingWebhookApplyConfiguration> ValidatingWebhook() {
+    return Ꮡ(new ValidatingWebhookApplyConfiguration());
+}
+
+internal static ж<ValidatingWebhookApplyConfiguration> WithName⁔(/*this*/ ж<ValidatingWebhookApplyConfiguration> Ꮡb, @string valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.Name = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<ValidatingWebhookApplyConfiguration> WithClientConfig⁔(/*this*/ ж<ValidatingWebhookApplyConfiguration> Ꮡb, ж<WebhookClientConfigApplyConfiguration> value) {
+    ref var b = ref Ꮡb.DerefOrNull();
+
+    b.ClientConfig = value;
+    return Ꮡb;
+}
+
+internal static ж<ValidatingWebhookApplyConfiguration> WithRules⁔(/*this*/ ж<ValidatingWebhookApplyConfiguration> Ꮡb, params ꓸꓸꓸжRuleWithOperationsApplyConfiguration valuesʗp) {
+    var values = valuesʗp.sslice();
+    ref var b = ref Ꮡb.DerefOrNull();
+
+    foreach (var i in range(len(values))) {
+        if (values[i] == nil) {
+            throw panic("nil value passed to WithRules");
+        }
+        b.Rules = append(b.Rules, values[i].Value);
+    }
+    return Ꮡb;
+}
+
+internal static ж<ValidatingWebhookApplyConfiguration> WithFailurePolicy⁔(/*this*/ ж<ValidatingWebhookApplyConfiguration> Ꮡb, admissionregistrationv1.FailurePolicyType valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.FailurePolicy = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<ValidatingWebhookApplyConfiguration> WithMatchPolicy⁔(/*this*/ ж<ValidatingWebhookApplyConfiguration> Ꮡb, admissionregistrationv1.MatchPolicyType valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.MatchPolicy = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<ValidatingWebhookApplyConfiguration> WithNamespaceSelector⁔(/*this*/ ж<ValidatingWebhookApplyConfiguration> Ꮡb, ж<metav1.LabelSelectorApplyConfiguration> value) {
+    ref var b = ref Ꮡb.DerefOrNull();
+
+    b.NamespaceSelector = value;
+    return Ꮡb;
+}
+
+internal static ж<ValidatingWebhookApplyConfiguration> WithObjectSelector⁔(/*this*/ ж<ValidatingWebhookApplyConfiguration> Ꮡb, ж<metav1.LabelSelectorApplyConfiguration> value) {
+    ref var b = ref Ꮡb.DerefOrNull();
+
+    b.ObjectSelector = value;
+    return Ꮡb;
+}
+
+internal static ж<ValidatingWebhookApplyConfiguration> WithSideEffects⁔(/*this*/ ж<ValidatingWebhookApplyConfiguration> Ꮡb, admissionregistrationv1.SideEffectClass valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.SideEffects = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<ValidatingWebhookApplyConfiguration> WithTimeoutSeconds⁔(/*this*/ ж<ValidatingWebhookApplyConfiguration> Ꮡb, int32 valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.TimeoutSeconds = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<ValidatingWebhookApplyConfiguration> WithAdmissionReviewVersions⁔(/*this*/ ж<ValidatingWebhookApplyConfiguration> Ꮡb, params ꓸꓸꓸstring valuesʗp) {
+    var values = valuesʗp.sslice();
+    ref var b = ref Ꮡb.DerefOrNull();
+
+    foreach (var i in range(len(values))) {
+        b.AdmissionReviewVersions = append(b.AdmissionReviewVersions, values[i]);
+    }
+    return Ꮡb;
+}
+
+internal static ж<ValidatingWebhookApplyConfiguration> WithMatchConditions⁔(/*this*/ ж<ValidatingWebhookApplyConfiguration> Ꮡb, params ꓸꓸꓸжMatchConditionApplyConfiguration valuesʗp) {
+    var values = valuesʗp.sslice();
+    ref var b = ref Ꮡb.DerefOrNull();
+
+    foreach (var i in range(len(values))) {
+        if (values[i] == nil) {
+            throw panic("nil value passed to WithMatchConditions");
+        }
+        b.MatchConditions = append(b.MatchConditions, values[i].Value);
+    }
+    return Ꮡb;
+}
+
+} // end v1_package

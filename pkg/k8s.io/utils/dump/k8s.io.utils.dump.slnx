@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../../github.com/davecgh/go-spew/spew/github.com.davecgh.go-spew.spew.csproj" />
+    <Project Path="k8s.io.utils.dump.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

@@ -1,0 +1,17 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../../github.com/go-logr/logr/github.com.go-logr.logr.csproj" />
+    <Project Path="internal/buffer/k8s.io.klog.v2.internal.buffer.csproj" />
+    <Project Path="internal/clock/k8s.io.klog.v2.internal.clock.csproj" />
+    <Project Path="internal/dbg/k8s.io.klog.v2.internal.dbg.csproj" />
+    <Project Path="internal/serialize/k8s.io.klog.v2.internal.serialize.csproj" />
+    <Project Path="internal/severity/k8s.io.klog.v2.internal.severity.csproj" />
+    <Project Path="internal/sloghandler/k8s.io.klog.v2.internal.sloghandler.csproj" />
+    <Project Path="k8s.io.klog.v2.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

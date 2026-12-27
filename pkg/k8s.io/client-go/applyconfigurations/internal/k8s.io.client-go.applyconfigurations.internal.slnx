@@ -1,0 +1,18 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../../../github.com/json-iterator/go/github.com.json-iterator.go.csproj" />
+    <Project Path="../../../../github.com/modern-go/concurrent/github.com.modern-go.concurrent.csproj" />
+    <Project Path="../../../../github.com/modern-go/reflect2/github.com.modern-go.reflect2.csproj" />
+    <Project Path="../../../../go.yaml.in/yaml/v2/go.yaml.in.yaml.v2.csproj" />
+    <Project Path="../../../../sigs.k8s.io/structured-merge-diff/v6/fieldpath/sigs.k8s.io.structured-merge-diff.v6.fieldpath.csproj" />
+    <Project Path="../../../../sigs.k8s.io/structured-merge-diff/v6/schema/sigs.k8s.io.structured-merge-diff.v6.schema.csproj" />
+    <Project Path="../../../../sigs.k8s.io/structured-merge-diff/v6/typed/sigs.k8s.io.structured-merge-diff.v6.typed.csproj" />
+    <Project Path="../../../../sigs.k8s.io/structured-merge-diff/v6/value/sigs.k8s.io.structured-merge-diff.v6.value.csproj" />
+    <Project Path="k8s.io.client-go.applyconfigurations.internal.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

@@ -1,0 +1,8 @@
+<Project>
+  <!-- Saves disk: a library project does not copy its references beside its own dll. The program still gets them. -->
+  <Target Name="NoCopiesForLibraries" BeforeTargets="_CopyFilesMarkedCopyLocal" Condition="'$(OutputType)'=='Library'">
+    <ItemGroup>
+      <ReferenceCopyLocalPaths Remove="@(ReferenceCopyLocalPaths)" />
+    </ItemGroup>
+  </Target>
+</Project>

@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="github.com.moby.spdystream.csproj" DefaultStartup="true" />
+    <Project Path="spdy/github.com.moby.spdystream.spdy.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,31 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../../../../github.com/go-logr/logr/github.com.go-logr.logr.csproj" />
+    <Project Path="../../../../../golang.org/x/net/http/httpguts/golang.org.x.net.http.httpguts.csproj" />
+    <Project Path="../../../../../golang.org/x/net/http2/golang.org.x.net.http2.csproj" />
+    <Project Path="../../../../../golang.org/x/net/http2/hpack/golang.org.x.net.http2.hpack.csproj" />
+    <Project Path="../../../../../golang.org/x/net/idna/golang.org.x.net.idna.csproj" />
+    <Project Path="../../../../../golang.org/x/net/internal/httpcommon/golang.org.x.net.internal.httpcommon.csproj" />
+    <Project Path="../../../../../golang.org/x/net/internal/httpsfv/golang.org.x.net.internal.httpsfv.csproj" />
+    <Project Path="../../../../../golang.org/x/text/secure/bidirule/golang.org.x.text.secure.bidirule.csproj" />
+    <Project Path="../../../../../golang.org/x/text/transform/golang.org.x.text.transform.csproj" />
+    <Project Path="../../../../../golang.org/x/text/unicode/bidi/golang.org.x.text.unicode.bidi.csproj" />
+    <Project Path="../../../../../golang.org/x/text/unicode/norm/golang.org.x.text.unicode.norm.csproj" />
+    <Project Path="../../../../klog/v2/internal/buffer/k8s.io.klog.v2.internal.buffer.csproj" />
+    <Project Path="../../../../klog/v2/internal/clock/k8s.io.klog.v2.internal.clock.csproj" />
+    <Project Path="../../../../klog/v2/internal/dbg/k8s.io.klog.v2.internal.dbg.csproj" />
+    <Project Path="../../../../klog/v2/internal/serialize/k8s.io.klog.v2.internal.serialize.csproj" />
+    <Project Path="../../../../klog/v2/internal/severity/k8s.io.klog.v2.internal.severity.csproj" />
+    <Project Path="../../../../klog/v2/internal/sloghandler/k8s.io.klog.v2.internal.sloghandler.csproj" />
+    <Project Path="../../../../klog/v2/k8s.io.klog.v2.csproj" />
+    <Project Path="../../../../utils/internal/third_party/forked/golang/net/k8s.io.utils.internal.third_party.forked.golang.net.csproj" />
+    <Project Path="../../../../utils/net/k8s.io.utils.net.csproj" />
+    <Project Path="../sets/k8s.io.apimachinery.pkg.util.sets.csproj" />
+    <Project Path="k8s.io.apimachinery.pkg.util.net.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

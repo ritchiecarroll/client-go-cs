@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../sys/unix/golang.org.x.sys.unix.csproj" />
+    <Project Path="golang.org.x.term.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

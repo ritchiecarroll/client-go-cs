@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../../../../github.com/davecgh/go-spew/spew/github.com.davecgh.go-spew.spew.csproj" />
+    <Project Path="../../../../../github.com/pmezard/go-difflib/difflib/github.com.pmezard.go-difflib.difflib.csproj" />
+    <Project Path="../../../../utils/dump/k8s.io.utils.dump.csproj" />
+    <Project Path="k8s.io.apimachinery.pkg.util.diff.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

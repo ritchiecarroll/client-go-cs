@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../../../../go.yaml.in/yaml/v2/go.yaml.in.yaml.v2.csproj" />
+    <Project Path="../../../../../sigs.k8s.io/json/internal/golang/encoding/json/sigs.k8s.io.json.internal.golang.encoding.json.csproj" />
+    <Project Path="../../../../../sigs.k8s.io/json/sigs.k8s.io.json.csproj" />
+    <Project Path="../../../../../sigs.k8s.io/yaml/sigs.k8s.io.yaml.csproj" />
+    <Project Path="../json/k8s.io.apimachinery.pkg.util.json.csproj" />
+    <Project Path="k8s.io.apimachinery.pkg.util.yaml.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

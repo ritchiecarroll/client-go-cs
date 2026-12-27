@@ -1,0 +1,68 @@
+/*
+Copyright The Kubernetes Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+*/
+
+namespace go.k8s.io.client_go.kubernetes.typed.storage;
+
+using context = context_package;
+using storagev1 = global::go.k8s.io.api.storage.v1_package;
+using metav1 = global::go.k8s.io.apimachinery.pkg.apis.meta.v1_package;
+using types = global::go.k8s.io.apimachinery.pkg.types_package;
+using watch = global::go.k8s.io.apimachinery.pkg.watch_package;
+using applyconfigurationsstoragev1 = global::go.k8s.io.client_go.applyconfigurations.storage.v1_package;
+using gentype = global::go.k8s.io.client_go.gentype_package;
+using scheme = global::go.k8s.io.client_go.kubernetes.scheme_package;
+using rest = global::go.k8s.io.client_go.rest_package;
+using runtime = global::go.k8s.io.apimachinery.pkg.runtime_package;
+using ꓸꓸꓸstring = variadic<@string>;
+
+partial class v1_package {
+
+partial interface StorageClassesGetter {
+    StorageClassInterface StorageClasses();
+}
+
+partial interface StorageClassInterface {
+    (ж<storagev1.StorageClass>, error) Create(context.Context ctx, ж<storagev1.StorageClass> storageClass, metav1.CreateOptions opts);
+    (ж<storagev1.StorageClass>, error) Update(context.Context ctx, ж<storagev1.StorageClass> storageClass, metav1.UpdateOptions opts);
+    error Delete(context.Context ctx, @string name, metav1.DeleteOptions opts);
+    error DeleteCollection(context.Context ctx, metav1.DeleteOptions opts, metav1.ListOptions listOpts);
+    (ж<storagev1.StorageClass>, error) Get(context.Context ctx, @string name, metav1.GetOptions opts);
+    (ж<storagev1.StorageClassList>, error) List(context.Context ctx, metav1.ListOptions opts);
+    (watch.Interface, error) Watch(context.Context ctx, metav1.ListOptions opts);
+    (ж<storagev1.StorageClass> result, error err) Patch(context.Context ctx, @string name, types.PatchType pt, slice<byte> data, metav1.PatchOptions opts, params ꓸꓸꓸstring subresourcesʗp);
+    (ж<storagev1.StorageClass> result, error err) Apply(context.Context ctx, ж<applyconfigurationsstoragev1.StorageClassApplyConfiguration> storageClass, metav1.ApplyOptions opts);
+}
+
+partial struct storageClasses {
+    /*embed*/ public ж<global::go.k8s.io.client_go.gentype_package.ClientWithListAndApply<ж<k8s.io.api.storage.v1_package.StorageClass>, ж<k8s.io.api.storage.v1_package.StorageClassList>, ж<k8s.io.client_go.applyconfigurations.storage.v1_package.StorageClassApplyConfiguration>, k8s.io.client_go.gentype_package.objectWithMetaΔshapeDyn<ж<k8s.io.api.storage.v1_package.StorageClass>>, k8s.io.client_go.gentype_package.runtimeꓸObjectΔshapeDyn<ж<k8s.io.api.storage.v1_package.StorageClassList>>, k8s.io.client_go.gentype_package.namedObjectΔshapeDyn<ж<k8s.io.client_go.applyconfigurations.storage.v1_package.StorageClassApplyConfiguration>>>> ClientWithListAndApply;
+}
+
+internal static ж<storageClasses> newStorageClasses(ж<StorageV1Client> c) {
+    var evalᴛ1 = c.RESTClient();
+    var evalᴛ2 = gentype.PrefersProtobuf<ж<storagev1.StorageClass>, gentype.objectWithMetaΔshapeDyn<ж<storagev1.StorageClass>>>();
+    return Ꮡ(new storageClasses(
+        gentype.NewClientWithListAndApply<ж<storagev1.StorageClass>, ж<storagev1.StorageClassList>, ж<applyconfigurationsstoragev1.StorageClassApplyConfiguration>, gentype.objectWithMetaΔshapeDyn<ж<storagev1.StorageClass>>, gentype.runtimeꓸObjectΔshapeDyn<ж<storagev1.StorageClassList>>, gentype.namedObjectΔshapeDyn<ж<applyconfigurationsstoragev1.StorageClassApplyConfiguration>>>(
+            "storageclasses",
+            evalᴛ1,
+            scheme.ParameterCodec,
+            "",
+            [GoFunc("newStorageClasses.func1")] () => Ꮡ(new storagev1.StorageClass()),
+            [GoFunc("newStorageClasses.func2")] () => Ꮡ(new storagev1.StorageClassList()),
+            evalᴛ2)
+    ));
+}
+
+} // end v1_package

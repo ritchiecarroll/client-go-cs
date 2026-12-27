@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="github.com.emicklei.go-restful.v3.csproj" DefaultStartup="true" />
+    <Project Path="log/github.com.emicklei.go-restful.v3.log.csproj" />
+  </Folder>
+</Solution>

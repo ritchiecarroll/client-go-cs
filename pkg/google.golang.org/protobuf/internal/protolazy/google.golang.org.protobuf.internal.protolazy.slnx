@@ -1,0 +1,16 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../encoding/protowire/google.golang.org.protobuf.encoding.protowire.csproj" />
+    <Project Path="../../reflect/protoreflect/google.golang.org.protobuf.reflect.protoreflect.csproj" />
+    <Project Path="../../runtime/protoiface/google.golang.org.protobuf.runtime.protoiface.csproj" />
+    <Project Path="../detrand/google.golang.org.protobuf.internal.detrand.csproj" />
+    <Project Path="../errors/google.golang.org.protobuf.internal.errors.csproj" />
+    <Project Path="../pragma/google.golang.org.protobuf.internal.pragma.csproj" />
+    <Project Path="google.golang.org.protobuf.internal.protolazy.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../runtime/schema/k8s.io.apimachinery.pkg.runtime.schema.csproj" />
+    <Project Path="../../util/errors/k8s.io.apimachinery.pkg.util.errors.csproj" />
+    <Project Path="../../util/sets/k8s.io.apimachinery.pkg.util.sets.csproj" />
+    <Project Path="../../util/validation/field/k8s.io.apimachinery.pkg.util.validation.field.csproj" />
+    <Project Path="k8s.io.apimachinery.pkg.test.coverage.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

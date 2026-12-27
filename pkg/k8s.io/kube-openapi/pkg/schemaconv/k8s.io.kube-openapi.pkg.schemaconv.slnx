@@ -1,0 +1,75 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../../../github.com/go-openapi/jsonpointer/github.com.go-openapi.jsonpointer.csproj" />
+    <Project Path="../../../../github.com/go-openapi/jsonpointer/jsonname/github.com.go-openapi.jsonpointer.jsonname.csproj" />
+    <Project Path="../../../../github.com/go-openapi/jsonreference/github.com.go-openapi.jsonreference.csproj" />
+    <Project Path="../../../../github.com/go-openapi/jsonreference/internal/github.com.go-openapi.jsonreference.internal.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/cmdutils/github.com.go-openapi.swag.cmdutils.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/conv/github.com.go-openapi.swag.conv.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/fileutils/github.com.go-openapi.swag.fileutils.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/github.com.go-openapi.swag.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/jsonutils/adapters/github.com.go-openapi.swag.jsonutils.adapters.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/jsonutils/adapters/ifaces/github.com.go-openapi.swag.jsonutils.adapters.ifaces.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/jsonutils/adapters/stdlib/json/github.com.go-openapi.swag.jsonutils.adapters.stdlib.json.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/jsonutils/github.com.go-openapi.swag.jsonutils.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/loading/github.com.go-openapi.swag.loading.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/mangling/github.com.go-openapi.swag.mangling.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/netutils/github.com.go-openapi.swag.netutils.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/pools/github.com.go-openapi.swag.pools.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/stringutils/github.com.go-openapi.swag.stringutils.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/typeutils/github.com.go-openapi.swag.typeutils.csproj" />
+    <Project Path="../../../../github.com/go-openapi/swag/yamlutils/github.com.go-openapi.swag.yamlutils.csproj" />
+    <Project Path="../../../../github.com/google/gnostic-models/compiler/github.com.google.gnostic-models.compiler.csproj" />
+    <Project Path="../../../../github.com/google/gnostic-models/extensions/github.com.google.gnostic-models.extensions.csproj" />
+    <Project Path="../../../../github.com/google/gnostic-models/jsonschema/github.com.google.gnostic-models.jsonschema.csproj" />
+    <Project Path="../../../../github.com/google/gnostic-models/openapiv2/github.com.google.gnostic-models.openapiv2.csproj" />
+    <Project Path="../../../../github.com/google/gnostic-models/openapiv3/github.com.google.gnostic-models.openapiv3.csproj" />
+    <Project Path="../../../../go.yaml.in/yaml/v2/go.yaml.in.yaml.v2.csproj" />
+    <Project Path="../../../../go.yaml.in/yaml/v3/go.yaml.in.yaml.v3.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/encoding/prototext/google.golang.org.protobuf.encoding.prototext.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/encoding/protowire/google.golang.org.protobuf.encoding.protowire.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/descfmt/google.golang.org.protobuf.internal.descfmt.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/descopts/google.golang.org.protobuf.internal.descopts.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/detrand/google.golang.org.protobuf.internal.detrand.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/editiondefaults/google.golang.org.protobuf.internal.editiondefaults.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/encoding/defval/google.golang.org.protobuf.internal.encoding.defval.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/encoding/messageset/google.golang.org.protobuf.internal.encoding.messageset.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/encoding/tag/google.golang.org.protobuf.internal.encoding.tag.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/encoding/text/google.golang.org.protobuf.internal.encoding.text.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/errors/google.golang.org.protobuf.internal.errors.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/filedesc/google.golang.org.protobuf.internal.filedesc.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/filetype/google.golang.org.protobuf.internal.filetype.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/flags/google.golang.org.protobuf.internal.flags.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/genid/google.golang.org.protobuf.internal.genid.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/impl/google.golang.org.protobuf.internal.impl.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/order/google.golang.org.protobuf.internal.order.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/pragma/google.golang.org.protobuf.internal.pragma.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/protolazy/google.golang.org.protobuf.internal.protolazy.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/set/google.golang.org.protobuf.internal.set.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/strs/google.golang.org.protobuf.internal.strs.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/internal/version/google.golang.org.protobuf.internal.version.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/proto/google.golang.org.protobuf.proto.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/reflect/protoreflect/google.golang.org.protobuf.reflect.protoreflect.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/reflect/protoregistry/google.golang.org.protobuf.reflect.protoregistry.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/runtime/protoiface/google.golang.org.protobuf.runtime.protoiface.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/runtime/protoimpl/google.golang.org.protobuf.runtime.protoimpl.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/types/descriptorpb/google.golang.org.protobuf.types.descriptorpb.csproj" />
+    <Project Path="../../../../google.golang.org/protobuf/types/known/anypb/google.golang.org.protobuf.types.known.anypb.csproj" />
+    <Project Path="../../../../sigs.k8s.io/structured-merge-diff/v6/schema/sigs.k8s.io.structured-merge-diff.v6.schema.csproj" />
+    <Project Path="../internal/k8s.io.kube-openapi.pkg.internal.csproj" />
+    <Project Path="../internal/third_party/go-json-experiment/json/internal/jsonflags/k8s.io.kube-openapi.pkg.internal.third_party.go-json-experiment.json.internal.jsonflags.csproj" />
+    <Project Path="../internal/third_party/go-json-experiment/json/internal/jsonopts/k8s.io.kube-openapi.pkg.internal.third_party.go-json-experiment.json.internal.jsonopts.csproj" />
+    <Project Path="../internal/third_party/go-json-experiment/json/internal/jsonwire/k8s.io.kube-openapi.pkg.internal.third_party.go-json-experiment.json.internal.jsonwire.csproj" />
+    <Project Path="../internal/third_party/go-json-experiment/json/internal/k8s.io.kube-openapi.pkg.internal.third_party.go-json-experiment.json.internal.csproj" />
+    <Project Path="../internal/third_party/go-json-experiment/json/jsontext/k8s.io.kube-openapi.pkg.internal.third_party.go-json-experiment.json.jsontext.csproj" />
+    <Project Path="../internal/third_party/go-json-experiment/json/k8s.io.kube-openapi.pkg.internal.third_party.go-json-experiment.json.csproj" />
+    <Project Path="../util/proto/k8s.io.kube-openapi.pkg.util.proto.csproj" />
+    <Project Path="../validation/spec/k8s.io.kube-openapi.pkg.validation.spec.csproj" />
+    <Project Path="k8s.io.kube-openapi.pkg.schemaconv.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

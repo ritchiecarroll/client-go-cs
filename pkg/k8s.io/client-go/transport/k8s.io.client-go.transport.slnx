@@ -1,0 +1,47 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../../github.com/go-logr/logr/github.com.go-logr.logr.csproj" />
+    <Project Path="../../../golang.org/x/net/http/httpguts/golang.org.x.net.http.httpguts.csproj" />
+    <Project Path="../../../golang.org/x/net/http2/golang.org.x.net.http2.csproj" />
+    <Project Path="../../../golang.org/x/net/http2/hpack/golang.org.x.net.http2.hpack.csproj" />
+    <Project Path="../../../golang.org/x/net/idna/golang.org.x.net.idna.csproj" />
+    <Project Path="../../../golang.org/x/net/internal/httpcommon/golang.org.x.net.internal.httpcommon.csproj" />
+    <Project Path="../../../golang.org/x/net/internal/httpsfv/golang.org.x.net.internal.httpsfv.csproj" />
+    <Project Path="../../../golang.org/x/oauth2/golang.org.x.oauth2.csproj" />
+    <Project Path="../../../golang.org/x/oauth2/internal/golang.org.x.oauth2.internal.csproj" />
+    <Project Path="../../../golang.org/x/text/secure/bidirule/golang.org.x.text.secure.bidirule.csproj" />
+    <Project Path="../../../golang.org/x/text/transform/golang.org.x.text.transform.csproj" />
+    <Project Path="../../../golang.org/x/text/unicode/bidi/golang.org.x.text.unicode.bidi.csproj" />
+    <Project Path="../../../golang.org/x/text/unicode/norm/golang.org.x.text.unicode.norm.csproj" />
+    <Project Path="../../../golang.org/x/time/rate/golang.org.x.time.rate.csproj" />
+    <Project Path="../../apimachinery/pkg/util/naming/k8s.io.apimachinery.pkg.util.naming.csproj" />
+    <Project Path="../../apimachinery/pkg/util/net/k8s.io.apimachinery.pkg.util.net.csproj" />
+    <Project Path="../../apimachinery/pkg/util/runtime/k8s.io.apimachinery.pkg.util.runtime.csproj" />
+    <Project Path="../../apimachinery/pkg/util/sets/k8s.io.apimachinery.pkg.util.sets.csproj" />
+    <Project Path="../../apimachinery/pkg/util/version/k8s.io.apimachinery.pkg.util.version.csproj" />
+    <Project Path="../../apimachinery/pkg/util/wait/k8s.io.apimachinery.pkg.util.wait.csproj" />
+    <Project Path="../../apimachinery/pkg/version/k8s.io.apimachinery.pkg.version.csproj" />
+    <Project Path="../../klog/v2/internal/buffer/k8s.io.klog.v2.internal.buffer.csproj" />
+    <Project Path="../../klog/v2/internal/clock/k8s.io.klog.v2.internal.clock.csproj" />
+    <Project Path="../../klog/v2/internal/dbg/k8s.io.klog.v2.internal.dbg.csproj" />
+    <Project Path="../../klog/v2/internal/serialize/k8s.io.klog.v2.internal.serialize.csproj" />
+    <Project Path="../../klog/v2/internal/severity/k8s.io.klog.v2.internal.severity.csproj" />
+    <Project Path="../../klog/v2/internal/sloghandler/k8s.io.klog.v2.internal.sloghandler.csproj" />
+    <Project Path="../../klog/v2/internal/verbosity/k8s.io.klog.v2.internal.verbosity.csproj" />
+    <Project Path="../../klog/v2/k8s.io.klog.v2.csproj" />
+    <Project Path="../../klog/v2/textlogger/k8s.io.klog.v2.textlogger.csproj" />
+    <Project Path="../../utils/clock/k8s.io.utils.clock.csproj" />
+    <Project Path="../../utils/internal/third_party/forked/golang/net/k8s.io.utils.internal.third_party.forked.golang.net.csproj" />
+    <Project Path="../../utils/net/k8s.io.utils.net.csproj" />
+    <Project Path="../features/k8s.io.client-go.features.csproj" />
+    <Project Path="../tools/metrics/k8s.io.client-go.tools.metrics.csproj" />
+    <Project Path="../util/connrotation/k8s.io.client-go.util.connrotation.csproj" />
+    <Project Path="../util/workqueue/k8s.io.client-go.util.workqueue.csproj" />
+    <Project Path="k8s.io.client-go.transport.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

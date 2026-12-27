@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../modern-go/concurrent/github.com.modern-go.concurrent.csproj" />
+    <Project Path="../../modern-go/reflect2/github.com.modern-go.reflect2.csproj" />
+    <Project Path="github.com.json-iterator.go.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

@@ -1,0 +1,36 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../encoding/prototext/google.golang.org.protobuf.encoding.prototext.csproj" />
+    <Project Path="../../encoding/protowire/google.golang.org.protobuf.encoding.protowire.csproj" />
+    <Project Path="../../internal/descfmt/google.golang.org.protobuf.internal.descfmt.csproj" />
+    <Project Path="../../internal/descopts/google.golang.org.protobuf.internal.descopts.csproj" />
+    <Project Path="../../internal/detrand/google.golang.org.protobuf.internal.detrand.csproj" />
+    <Project Path="../../internal/editiondefaults/google.golang.org.protobuf.internal.editiondefaults.csproj" />
+    <Project Path="../../internal/encoding/defval/google.golang.org.protobuf.internal.encoding.defval.csproj" />
+    <Project Path="../../internal/encoding/messageset/google.golang.org.protobuf.internal.encoding.messageset.csproj" />
+    <Project Path="../../internal/encoding/tag/google.golang.org.protobuf.internal.encoding.tag.csproj" />
+    <Project Path="../../internal/encoding/text/google.golang.org.protobuf.internal.encoding.text.csproj" />
+    <Project Path="../../internal/errors/google.golang.org.protobuf.internal.errors.csproj" />
+    <Project Path="../../internal/filedesc/google.golang.org.protobuf.internal.filedesc.csproj" />
+    <Project Path="../../internal/filetype/google.golang.org.protobuf.internal.filetype.csproj" />
+    <Project Path="../../internal/flags/google.golang.org.protobuf.internal.flags.csproj" />
+    <Project Path="../../internal/genid/google.golang.org.protobuf.internal.genid.csproj" />
+    <Project Path="../../internal/impl/google.golang.org.protobuf.internal.impl.csproj" />
+    <Project Path="../../internal/order/google.golang.org.protobuf.internal.order.csproj" />
+    <Project Path="../../internal/pragma/google.golang.org.protobuf.internal.pragma.csproj" />
+    <Project Path="../../internal/protolazy/google.golang.org.protobuf.internal.protolazy.csproj" />
+    <Project Path="../../internal/set/google.golang.org.protobuf.internal.set.csproj" />
+    <Project Path="../../internal/strs/google.golang.org.protobuf.internal.strs.csproj" />
+    <Project Path="../../internal/version/google.golang.org.protobuf.internal.version.csproj" />
+    <Project Path="../../proto/google.golang.org.protobuf.proto.csproj" />
+    <Project Path="../../reflect/protoreflect/google.golang.org.protobuf.reflect.protoreflect.csproj" />
+    <Project Path="../../reflect/protoregistry/google.golang.org.protobuf.reflect.protoregistry.csproj" />
+    <Project Path="../protoiface/google.golang.org.protobuf.runtime.protoiface.csproj" />
+    <Project Path="google.golang.org.protobuf.runtime.protoimpl.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

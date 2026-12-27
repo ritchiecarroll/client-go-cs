@@ -1,0 +1,26 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../../../../github.com/fxamacker/cbor/v2/github.com.fxamacker.cbor.v2.csproj" />
+    <Project Path="../../../../../github.com/go-logr/logr/github.com.go-logr.logr.csproj" />
+    <Project Path="../../../../../github.com/x448/float16/github.com.x448.float16.csproj" />
+    <Project Path="../../../../../sigs.k8s.io/json/internal/golang/encoding/json/sigs.k8s.io.json.internal.golang.encoding.json.csproj" />
+    <Project Path="../../../../../sigs.k8s.io/json/sigs.k8s.io.json.csproj" />
+    <Project Path="../../../../../sigs.k8s.io/randfill/bytesource/sigs.k8s.io.randfill.bytesource.csproj" />
+    <Project Path="../../../../../sigs.k8s.io/randfill/sigs.k8s.io.randfill.csproj" />
+    <Project Path="../../../../klog/v2/internal/buffer/k8s.io.klog.v2.internal.buffer.csproj" />
+    <Project Path="../../../../klog/v2/internal/clock/k8s.io.klog.v2.internal.clock.csproj" />
+    <Project Path="../../../../klog/v2/internal/dbg/k8s.io.klog.v2.internal.dbg.csproj" />
+    <Project Path="../../../../klog/v2/internal/serialize/k8s.io.klog.v2.internal.serialize.csproj" />
+    <Project Path="../../../../klog/v2/internal/severity/k8s.io.klog.v2.internal.severity.csproj" />
+    <Project Path="../../../../klog/v2/internal/sloghandler/k8s.io.klog.v2.internal.sloghandler.csproj" />
+    <Project Path="../../../../klog/v2/k8s.io.klog.v2.csproj" />
+    <Project Path="../../runtime/serializer/cbor/direct/k8s.io.apimachinery.pkg.runtime.serializer.cbor.direct.csproj" />
+    <Project Path="../../runtime/serializer/cbor/internal/modes/k8s.io.apimachinery.pkg.runtime.serializer.cbor.internal.modes.csproj" />
+    <Project Path="k8s.io.apimachinery.pkg.util.intstr.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

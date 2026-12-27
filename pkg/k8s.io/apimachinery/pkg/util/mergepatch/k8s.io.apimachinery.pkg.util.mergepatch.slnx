@@ -1,0 +1,14 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../../../../github.com/davecgh/go-spew/spew/github.com.davecgh.go-spew.spew.csproj" />
+    <Project Path="../../../../../go.yaml.in/yaml/v2/go.yaml.in.yaml.v2.csproj" />
+    <Project Path="../../../../../sigs.k8s.io/yaml/sigs.k8s.io.yaml.csproj" />
+    <Project Path="../../../../utils/dump/k8s.io.utils.dump.csproj" />
+    <Project Path="k8s.io.apimachinery.pkg.util.mergepatch.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

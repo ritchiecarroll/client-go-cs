@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../third_party/forked/golang/template/k8s.io.client-go.third_party.forked.golang.template.csproj" />
+    <Project Path="k8s.io.client-go.util.jsonpath.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

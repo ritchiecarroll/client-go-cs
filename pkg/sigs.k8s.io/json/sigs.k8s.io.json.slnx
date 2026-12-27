@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="internal/golang/encoding/json/sigs.k8s.io.json.internal.golang.encoding.json.csproj" />
+    <Project Path="sigs.k8s.io.json.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

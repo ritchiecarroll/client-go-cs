@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="github.com.go-openapi.jsonpointer.csproj" DefaultStartup="true" />
+    <Project Path="jsonname/github.com.go-openapi.jsonpointer.jsonname.csproj" />
+  </Folder>
+</Solution>

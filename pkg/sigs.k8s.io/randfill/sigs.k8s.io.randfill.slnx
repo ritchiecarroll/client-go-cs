@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="bytesource/sigs.k8s.io.randfill.bytesource.csproj" />
+    <Project Path="sigs.k8s.io.randfill.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

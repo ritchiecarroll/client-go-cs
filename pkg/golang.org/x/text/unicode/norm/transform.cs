@@ -1,0 +1,91 @@
+// Copyright 2013 The Go Authors. All rights reserved.
+// Use of this source code is governed by a BSD-style
+// license that can be found in the LICENSE file.
+
+namespace go.golang.org.x.text.unicode;
+
+using utf8 = go.unicode.utf8_package;
+using transform = go.golang.org.x.text.transform_package;
+using go.golang.org.x.text;
+using go.unicode;
+
+partial class norm_package {
+
+internal static void Reset⁔(/*this*/ Form _) { }
+
+internal static (nint nDst, nint nSrc, error err) Transform⁔(/*this*/ Form f, slice<byte> dst, slice<byte> src, bool atEOF) {
+    nint nDst = default;
+    nint nSrc = default;
+    error err = default;
+
+    var b = src;
+    var eof = atEOF;
+    nint ns = len(dst); if (ns < len(b)) {
+        err = transform.ErrShortDst;
+        eof = false;
+        b = b.slice(0, ns);
+    }
+    var evalᴛ1 = inputBytes(b);
+    var (i, ok) = formTable[f].quickSpan(evalᴛ1, 0, len(b), eof);
+    nint n = copy(dst, b.slice(0, i));
+    if (!ok) {
+        (nDst, nSrc, err) = f.transform(dst.slice(n), src.slice(n), atEOF);
+        return (nDst + n, nSrc + n, err);
+    }
+
+    if (err == nil && n < len(src) && !atEOF) {
+        err = transform.ErrShortSrc;
+    }
+    return (n, n, err);
+}
+
+internal static bool flushTransform(ж<reorderBuffer> Ꮡrb) {
+    ref var rb = ref Ꮡrb.DerefOrNull();
+
+    if (len(rb.@out) < rb.nrune * (nint)utf8.UTFMax) {
+        return false;
+    }
+    var evalᴛ1 = rb.flushCopy(rb.@out);
+    rb.@out = rb.@out.slice(evalᴛ1);
+    return true;
+}
+
+internal static slice<error> errs = [default, transform.ErrShortDst, transform.ErrShortSrc];
+
+internal static (nint nDst, nint nSrc, error err) transform⁔(/*this*/ Form f, slice<byte> dst, slice<byte> src, bool atEOF) {
+    nint nDst = default;
+    nint nSrc = default;
+    error err = default;
+
+    ref var rb = ref heap<reorderBuffer>(new reorderBuffer(), out var Ꮡrb);
+    rb.init(f, src);
+    for (;;) {
+        rb.setFlusher(dst.slice(nDst), flushTransform);
+        nint end = decomposeSegment(Ꮡrb, nSrc, atEOF);
+        if (end < 0) {
+            return (nDst, nSrc, errs[-end]);
+        }
+        nDst = len(dst) - len(rb.@out);
+        nSrc = end;
+
+        end = rb.nsrc;
+        var eof = atEOF;
+        nint nΔ1 = nSrc + len(dst) - nDst; if (nΔ1 < end) {
+            err = transform.ErrShortDst;
+            end = nΔ1;
+            eof = false;
+        }
+        (end, var ok) = rb.f.quickSpan(rb.src, nSrc, end, eof);
+        nint n = copy(dst.slice(nDst), rb.src.bytes.slice(nSrc, end));
+        nSrc += n;
+        nDst += n;
+        if (ok) {
+            if (err == nil && n < rb.nsrc && !atEOF) {
+                err = transform.ErrShortSrc;
+            }
+            return (nDst, nSrc, err);
+        }
+    }
+}
+
+} // end norm_package

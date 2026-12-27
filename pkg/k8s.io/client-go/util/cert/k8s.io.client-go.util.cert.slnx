@@ -1,0 +1,13 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../../utils/internal/third_party/forked/golang/net/k8s.io.utils.internal.third_party.forked.golang.net.csproj" />
+    <Project Path="../../../utils/net/k8s.io.utils.net.csproj" />
+    <Project Path="../keyutil/k8s.io.client-go.util.keyutil.csproj" />
+    <Project Path="k8s.io.client-go.util.cert.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

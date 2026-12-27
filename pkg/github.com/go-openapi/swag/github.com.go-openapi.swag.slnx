@@ -1,0 +1,26 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../../go.yaml.in/yaml/v3/go.yaml.in.yaml.v3.csproj" />
+    <Project Path="../jsonpointer/jsonname/github.com.go-openapi.jsonpointer.jsonname.csproj" />
+    <Project Path="cmdutils/github.com.go-openapi.swag.cmdutils.csproj" />
+    <Project Path="conv/github.com.go-openapi.swag.conv.csproj" />
+    <Project Path="fileutils/github.com.go-openapi.swag.fileutils.csproj" />
+    <Project Path="github.com.go-openapi.swag.csproj" DefaultStartup="true" />
+    <Project Path="jsonutils/adapters/github.com.go-openapi.swag.jsonutils.adapters.csproj" />
+    <Project Path="jsonutils/adapters/ifaces/github.com.go-openapi.swag.jsonutils.adapters.ifaces.csproj" />
+    <Project Path="jsonutils/adapters/stdlib/json/github.com.go-openapi.swag.jsonutils.adapters.stdlib.json.csproj" />
+    <Project Path="jsonutils/github.com.go-openapi.swag.jsonutils.csproj" />
+    <Project Path="loading/github.com.go-openapi.swag.loading.csproj" />
+    <Project Path="mangling/github.com.go-openapi.swag.mangling.csproj" />
+    <Project Path="netutils/github.com.go-openapi.swag.netutils.csproj" />
+    <Project Path="pools/github.com.go-openapi.swag.pools.csproj" />
+    <Project Path="stringutils/github.com.go-openapi.swag.stringutils.csproj" />
+    <Project Path="typeutils/github.com.go-openapi.swag.typeutils.csproj" />
+    <Project Path="yamlutils/github.com.go-openapi.swag.yamlutils.csproj" />
+  </Folder>
+</Solution>

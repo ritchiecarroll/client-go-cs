@@ -1,0 +1,248 @@
+/*
+Copyright The Kubernetes Authors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+*/
+
+namespace go.k8s.io.client_go.applyconfigurations.node;
+
+using nodev1alpha1 = global::go.k8s.io.api.node.v1alpha1_package;
+using metav1 = global::go.k8s.io.apimachinery.pkg.apis.meta.v1_package;
+using types = global::go.k8s.io.apimachinery.pkg.types_package;
+using managedfields = global::go.k8s.io.apimachinery.pkg.util.managedfields_package;
+using @internal = global::go.k8s.io.client_go.applyconfigurations.internal_package;
+using v1 = global::go.k8s.io.client_go.applyconfigurations.meta.v1_package;
+using runtime = global::go.k8s.io.apimachinery.pkg.runtime_package;
+using sigs.k8s.io.structured_merge_diff.v6;
+using typed = sigs.k8s.io.structured_merge_diff.v6.typed_package;
+using v1alpha1 = global::go.k8s.io.api.node.v1alpha1_package;
+using ꓸꓸꓸstring = variadic<@string>;
+using ꓸꓸꓸжv1ꓸOwnerReferenceApplyConfiguration = variadic<ж<global::go.k8s.io.client_go.applyconfigurations.meta.v1_package.OwnerReferenceApplyConfiguration>>;
+
+partial class v1alpha1_package {
+
+partial struct RuntimeClassApplyConfiguration {
+    /*embed*/ public global::go.k8s.io.client_go.applyconfigurations.meta.v1_package.TypeMetaApplyConfiguration TypeMetaApplyConfiguration; /*`json:""`*/
+    /*embed*/ public ж<global::go.k8s.io.client_go.applyconfigurations.meta.v1_package.ObjectMetaApplyConfiguration> ObjectMetaApplyConfiguration; /*`json:"metadata,omitempty"`*/
+    public ж<RuntimeClassSpecApplyConfiguration> Spec; /*`json:"spec,omitempty"`*/
+}
+
+public static ж<RuntimeClassApplyConfiguration> RuntimeClass(@string name) {
+    var b = Ꮡ(new RuntimeClassApplyConfiguration());
+    b.WithName(name);
+    b.WithKind("RuntimeClass");
+    b.WithAPIVersion("node.k8s.io/v1alpha1");
+    return b;
+}
+
+public static (ж<RuntimeClassApplyConfiguration>, error) ExtractRuntimeClassFrom(ж<nodev1alpha1.RuntimeClass> ᏑruntimeClass, @string fieldManager, @string subresource) {
+    ref var runtimeClass = ref ᏑruntimeClass.DerefOrNull();
+
+    var b = Ꮡ(new RuntimeClassApplyConfiguration());
+    var err = managedfields.ExtractInto(new nodev1alpha1.RuntimeClassжObject(ᏑruntimeClass), @internal.Parser().Type("io.k8s.api.node.v1alpha1.RuntimeClass"), fieldManager, b.OrTypedNil(), subresource);
+    if (err != nil) {
+        return (default, err);
+    }
+    b.WithName(runtimeClass.Name);
+
+    b.WithKind("RuntimeClass");
+    b.WithAPIVersion("node.k8s.io/v1alpha1");
+    return (b, default);
+}
+
+public static (ж<RuntimeClassApplyConfiguration>, error) ExtractRuntimeClass(ж<nodev1alpha1.RuntimeClass> runtimeClass, @string fieldManager) {
+    return ExtractRuntimeClassFrom(runtimeClass, fieldManager, "");
+}
+
+internal static void IsApplyConfiguration⁔(/*this*/ RuntimeClassApplyConfiguration b) { }
+
+internal static ж<RuntimeClassApplyConfiguration> WithKind⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, @string valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.TypeMetaApplyConfiguration.Kind = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithAPIVersion⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, @string valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.TypeMetaApplyConfiguration.APIVersion = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithName⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, @string valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.ensureObjectMetaApplyConfigurationExists();
+    b.ObjectMetaApplyConfiguration.Name = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithGenerateName⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, @string valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.ensureObjectMetaApplyConfigurationExists();
+    b.ObjectMetaApplyConfiguration.GenerateName = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithNamespace⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, @string valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.ensureObjectMetaApplyConfigurationExists();
+    b.ObjectMetaApplyConfiguration.Namespace = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithUID⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, types.UID valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.ensureObjectMetaApplyConfigurationExists();
+    b.ObjectMetaApplyConfiguration.UID = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithResourceVersion⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, @string valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.ensureObjectMetaApplyConfigurationExists();
+    b.ObjectMetaApplyConfiguration.ResourceVersion = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithGeneration⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, int64 valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.ensureObjectMetaApplyConfigurationExists();
+    b.ObjectMetaApplyConfiguration.Generation = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithCreationTimestamp⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, metav1.Time valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.ensureObjectMetaApplyConfigurationExists();
+    b.ObjectMetaApplyConfiguration.CreationTimestamp = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithDeletionTimestamp⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, metav1.Time valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.ensureObjectMetaApplyConfigurationExists();
+    b.ObjectMetaApplyConfiguration.DeletionTimestamp = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithDeletionGracePeriodSeconds⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, int64 valueʗp) {
+    ref var b = ref Ꮡb.DerefOrNull();
+    ref var value = ref heap(valueʗp, out var Ꮡvalue);
+
+    b.ensureObjectMetaApplyConfigurationExists();
+    b.ObjectMetaApplyConfiguration.DeletionGracePeriodSeconds = Ꮡvalue;
+    return Ꮡb;
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithLabels⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, map<@string, @string> entries) {
+    ref var b = ref Ꮡb.DerefOrNull();
+
+    b.ensureObjectMetaApplyConfigurationExists();
+    if (b.ObjectMetaApplyConfiguration.Labels == nil && len(entries) > 0) {
+        b.ObjectMetaApplyConfiguration.Labels = new map<@string, @string>(len(entries));
+    }
+    foreach (var (k, v) in entries) {
+        b.ObjectMetaApplyConfiguration.Labels[k] = v;
+    }
+    return Ꮡb;
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithAnnotations⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, map<@string, @string> entries) {
+    ref var b = ref Ꮡb.DerefOrNull();
+
+    b.ensureObjectMetaApplyConfigurationExists();
+    if (b.ObjectMetaApplyConfiguration.Annotations == nil && len(entries) > 0) {
+        b.ObjectMetaApplyConfiguration.Annotations = new map<@string, @string>(len(entries));
+    }
+    foreach (var (k, v) in entries) {
+        b.ObjectMetaApplyConfiguration.Annotations[k] = v;
+    }
+    return Ꮡb;
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithOwnerReferences⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, params ꓸꓸꓸжv1ꓸOwnerReferenceApplyConfiguration valuesʗp) {
+    var values = valuesʗp.sslice();
+    ref var b = ref Ꮡb.DerefOrNull();
+
+    b.ensureObjectMetaApplyConfigurationExists();
+    foreach (var i in range(len(values))) {
+        if (values[i] == nil) {
+            throw panic("nil value passed to WithOwnerReferences");
+        }
+        b.ObjectMetaApplyConfiguration.OwnerReferences = append(b.ObjectMetaApplyConfiguration.OwnerReferences, values[i].Value);
+    }
+    return Ꮡb;
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithFinalizers⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, params ꓸꓸꓸstring valuesʗp) {
+    var values = valuesʗp.sslice();
+    ref var b = ref Ꮡb.DerefOrNull();
+
+    b.ensureObjectMetaApplyConfigurationExists();
+    foreach (var i in range(len(values))) {
+        b.ObjectMetaApplyConfiguration.Finalizers = append(b.ObjectMetaApplyConfiguration.Finalizers, values[i]);
+    }
+    return Ꮡb;
+}
+
+internal static void ensureObjectMetaApplyConfigurationExists⁔(/*this*/ ref RuntimeClassApplyConfiguration b) {
+    if (b.ObjectMetaApplyConfiguration == nil) {
+        b.ObjectMetaApplyConfiguration = Ꮡ(new v1.ObjectMetaApplyConfiguration());
+    }
+}
+
+internal static ж<RuntimeClassApplyConfiguration> WithSpec⁔(/*this*/ ж<RuntimeClassApplyConfiguration> Ꮡb, ж<RuntimeClassSpecApplyConfiguration> value) {
+    ref var b = ref Ꮡb.DerefOrNull();
+
+    b.Spec = value;
+    return Ꮡb;
+}
+
+internal static ж<@string> GetKind⁔(/*this*/ ref RuntimeClassApplyConfiguration b) {
+    return b.TypeMetaApplyConfiguration.Kind;
+}
+
+internal static ж<@string> GetAPIVersion⁔(/*this*/ ref RuntimeClassApplyConfiguration b) {
+    return b.TypeMetaApplyConfiguration.APIVersion;
+}
+
+internal static ж<@string> GetName⁔(/*this*/ ref RuntimeClassApplyConfiguration b) {
+    b.ensureObjectMetaApplyConfigurationExists();
+    return b.ObjectMetaApplyConfiguration.Name;
+}
+
+internal static ж<@string> GetNamespace⁔(/*this*/ ref RuntimeClassApplyConfiguration b) {
+    b.ensureObjectMetaApplyConfigurationExists();
+    return b.ObjectMetaApplyConfiguration.Namespace;
+}
+
+} // end v1alpha1_package

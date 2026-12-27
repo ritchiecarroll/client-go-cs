@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../types/k8s.io.apimachinery.pkg.types.csproj" />
+    <Project Path="k8s.io.apimachinery.pkg.util.uuid.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

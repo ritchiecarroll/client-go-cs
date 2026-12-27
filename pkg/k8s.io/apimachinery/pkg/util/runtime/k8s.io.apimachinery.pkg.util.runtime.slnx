@@ -1,0 +1,20 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../../../../github.com/go-logr/logr/github.com.go-logr.logr.csproj" />
+    <Project Path="../../../../klog/v2/internal/buffer/k8s.io.klog.v2.internal.buffer.csproj" />
+    <Project Path="../../../../klog/v2/internal/clock/k8s.io.klog.v2.internal.clock.csproj" />
+    <Project Path="../../../../klog/v2/internal/dbg/k8s.io.klog.v2.internal.dbg.csproj" />
+    <Project Path="../../../../klog/v2/internal/serialize/k8s.io.klog.v2.internal.serialize.csproj" />
+    <Project Path="../../../../klog/v2/internal/severity/k8s.io.klog.v2.internal.severity.csproj" />
+    <Project Path="../../../../klog/v2/internal/sloghandler/k8s.io.klog.v2.internal.sloghandler.csproj" />
+    <Project Path="../../../../klog/v2/internal/verbosity/k8s.io.klog.v2.internal.verbosity.csproj" />
+    <Project Path="../../../../klog/v2/k8s.io.klog.v2.csproj" />
+    <Project Path="../../../../klog/v2/textlogger/k8s.io.klog.v2.textlogger.csproj" />
+    <Project Path="k8s.io.apimachinery.pkg.util.runtime.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

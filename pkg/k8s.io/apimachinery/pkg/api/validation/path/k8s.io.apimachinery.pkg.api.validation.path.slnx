@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../validate/constraints/k8s.io.apimachinery.pkg.api.validate.constraints.csproj" />
+    <Project Path="../../validate/content/k8s.io.apimachinery.pkg.api.validate.content.csproj" />
+    <Project Path="k8s.io.apimachinery.pkg.api.validation.path.csproj" DefaultStartup="true" />
+  </Folder>
+</Solution>

@@ -1,0 +1,19 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../text/secure/bidirule/golang.org.x.text.secure.bidirule.csproj" />
+    <Project Path="../../text/transform/golang.org.x.text.transform.csproj" />
+    <Project Path="../../text/unicode/bidi/golang.org.x.text.unicode.bidi.csproj" />
+    <Project Path="../../text/unicode/norm/golang.org.x.text.unicode.norm.csproj" />
+    <Project Path="../http/httpguts/golang.org.x.net.http.httpguts.csproj" />
+    <Project Path="../idna/golang.org.x.net.idna.csproj" />
+    <Project Path="../internal/httpcommon/golang.org.x.net.internal.httpcommon.csproj" />
+    <Project Path="../internal/httpsfv/golang.org.x.net.internal.httpsfv.csproj" />
+    <Project Path="golang.org.x.net.http2.csproj" DefaultStartup="true" />
+    <Project Path="hpack/golang.org.x.net.http2.hpack.csproj" />
+  </Folder>
+</Solution>

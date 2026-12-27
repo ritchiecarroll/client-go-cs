@@ -1,0 +1,20 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/pkg/">
+    <Project Path="../../../../github.com/go-openapi/jsonpointer/github.com.go-openapi.jsonpointer.csproj" />
+    <Project Path="../../../../github.com/go-openapi/jsonpointer/jsonname/github.com.go-openapi.jsonpointer.jsonname.csproj" />
+    <Project Path="../../../../github.com/go-openapi/jsonreference/github.com.go-openapi.jsonreference.csproj" />
+    <Project Path="../../../../github.com/go-openapi/jsonreference/internal/github.com.go-openapi.jsonreference.internal.csproj" />
+    <Project Path="k8s.io.kube-openapi.pkg.internal.csproj" DefaultStartup="true" />
+    <Project Path="third_party/go-json-experiment/json/internal/jsonflags/k8s.io.kube-openapi.pkg.internal.third_party.go-json-experiment.json.internal.jsonflags.csproj" />
+    <Project Path="third_party/go-json-experiment/json/internal/jsonopts/k8s.io.kube-openapi.pkg.internal.third_party.go-json-experiment.json.internal.jsonopts.csproj" />
+    <Project Path="third_party/go-json-experiment/json/internal/jsonwire/k8s.io.kube-openapi.pkg.internal.third_party.go-json-experiment.json.internal.jsonwire.csproj" />
+    <Project Path="third_party/go-json-experiment/json/internal/k8s.io.kube-openapi.pkg.internal.third_party.go-json-experiment.json.internal.csproj" />
+    <Project Path="third_party/go-json-experiment/json/jsontext/k8s.io.kube-openapi.pkg.internal.third_party.go-json-experiment.json.jsontext.csproj" />
+    <Project Path="third_party/go-json-experiment/json/k8s.io.kube-openapi.pkg.internal.third_party.go-json-experiment.json.csproj" />
+  </Folder>
+</Solution>

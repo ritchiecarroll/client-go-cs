@@ -1,0 +1,210 @@
+// Copyright 2016 The Go Authors. All rights reserved.
+// Use of this source code is governed by a BSD-style
+// license that can be found in the LICENSE file.
+
+namespace go.golang.org.x.net;
+
+using math = math_package;
+using strings = strings_package;
+using utf8 = go.unicode.utf8_package;
+using go.unicode;
+
+partial class idna_package {
+
+internal const int32 @base = 36;
+internal const int32 damp = 700;
+internal const int32 initialBias = 72;
+internal const int32 initialN = 128;
+internal const int32 skew = 38;
+internal const int32 tmax = 26;
+internal const int32 tmin = 1;
+
+internal static error punyError(@string s) { return new labelErrorжerror(Ꮡ(new labelError(s, code16("A3", "P4")))); }
+
+internal static (@string, error) decode(@string encoded) {
+    if (encoded == ""u8) {
+        return ("", default);
+    }
+    nint pos = 1 + strings.LastIndex(encoded, "-");
+    if (pos == 1) {
+        return ("", punyError(encoded));
+    }
+    if (pos == len(encoded)) {
+        return (encoded.slice(0, len(encoded) - 1), default);
+    }
+    var output = new slice<rune>(0, len(encoded));
+    if (pos != 0) {
+        foreach (var (_, r) in encoded.slice(0, pos - 1)) {
+            output = append(output, r);
+        }
+    }
+    var (i, n, bias) = ((int32)0, initialN, initialBias);
+    var overflow = false;
+    while (pos < len(encoded)) {
+        var (oldI, w) = (i, (int32)1);
+        for (var k = @base; ; k += @base) {
+            if (pos == len(encoded)) {
+                return ("", punyError(encoded));
+            }
+            var (digit, ok) = decodeDigit(encoded[pos]);
+            if (!ok) {
+                return ("", punyError(encoded));
+            }
+            pos++;
+            (i, overflow) = madd(i, digit, w);
+            if (overflow) {
+                return ("", punyError(encoded));
+            }
+            var t = k - bias;
+            if (k <= bias) {
+                t = tmin;
+            } else if (k >= bias + tmax) {
+                t = tmax;
+            }
+            if (digit < t) {
+                break;
+            }
+            (w, overflow) = madd(0, w, @base - t);
+            if (overflow) {
+                return ("", punyError(encoded));
+            }
+        }
+        if (len(output) >= 1024) {
+            return ("", punyError(encoded));
+        }
+        var x = (int32)(len(output) + 1);
+        bias = adapt(i - oldI, x, oldI == 0);
+        n += quo(i, x);
+        i = rem(i, x);
+        if (n < 0 || n > utf8.MaxRune) {
+            return ("", punyError(encoded));
+        }
+        output = append(output, (rune)0);
+        copy(output.slice(i + 1), output.slice(i));
+        output[i] = n;
+        i++;
+    }
+    return ((@string)output, default);
+}
+
+internal static (@string, error) encode(@string prefix, @string s) {
+    var output = new slice<byte>(len(prefix), len(prefix) + 1 + 2 * len(s));
+    copy(output, prefix);
+    var (delta, n, bias) = ((int32)0, initialN, initialBias);
+    var (b, remaining) = ((int32)0, (int32)0);
+    foreach (var (_, r) in s) {
+        if (unicode16 && r == 0xfffd) {
+            return (s, new labelErrorжerror(Ꮡ(new labelError(s, "A3"))));
+        }
+        if (r < 0x80) {
+            b++;
+            output = append(output, (byte)r);
+        } else {
+            remaining++;
+        }
+    }
+    var h = b;
+    if (b > 0) {
+        output = append(output, (byte)'-');
+    }
+    var overflow = false;
+    while (remaining != 0) {
+        var m = (int32)0x7fffffff;
+        foreach (var (_, r) in s) {
+            if (m > r && r >= n) {
+                m = r;
+            }
+        }
+        (delta, overflow) = madd(delta, m - n, h + 1);
+        if (overflow) {
+            return ("", punyError(s));
+        }
+        n = m;
+        foreach (var (_, r) in s) {
+            if (r < n) {
+                delta++;
+                if (delta < 0) {
+                    return ("", punyError(s));
+                }
+                continue;
+            }
+            if (r > n) {
+                continue;
+            }
+            var q = delta;
+            for (var k = @base; ; k += @base) {
+                var t = k - bias;
+                if (k <= bias) {
+                    t = tmin;
+                } else if (k >= bias + tmax) {
+                    t = tmax;
+                }
+                if (q < t) {
+                    break;
+                }
+                output = append(output, encodeDigit(t + rem((q - t), (@base - t))));
+                q = quo((q - t), (@base - t));
+            }
+            output = append(output, encodeDigit(q));
+            bias = adapt(delta, h + 1, h == b);
+            delta = 0;
+            h++;
+            remaining--;
+        }
+        delta++;
+        n++;
+    }
+    return ((@string)output, default);
+}
+
+internal static (int32 next, bool overflow) madd(int32 a, int32 b, int32 c) {
+    var p = (int64)b * (int64)c;
+    if (p > (int64)math.MaxInt32 - (int64)a) {
+        return (0, true);
+    }
+    return (a + (int32)p, false);
+}
+
+internal static (int32 digit, bool ok) decodeDigit(byte x) {
+    switch (ᐧ) {
+    case {} when (byte)'0' <= x && x <= (byte)'9': {
+        return ((int32)((byte)(x - ((rune)'0' - 26))), true);
+    }
+    case {} when (byte)'A' <= x && x <= (byte)'Z': {
+        return ((int32)((byte)(x - 'A')), true);
+    }
+    case {} when (byte)'a' <= x && x <= (byte)'z': {
+        return ((int32)((byte)(x - 'a')), true);
+    }}
+
+    return (0, false);
+}
+
+internal static byte encodeDigit(int32 digit) {
+    switch (ᐧ) {
+    case {} when 0 <= digit && digit < 26: {
+        return (byte)(digit + 'a');
+    }
+    case {} when 26 <= digit && digit < 36: {
+        return (byte)(digit + ((rune)'0' - 26));
+    }}
+
+    throw panic("idna: internal error in punycode encoding");
+}
+
+internal static int32 adapt(int32 delta, int32 numPoints, bool firstTime) {
+    if (firstTime) {
+        delta /= damp;
+    } else {
+        delta /= 2;
+    }
+    delta += quo(delta, numPoints);
+    var k = (int32)0;
+    while (delta > ((@base - tmin) * tmax) / 2) {
+        delta /= @base - tmin;
+        k += @base;
+    }
+    return k + quo((@base - tmin + 1) * delta, (delta + skew));
+}
+
+} // end idna_package

@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The demo, written by hand in C#, over the converted client-go. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>14</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <InterceptorsNamespaces>$(InterceptorsNamespaces);go2cs.Interceptors</InterceptorsNamespaces>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="go.lib" Version="$(GoStdLibVersion)" />
+    <PackageReference Include="go.gen" Version="$(GoStdLibVersion)" PrivateAssets="all" />
+    <PackageReference Include="go.bytes" Version="$(GoStdLibVersion)" />
+    <PackageReference Include="go.context" Version="$(GoStdLibVersion)" />
+    <PackageReference Include="go.crypto.sha256" Version="$(GoStdLibVersion)" />
+    <PackageReference Include="go.io" Version="$(GoStdLibVersion)" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../../pkg/k8s.io/api/core/v1/k8s.io.api.core.v1.csproj" />
+    <ProjectReference Include="../../pkg/k8s.io/apimachinery/pkg/api/resource/k8s.io.apimachinery.pkg.api.resource.csproj" />
+    <ProjectReference Include="../../pkg/k8s.io/apimachinery/pkg/apis/meta/v1/k8s.io.apimachinery.pkg.apis.meta.v1.csproj" />
+    <ProjectReference Include="../../pkg/k8s.io/apimachinery/pkg/runtime/k8s.io.apimachinery.pkg.runtime.csproj" />
+    <ProjectReference Include="../../pkg/k8s.io/apimachinery/pkg/runtime/serializer/json/k8s.io.apimachinery.pkg.runtime.serializer.json.csproj" />
+    <ProjectReference Include="../../pkg/k8s.io/apimachinery/pkg/runtime/serializer/protobuf/k8s.io.apimachinery.pkg.runtime.serializer.protobuf.csproj" />
+    <ProjectReference Include="../../pkg/k8s.io/apimachinery/pkg/watch/k8s.io.apimachinery.pkg.watch.csproj" />
+    <ProjectReference Include="../../pkg/k8s.io/client-go/kubernetes/fake/k8s.io.client-go.kubernetes.fake.csproj" />
+    <ProjectReference Include="../../pkg/k8s.io/client-go/kubernetes/scheme/k8s.io.client-go.kubernetes.scheme.csproj" />
+    <ProjectReference Include="../../pkg/k8s.io/client-go/kubernetes/typed/core/v1/k8s.io.client-go.kubernetes.typed.core.v1.csproj" />
+  </ItemGroup>
+</Project>
