@@ -66,7 +66,7 @@ using System.Runtime.CompilerServices;
 // or has none - golib, the BCL and hand-written conversions - and reports its own C# position.
 
 // <GoSourcePositionMaps>
-[assembly: GoPositionMap("k8s.io/kube-openapi@v0.0.0-20260721132016-d427ff9ee9ad/pkg/cached/cache.go", "cache.cs", "ACOQAYKogsqCqIIAAiSCloKCooKCppKClIKClAADJoIAEhyigoiCkoKsgoKUpoKClIKUgpSCgoKmpqKCgoKCgpQAAhKCgoKUuoIAChaigpQADCCUoKIABhKUgoKSgoKUpoKm", "119-128:1;168-174:1;220-225:1;242-244:1")]
+[assembly: GoPositionMap("k8s.io/kube-openapi@v0.0.0-20260721132016-d427ff9ee9ad/pkg/cached/cache.go", "cache.cs", "ACOQAYKogsqCqIIAAiSCloKCooKCppKClIKClAADJoIAEhyigoiCkoKsgoKUpoKClIKUgpSCgoKmpqKCgoKCgrQAAhKCgoKUuoIAChaigrQADCCUoKIABhKUgoKSgoKUpoKm", "119-128:1;168-174:1;220-225:1;242-244:1")]
 // </GoSourcePositionMaps>
 
 namespace go.k8s.io.kube_openapi.pkg;
@@ -128,7 +128,7 @@ public static partial class cached_package
 // <MethodForwarders>
 partial class cachedᴛAtomic {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Store<T>(this ж<Atomic<T>> Ꮡx, Value<T> valʗp) => cached_package.Store⁔<T>(Ꮡx, valʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (T, @string, error) Get<T>(this ж<Atomic<T>> Ꮡx) => cached_package.Get⁔<T>(Ꮡx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (T, @string, error) Get<T>(this ж<Atomic<T>> Ꮡx) => cached_package.Get⁔<T>(Ꮡx);
 }
 partial class cachedᴛLastSuccess {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (T, @string, error) Get<T>(this ж<LastSuccess<T>> Ꮡc) => cached_package.Get⁔<T>(Ꮡc);
@@ -137,7 +137,7 @@ partial class cachedᴛResult {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (T, @string, error) Get<T>(this Result<T> r) => cached_package.Get⁔<T>(r);
 }
 partial class cachedᴛlistMerger {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<Result<T>> prepareResultsLocked<T, V>(this ж<listMerger<T, V>> Ꮡc) => cached_package.prepareResultsLocked⁔<T, V>(Ꮡc);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static slice<Result<T>> prepareResultsLocked<T, V>(this ж<listMerger<T, V>> Ꮡc) => cached_package.prepareResultsLocked⁔<T, V>(Ꮡc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool needsRunningLocked<T, V>(this ref listMerger<T, V> c, slice<Result<T>> results) => cached_package.needsRunningLocked⁔<T, V>(ref c, results);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (V, @string, error) Get<T, V>(this ж<listMerger<T, V>> Ꮡc) => cached_package.Get⁔<T, V>(Ꮡc);
 }
@@ -145,6 +145,6 @@ partial class cachedᴛonce {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (T, @string, error) Get<T>(this ж<once<T>> Ꮡc) => cached_package.Get⁔<T>(Ꮡc);
 }
 partial class cachedᴛvalueFunc {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (T, @string, error) Get<T>(this valueFunc<T> c) => cached_package.Get⁔<T>(c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (T, @string, error) Get<T>(this valueFunc<T> c) => cached_package.Get⁔<T>(c);
 }
 // </MethodForwarders>

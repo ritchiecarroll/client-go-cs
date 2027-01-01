@@ -49,7 +49,7 @@ public static void HandleCrash() {
 public static void HandleCrashWithContext(context.Context ctx, params variadic<Action<context.Context, any>> additionalHandlersʗp) { GoFrame ᒐ = default; try {
     var additionalHandlers = additionalHandlersʗp.sslice();
 
-    var r = recover(); if (r != nil) {
+    var r = recover(GoFrame.IsDeferredCall()); if (r != nil) {
         foreach (var (_, fn) in range(additionalHandlers)) {
             fn(ctx, r);
         }
@@ -58,7 +58,7 @@ public static void HandleCrashWithContext(context.Context ctx, params variadic<A
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); } finally { ᒐ.Run(); } }
 
 public static void HandleCrashWithLogger(logr.Logger logger) { GoFrame ᒐ = default; try {
-    var r = recover(); if (r != nil) {
+    var r = recover(GoFrame.IsDeferredCall()); if (r != nil) {
         logger.Error(fmt.Errorf("%v"u8, r), "Observed a panic");
     }
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); } finally { ᒐ.Run(); } }

@@ -191,61 +191,61 @@ public static partial class v1_package
     internal partial struct serviceLister {}
     internal partial struct serviceNamespaceLister {}
     public partial interface ComponentStatusLister {}
-    [GoLocalName("ComponentStatusListerExpansion")] public partial interface ComponentStatusListerExpansionᴅ {}
+    [GoLocalName("ComponentStatusListerExpansion", Stored = typeof(object))] public partial interface ComponentStatusListerExpansionᴅ {}
     public partial interface ConfigMapLister {}
-    [GoLocalName("ConfigMapListerExpansion")] public partial interface ConfigMapListerExpansionᴅ {}
+    [GoLocalName("ConfigMapListerExpansion", Stored = typeof(object))] public partial interface ConfigMapListerExpansionᴅ {}
     public partial interface ConfigMapNamespaceLister {}
-    [GoLocalName("ConfigMapNamespaceListerExpansion")] public partial interface ConfigMapNamespaceListerExpansionᴅ {}
+    [GoLocalName("ConfigMapNamespaceListerExpansion", Stored = typeof(object))] public partial interface ConfigMapNamespaceListerExpansionᴅ {}
     public partial interface EndpointsLister {}
-    [GoLocalName("EndpointsListerExpansion")] public partial interface EndpointsListerExpansionᴅ {}
+    [GoLocalName("EndpointsListerExpansion", Stored = typeof(object))] public partial interface EndpointsListerExpansionᴅ {}
     public partial interface EndpointsNamespaceLister {}
-    [GoLocalName("EndpointsNamespaceListerExpansion")] public partial interface EndpointsNamespaceListerExpansionᴅ {}
+    [GoLocalName("EndpointsNamespaceListerExpansion", Stored = typeof(object))] public partial interface EndpointsNamespaceListerExpansionᴅ {}
     public partial interface EventLister {}
-    [GoLocalName("EventListerExpansion")] public partial interface EventListerExpansionᴅ {}
+    [GoLocalName("EventListerExpansion", Stored = typeof(object))] public partial interface EventListerExpansionᴅ {}
     public partial interface EventNamespaceLister {}
-    [GoLocalName("EventNamespaceListerExpansion")] public partial interface EventNamespaceListerExpansionᴅ {}
+    [GoLocalName("EventNamespaceListerExpansion", Stored = typeof(object))] public partial interface EventNamespaceListerExpansionᴅ {}
     public partial interface LimitRangeLister {}
-    [GoLocalName("LimitRangeListerExpansion")] public partial interface LimitRangeListerExpansionᴅ {}
+    [GoLocalName("LimitRangeListerExpansion", Stored = typeof(object))] public partial interface LimitRangeListerExpansionᴅ {}
     public partial interface LimitRangeNamespaceLister {}
-    [GoLocalName("LimitRangeNamespaceListerExpansion")] public partial interface LimitRangeNamespaceListerExpansionᴅ {}
+    [GoLocalName("LimitRangeNamespaceListerExpansion", Stored = typeof(object))] public partial interface LimitRangeNamespaceListerExpansionᴅ {}
     public partial interface NamespaceLister {}
-    [GoLocalName("NamespaceListerExpansion")] public partial interface NamespaceListerExpansionᴅ {}
+    [GoLocalName("NamespaceListerExpansion", Stored = typeof(object))] public partial interface NamespaceListerExpansionᴅ {}
     public partial interface NodeLister {}
-    [GoLocalName("NodeListerExpansion")] public partial interface NodeListerExpansionᴅ {}
+    [GoLocalName("NodeListerExpansion", Stored = typeof(object))] public partial interface NodeListerExpansionᴅ {}
     public partial interface PersistentVolumeClaimLister {}
-    [GoLocalName("PersistentVolumeClaimListerExpansion")] public partial interface PersistentVolumeClaimListerExpansionᴅ {}
+    [GoLocalName("PersistentVolumeClaimListerExpansion", Stored = typeof(object))] public partial interface PersistentVolumeClaimListerExpansionᴅ {}
     public partial interface PersistentVolumeClaimNamespaceLister {}
-    [GoLocalName("PersistentVolumeClaimNamespaceListerExpansion")] public partial interface PersistentVolumeClaimNamespaceListerExpansionᴅ {}
+    [GoLocalName("PersistentVolumeClaimNamespaceListerExpansion", Stored = typeof(object))] public partial interface PersistentVolumeClaimNamespaceListerExpansionᴅ {}
     public partial interface PersistentVolumeLister {}
-    [GoLocalName("PersistentVolumeListerExpansion")] public partial interface PersistentVolumeListerExpansionᴅ {}
+    [GoLocalName("PersistentVolumeListerExpansion", Stored = typeof(object))] public partial interface PersistentVolumeListerExpansionᴅ {}
     public partial interface PodLister {}
-    [GoLocalName("PodListerExpansion")] public partial interface PodListerExpansionᴅ {}
+    [GoLocalName("PodListerExpansion", Stored = typeof(object))] public partial interface PodListerExpansionᴅ {}
     public partial interface PodNamespaceLister {}
-    [GoLocalName("PodNamespaceListerExpansion")] public partial interface PodNamespaceListerExpansionᴅ {}
+    [GoLocalName("PodNamespaceListerExpansion", Stored = typeof(object))] public partial interface PodNamespaceListerExpansionᴅ {}
     public partial interface PodTemplateLister {}
-    [GoLocalName("PodTemplateListerExpansion")] public partial interface PodTemplateListerExpansionᴅ {}
+    [GoLocalName("PodTemplateListerExpansion", Stored = typeof(object))] public partial interface PodTemplateListerExpansionᴅ {}
     public partial interface PodTemplateNamespaceLister {}
-    [GoLocalName("PodTemplateNamespaceListerExpansion")] public partial interface PodTemplateNamespaceListerExpansionᴅ {}
+    [GoLocalName("PodTemplateNamespaceListerExpansion", Stored = typeof(object))] public partial interface PodTemplateNamespaceListerExpansionᴅ {}
     public partial interface ReplicationControllerLister {}
     public partial interface ReplicationControllerListerExpansion {}
     public partial interface ReplicationControllerNamespaceLister {}
-    [GoLocalName("ReplicationControllerNamespaceListerExpansion")] public partial interface ReplicationControllerNamespaceListerExpansionᴅ {}
+    [GoLocalName("ReplicationControllerNamespaceListerExpansion", Stored = typeof(object))] public partial interface ReplicationControllerNamespaceListerExpansionᴅ {}
     public partial interface ResourceQuotaLister {}
-    [GoLocalName("ResourceQuotaListerExpansion")] public partial interface ResourceQuotaListerExpansionᴅ {}
+    [GoLocalName("ResourceQuotaListerExpansion", Stored = typeof(object))] public partial interface ResourceQuotaListerExpansionᴅ {}
     public partial interface ResourceQuotaNamespaceLister {}
-    [GoLocalName("ResourceQuotaNamespaceListerExpansion")] public partial interface ResourceQuotaNamespaceListerExpansionᴅ {}
+    [GoLocalName("ResourceQuotaNamespaceListerExpansion", Stored = typeof(object))] public partial interface ResourceQuotaNamespaceListerExpansionᴅ {}
     public partial interface SecretLister {}
-    [GoLocalName("SecretListerExpansion")] public partial interface SecretListerExpansionᴅ {}
+    [GoLocalName("SecretListerExpansion", Stored = typeof(object))] public partial interface SecretListerExpansionᴅ {}
     public partial interface SecretNamespaceLister {}
-    [GoLocalName("SecretNamespaceListerExpansion")] public partial interface SecretNamespaceListerExpansionᴅ {}
+    [GoLocalName("SecretNamespaceListerExpansion", Stored = typeof(object))] public partial interface SecretNamespaceListerExpansionᴅ {}
     public partial interface ServiceAccountLister {}
-    [GoLocalName("ServiceAccountListerExpansion")] public partial interface ServiceAccountListerExpansionᴅ {}
+    [GoLocalName("ServiceAccountListerExpansion", Stored = typeof(object))] public partial interface ServiceAccountListerExpansionᴅ {}
     public partial interface ServiceAccountNamespaceLister {}
-    [GoLocalName("ServiceAccountNamespaceListerExpansion")] public partial interface ServiceAccountNamespaceListerExpansionᴅ {}
+    [GoLocalName("ServiceAccountNamespaceListerExpansion", Stored = typeof(object))] public partial interface ServiceAccountNamespaceListerExpansionᴅ {}
     public partial interface ServiceLister {}
-    [GoLocalName("ServiceListerExpansion")] public partial interface ServiceListerExpansionᴅ {}
+    [GoLocalName("ServiceListerExpansion", Stored = typeof(object))] public partial interface ServiceListerExpansionᴅ {}
     public partial interface ServiceNamespaceLister {}
-    [GoLocalName("ServiceNamespaceListerExpansion")] public partial interface ServiceNamespaceListerExpansionᴅ {}
+    [GoLocalName("ServiceNamespaceListerExpansion", Stored = typeof(object))] public partial interface ServiceNamespaceListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

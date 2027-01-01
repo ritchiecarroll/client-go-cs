@@ -91,7 +91,7 @@ public static partial class inf_package
     internal partial struct rndr {}
     internal partial struct scaleQuoExact {}
     internal partial struct sclr {}
-    [GoLocalName("Rounder")] public partial interface Rounderᴅ {}
+    [GoLocalName("Rounder", Stored = typeof(go.gopkg.@in.inf.v0.inf_package.rounder))] public partial interface Rounderᴅ {}
     public partial interface rounder {}
     [GoBoxViews] public partial struct Dec {}
     public partial struct Scale {}
@@ -151,17 +151,17 @@ partial class infᴛDec {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Dec> Add(this ж<Dec> Ꮡz, ж<Dec> Ꮡx, ж<Dec> Ꮡy) => inf_package.Add⁔(Ꮡz, Ꮡx, Ꮡy);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Dec> Sub(this ж<Dec> Ꮡz, ж<Dec> Ꮡx, ж<Dec> Ꮡy) => inf_package.Sub⁔(Ꮡz, Ꮡx, Ꮡy);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Dec> Mul(this ж<Dec> Ꮡz, ж<Dec> Ꮡx, ж<Dec> Ꮡy) => inf_package.Mul⁔(Ꮡz, Ꮡx, Ꮡy);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Dec> Round(this ж<Dec> Ꮡz, ж<Dec> Ꮡx, Scale s, Rounder r) => inf_package.Round⁔(Ꮡz, Ꮡx, s, r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Dec> QuoRound(this ж<Dec> Ꮡz, ж<Dec> Ꮡx, ж<Dec> Ꮡy, Scale s, Rounder r) => inf_package.QuoRound⁔(Ꮡz, Ꮡx, Ꮡy, s, r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<Dec> quo(this ж<Dec> Ꮡz, ж<Dec> Ꮡx, ж<Dec> Ꮡy, scaler s, Rounder r) => inf_package.quo⁔(Ꮡz, Ꮡx, Ꮡy, s, r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Dec> QuoExact(this ж<Dec> Ꮡz, ж<Dec> Ꮡx, ж<Dec> Ꮡy) => inf_package.QuoExact⁔(Ꮡz, Ꮡx, Ꮡy);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static ж<Dec> Round(this ж<Dec> Ꮡz, ж<Dec> Ꮡx, Scale s, Rounder r) => inf_package.Round⁔(Ꮡz, Ꮡx, s, r);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static ж<Dec> QuoRound(this ж<Dec> Ꮡz, ж<Dec> Ꮡx, ж<Dec> Ꮡy, Scale s, Rounder r) => inf_package.QuoRound⁔(Ꮡz, Ꮡx, Ꮡy, s, r);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ж<Dec> quo(this ж<Dec> Ꮡz, ж<Dec> Ꮡx, ж<Dec> Ꮡy, scaler s, Rounder r) => inf_package.quo⁔(Ꮡz, Ꮡx, Ꮡy, s, r);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static ж<Dec> QuoExact(this ж<Dec> Ꮡz, ж<Dec> Ꮡx, ж<Dec> Ꮡy) => inf_package.QuoExact⁔(Ꮡz, Ꮡx, Ꮡy);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<Dec>, ж<big.Int>, ж<big.Int>) quoRem(this ж<Dec> Ꮡz, ж<Dec> Ꮡx, ж<Dec> Ꮡy, Scale s, bool useRem, ж<big.Int> ᏑremNum, ж<big.Int> ᏑremDen) => inf_package.quoRem⁔(Ꮡz, Ꮡx, Ꮡy, s, useRem, ᏑremNum, ᏑremDen);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<Dec> rescale(this ж<Dec> Ꮡx, Scale newScale) => inf_package.rescale⁔(Ꮡx, newScale);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string String(this ж<Dec> Ꮡx) => inf_package.String⁔(Ꮡx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Format(this ж<Dec> Ꮡx, fmt.State s, rune ch) => inf_package.Format⁔(Ꮡx, s, ch);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<Dec>, error) scan(this ж<Dec> Ꮡz, io.RuneScanner r) => inf_package.scan⁔(Ꮡz, r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<Dec>, bool) SetString(this ж<Dec> Ꮡz, @string s) => inf_package.SetString⁔(Ꮡz, s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Scan(this ж<Dec> Ꮡz, fmt.ScanState s, rune ch) => inf_package.Scan⁔(Ꮡz, s, ch);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Scan(this ж<Dec> Ꮡz, fmt.ScanState s, rune ch) => inf_package.Scan⁔(Ꮡz, s, ch);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) GobEncode(this ж<Dec> Ꮡx) => inf_package.GobEncode⁔(Ꮡx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error GobDecode(this ж<Dec> Ꮡz, slice<byte> buf) => inf_package.GobDecode⁔(Ꮡz, buf);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) MarshalText(this ж<Dec> Ꮡx) => inf_package.MarshalText⁔(Ꮡx);
@@ -169,7 +169,7 @@ partial class infᴛDec {
 }
 partial class infᴛrndr {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool UseRemainder(this rndr r) => inf_package.UseRemainder⁔(r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<Dec> Round(this rndr r, ж<Dec> Ꮡz, ж<Dec> Ꮡquo, ж<big.Int> ᏑremNum, ж<big.Int> ᏑremDen) => inf_package.Round⁔(r, Ꮡz, Ꮡquo, ᏑremNum, ᏑremDen);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ж<Dec> Round(this rndr r, ж<Dec> Ꮡz, ж<Dec> Ꮡquo, ж<big.Int> ᏑremNum, ж<big.Int> ᏑremDen) => inf_package.Round⁔(r, Ꮡz, Ꮡquo, ᏑremNum, ᏑremDen);
 }
 partial class infᴛscaleQuoExact {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Scale Scale(this scaleQuoExact sqe, ж<Dec> Ꮡx, ж<Dec> Ꮡy) => inf_package.Scale⁔(sqe, Ꮡx, Ꮡy);

@@ -93,7 +93,7 @@ public static partial class v1_package
     internal partial struct podDisruptionBudgetTypedInformerAdapter {}
     internal partial struct version {}
     public partial interface Interface {}
-    [GoLocalName("PodDisruptionBudgetIndexInformer")] public partial interface PodDisruptionBudgetIndexInformerᴅ {}
+    [GoLocalName("PodDisruptionBudgetIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.policy.v1_package.PodDisruptionBudget>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.policy.v1_package.PodDisruptionBudget>>>))] public partial interface PodDisruptionBudgetIndexInformerᴅ {}
     public partial interface PodDisruptionBudgetInformer {}
     public partial interface TypedPodDisruptionBudgetInformer {}
     // </TypeAccessibility>
@@ -137,10 +137,10 @@ public static partial class v1_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1ᴛpodDisruptionBudgetInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref podDisruptionBudgetInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<podDisruptionBudgetInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static PodDisruptionBudgetIndexInformer TypedInformer(this ж<podDisruptionBudgetInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static policyv1.PodDisruptionBudgetLister Lister(this ж<podDisruptionBudgetInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref podDisruptionBudgetInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<podDisruptionBudgetInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static PodDisruptionBudgetIndexInformer TypedInformer(this ж<podDisruptionBudgetInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static policyv1.PodDisruptionBudgetLister Lister(this ж<podDisruptionBudgetInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
 }
 partial class v1ᴛpodDisruptionBudgetTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static PodDisruptionBudgetIndexInformer TypedInformer(this ref podDisruptionBudgetTypedInformerAdapter a) => v1_package.TypedInformer⁔(ref a);

@@ -131,14 +131,14 @@ public static partial class v1beta1_package
     internal partial struct roleInformer {}
     internal partial struct roleTypedInformerAdapter {}
     internal partial struct version {}
-    [GoLocalName("ClusterRoleBindingIndexInformer")] public partial interface ClusterRoleBindingIndexInformerᴅ {}
+    [GoLocalName("ClusterRoleBindingIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.rbac.v1beta1_package.ClusterRoleBinding>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.rbac.v1beta1_package.ClusterRoleBinding>>>))] public partial interface ClusterRoleBindingIndexInformerᴅ {}
     public partial interface ClusterRoleBindingInformer {}
-    [GoLocalName("ClusterRoleIndexInformer")] public partial interface ClusterRoleIndexInformerᴅ {}
+    [GoLocalName("ClusterRoleIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.rbac.v1beta1_package.ClusterRole>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.rbac.v1beta1_package.ClusterRole>>>))] public partial interface ClusterRoleIndexInformerᴅ {}
     public partial interface ClusterRoleInformer {}
     public partial interface Interface {}
-    [GoLocalName("RoleBindingIndexInformer")] public partial interface RoleBindingIndexInformerᴅ {}
+    [GoLocalName("RoleBindingIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.rbac.v1beta1_package.RoleBinding>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.rbac.v1beta1_package.RoleBinding>>>))] public partial interface RoleBindingIndexInformerᴅ {}
     public partial interface RoleBindingInformer {}
-    [GoLocalName("RoleIndexInformer")] public partial interface RoleIndexInformerᴅ {}
+    [GoLocalName("RoleIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.rbac.v1beta1_package.Role>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.rbac.v1beta1_package.Role>>>))] public partial interface RoleIndexInformerᴅ {}
     public partial interface RoleInformer {}
     public partial interface TypedClusterRoleBindingInformer {}
     public partial interface TypedClusterRoleInformer {}
@@ -191,37 +191,37 @@ public static partial class v1beta1_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1beta1ᴛclusterRoleBindingInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref clusterRoleBindingInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<clusterRoleBindingInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ClusterRoleBindingIndexInformer TypedInformer(this ж<clusterRoleBindingInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static rbacv1beta1.ClusterRoleBindingLister Lister(this ж<clusterRoleBindingInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref clusterRoleBindingInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<clusterRoleBindingInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ClusterRoleBindingIndexInformer TypedInformer(this ж<clusterRoleBindingInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static rbacv1beta1.ClusterRoleBindingLister Lister(this ж<clusterRoleBindingInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
 }
 partial class v1beta1ᴛclusterRoleBindingTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ClusterRoleBindingIndexInformer TypedInformer(this ref clusterRoleBindingTypedInformerAdapter a) => v1beta1_package.TypedInformer⁔(ref a);
 }
 partial class v1beta1ᴛclusterRoleInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref clusterRoleInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<clusterRoleInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ClusterRoleIndexInformer TypedInformer(this ж<clusterRoleInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static rbacv1beta1.ClusterRoleLister Lister(this ж<clusterRoleInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref clusterRoleInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<clusterRoleInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ClusterRoleIndexInformer TypedInformer(this ж<clusterRoleInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static rbacv1beta1.ClusterRoleLister Lister(this ж<clusterRoleInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
 }
 partial class v1beta1ᴛclusterRoleTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ClusterRoleIndexInformer TypedInformer(this ref clusterRoleTypedInformerAdapter a) => v1beta1_package.TypedInformer⁔(ref a);
 }
 partial class v1beta1ᴛroleBindingInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref roleBindingInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<roleBindingInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static RoleBindingIndexInformer TypedInformer(this ж<roleBindingInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static rbacv1beta1.RoleBindingLister Lister(this ж<roleBindingInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref roleBindingInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<roleBindingInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static RoleBindingIndexInformer TypedInformer(this ж<roleBindingInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static rbacv1beta1.RoleBindingLister Lister(this ж<roleBindingInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
 }
 partial class v1beta1ᴛroleBindingTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static RoleBindingIndexInformer TypedInformer(this ref roleBindingTypedInformerAdapter a) => v1beta1_package.TypedInformer⁔(ref a);
 }
 partial class v1beta1ᴛroleInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref roleInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<roleInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static RoleIndexInformer TypedInformer(this ж<roleInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static rbacv1beta1.RoleLister Lister(this ж<roleInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref roleInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<roleInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static RoleIndexInformer TypedInformer(this ж<roleInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static rbacv1beta1.RoleLister Lister(this ж<roleInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
 }
 partial class v1beta1ᴛroleTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static RoleIndexInformer TypedInformer(this ref roleTypedInformerAdapter a) => v1beta1_package.TypedInformer⁔(ref a);

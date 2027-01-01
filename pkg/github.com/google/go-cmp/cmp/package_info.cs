@@ -35,7 +35,6 @@ using System.Runtime.CompilerServices;
 // <ExportedTypeAliases>
 [assembly: GoDynamicTypeLift("6769746875622e636f6d2f676f6f676c652f676f2d636d702f636d702e66696c7465726564", "processOption_filtered")]
 [assembly: GoDynamicTypeLift("696e746572666163657b506f705374657028293b205075736853746570286769746875622e636f6d2f676f6f676c652f676f2d636d702f636d702e5061746853746570293b205265706f7274286769746875622e636f6d2f676f6f676c652f676f2d636d702f636d702e526573756c74297d", "Reporter_r")]
-[assembly: GoDynamicTypeLift("696e746572666163657b697346696c7465726564282920626f6f6c7d", "processOption_filtered")]
 // </ExportedTypeAliases>
 
 // As types are cast to interfaces in Go source code, the go2cs code converter
@@ -341,7 +340,7 @@ partial class cmpᴛcommentString {
 }
 partial class cmpᴛcomparer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool isFiltered(this ref comparer cm) => cmp_package.isFiltered⁔(ref cm);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static applicableOption filter(this ж<comparer> Ꮡcm, ж<state> _Δp1, reflect.Type t, reflect.Value _Δp3, reflect.Value _Δp4) => cmp_package.filter⁔(Ꮡcm, _Δp1, t, _Δp3, _Δp4);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static applicableOption filter(this ж<comparer> Ꮡcm, ж<state> _Δp1, reflect.Type t, reflect.Value _Δp3, reflect.Value _Δp4) => cmp_package.filter⁔(Ꮡcm, _Δp1, t, _Δp3, _Δp4);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void apply(this ref comparer cm, ж<state> Ꮡs, reflect.Value vx, reflect.Value vy) => cmp_package.apply⁔(ref cm, Ꮡs, vx, vy);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string String(this comparer cm) => cmp_package.String⁔(cm);
 }
@@ -352,7 +351,7 @@ partial class cmpᴛdefaultReporter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void PushStep(this ref defaultReporter r, PathStep ps) => cmp_package.PushStep⁔(ref r, ps);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Report(this ref defaultReporter r, Result rs) => cmp_package.Report⁔(ref r, rs);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void PopStep(this ref defaultReporter r) => cmp_package.PopStep⁔(ref r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string String(this ref defaultReporter r) => cmp_package.String⁔(ref r);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static @string String(this ref defaultReporter r) => cmp_package.String⁔(ref r);
 }
 partial class cmpᴛdiffStats {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsZero(this diffStats s) => cmp_package.IsZero⁔(s);
@@ -390,7 +389,7 @@ partial class cmpᴛindentMode {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<byte> appendIndent(this indentMode n, slice<byte> b, diffMode d) => cmp_package.appendIndent⁔(n, b, d);
 }
 partial class cmpᴛpathFilter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static applicableOption filter(this pathFilter f, ж<state> Ꮡs, reflect.Type t, reflect.Value vx, reflect.Value vy) => cmp_package.filter⁔(f, Ꮡs, t, vx, vy);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static applicableOption filter(this pathFilter f, ж<state> Ꮡs, reflect.Type t, reflect.Value vx, reflect.Value vy) => cmp_package.filter⁔(f, Ꮡs, t, vx, vy);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string String(this pathFilter f) => cmp_package.String⁔(f);
 }
 partial class cmpᴛpathStep {
@@ -421,10 +420,10 @@ partial class cmpᴛstate {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void processOption(this ref state s, Option opt) => cmp_package.processOption⁔(ref s, opt);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static diff.Result statelessCompare(this ж<state> Ꮡs, PathStep step) => cmp_package.statelessCompare⁔(Ꮡs, step);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void compareAny(this ж<state> Ꮡs, PathStep step) => cmp_package.compareAny⁔(Ꮡs, step);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool tryOptions(this ж<state> Ꮡs, reflect.Type t, reflect.Value vx, reflect.Value vy) => cmp_package.tryOptions⁔(Ꮡs, t, vx, vy);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool tryMethod(this ref state s, reflect.Type t, reflect.Value vx, reflect.Value vy) => cmp_package.tryMethod⁔(ref s, t, vx, vy);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static reflect.Value callTRFunc(this ж<state> Ꮡs, reflect.Value f, reflect.Value v, Transform step) => cmp_package.callTRFunc⁔(Ꮡs, f, v, step);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool callTTBFunc(this ref state s, reflect.Value f, reflect.Value x, reflect.Value y) => cmp_package.callTTBFunc⁔(ref s, f, x, y);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool tryOptions(this ж<state> Ꮡs, reflect.Type t, reflect.Value vx, reflect.Value vy) => cmp_package.tryOptions⁔(Ꮡs, t, vx, vy);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool tryMethod(this ref state s, reflect.Type t, reflect.Value vx, reflect.Value vy) => cmp_package.tryMethod⁔(ref s, t, vx, vy);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static reflect.Value callTRFunc(this ж<state> Ꮡs, reflect.Value f, reflect.Value v, Transform step) => cmp_package.callTRFunc⁔(Ꮡs, f, v, step);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool callTTBFunc(this ref state s, reflect.Value f, reflect.Value x, reflect.Value y) => cmp_package.callTTBFunc⁔(ref s, f, x, y);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void compareStruct(this ж<state> Ꮡs, reflect.Type t, reflect.Value vx, reflect.Value vy) => cmp_package.compareStruct⁔(Ꮡs, t, vx, vy);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void compareSlice(this ж<state> Ꮡs, reflect.Type t, reflect.Value vx, reflect.Value vy) => cmp_package.compareSlice⁔(Ꮡs, t, vx, vy);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void compareMap(this ж<state> Ꮡs, reflect.Type t, reflect.Value vx, reflect.Value vy) => cmp_package.compareMap⁔(Ꮡs, t, vx, vy);
@@ -440,25 +439,25 @@ partial class cmpᴛtextLine {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<byte> formatExpandedTo(this textLine s, slice<byte> b, diffMode _Δp2, indentMode _Δp3) => cmp_package.formatExpandedTo⁔(s, b, _Δp2, _Δp3);
 }
 partial class cmpᴛtextList {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void AppendEllipsis(this ref textList s, diffStats ds) => cmp_package.AppendEllipsis⁔(ref s, ds);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void AppendEllipsis(this ref textList s, diffStats ds) => cmp_package.AppendEllipsis⁔(ref s, ds);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint /*n*/ Len(this textList s) => cmp_package.Len⁔(s);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Equal(this textList s1, textNode s2) => cmp_package.Equal⁔(s1, s2);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string String(this textList s) => cmp_package.String⁔(s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static @string String(this textList s) => cmp_package.String⁔(s);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, textNode) formatCompactTo(this textList s, slice<byte> b, diffMode d) => cmp_package.formatCompactTo⁔(s, b, d);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<byte> formatExpandedTo(this textList s, slice<byte> b, diffMode d, indentMode n) => cmp_package.formatExpandedTo⁔(s, b, d, n);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<repeatCount> alignLens(this textList s, Func<textRecord, bool> skipFunc, Func<textRecord, nint> lenFunc) => cmp_package.alignLens⁔(s, skipFunc, lenFunc);
 }
 partial class cmpᴛtextWrap {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint Len(this ref textWrap s) => cmp_package.Len⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Equal(this ref textWrap s1, textNode s2) => cmp_package.Equal⁔(ref s1, s2);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string String(this ж<textWrap> Ꮡs) => cmp_package.String⁔(Ꮡs);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, textNode) formatCompactTo(this ж<textWrap> Ꮡs, slice<byte> b, diffMode d) => cmp_package.formatCompactTo⁔(Ꮡs, b, d);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<byte> formatExpandedTo(this ref textWrap s, slice<byte> b, diffMode d, indentMode n) => cmp_package.formatExpandedTo⁔(ref s, b, d, n);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static nint Len(this ref textWrap s) => cmp_package.Len⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool Equal(this ref textWrap s1, textNode s2) => cmp_package.Equal⁔(ref s1, s2);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static @string String(this ж<textWrap> Ꮡs) => cmp_package.String⁔(Ꮡs);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (slice<byte>, textNode) formatCompactTo(this ж<textWrap> Ꮡs, slice<byte> b, diffMode d) => cmp_package.formatCompactTo⁔(Ꮡs, b, d);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static slice<byte> formatExpandedTo(this ref textWrap s, slice<byte> b, diffMode d, indentMode n) => cmp_package.formatExpandedTo⁔(ref s, b, d, n);
 }
 partial class cmpᴛtransformer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool isFiltered(this ref transformer tr) => cmp_package.isFiltered⁔(ref tr);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static applicableOption filter(this ж<transformer> Ꮡtr, ж<state> Ꮡs, reflect.Type t, reflect.Value _Δp3, reflect.Value _Δp4) => cmp_package.filter⁔(Ꮡtr, Ꮡs, t, _Δp3, _Δp4);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void apply(this ж<transformer> Ꮡtr, ж<state> Ꮡs, reflect.Value vx, reflect.Value vy) => cmp_package.apply⁔(Ꮡtr, Ꮡs, vx, vy);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void apply(this ж<transformer> Ꮡtr, ж<state> Ꮡs, reflect.Value vx, reflect.Value vy) => cmp_package.apply⁔(Ꮡtr, Ꮡs, vx, vy);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string String(this transformer tr) => cmp_package.String⁔(tr);
 }
 partial class cmpᴛvalidator {
@@ -471,7 +470,7 @@ partial class cmpᴛvalueNode {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<valueNode> /*parent*/ PopStep(this ref valueNode child) => cmp_package.PopStep⁔(ref child);
 }
 partial class cmpᴛvaluesFilter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static applicableOption filter(this valuesFilter f, ж<state> Ꮡs, reflect.Type t, reflect.Value vx, reflect.Value vy) => cmp_package.filter⁔(f, Ꮡs, t, vx, vy);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static applicableOption filter(this valuesFilter f, ж<state> Ꮡs, reflect.Type t, reflect.Value vx, reflect.Value vy) => cmp_package.filter⁔(f, Ꮡs, t, vx, vy);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string String(this valuesFilter f) => cmp_package.String⁔(f);
 }
 // </MethodForwarders>

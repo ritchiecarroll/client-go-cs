@@ -184,19 +184,19 @@ public static partial class proxy_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class proxyᴛTransport {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<http.Response>, error) RoundTrip(this ж<Transport> Ꮡt, ж<http.Request> Ꮡreq) => proxy_package.RoundTrip⁔(Ꮡt, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<http.Response>, error) RoundTrip(this ж<Transport> Ꮡt, ж<http.Request> Ꮡreq) => proxy_package.RoundTrip⁔(Ꮡt, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static http.RoundTripper WrappedRoundTripper(this ref Transport rt) => proxy_package.WrappedRoundTripper⁔(ref rt);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string rewriteURL(this ref Transport t, ж<url.URL> Ꮡurl, ж<url.URL> ᏑsourceURL, @string sourceRequestHost) => proxy_package.rewriteURL⁔(ref t, Ꮡurl, ᏑsourceURL, sourceRequestHost);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Response>, error) rewriteResponse(this ж<Transport> Ꮡt, ж<http.Request> Ꮡreq, ж<http.Response> Ꮡresp) => proxy_package.rewriteResponse⁔(Ꮡt, Ꮡreq, Ꮡresp);
 }
 partial class proxyᴛUpgradeAwareHandler {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void ServeHTTP(this ж<UpgradeAwareHandler> Ꮡh, http.ResponseWriter w, ж<http.Request> Ꮡreq) => proxy_package.ServeHTTP⁔(Ꮡh, w, Ꮡreq);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool tryUpgrade(this ж<UpgradeAwareHandler> Ꮡh, http.ResponseWriter w, ж<http.Request> Ꮡreq) => proxy_package.tryUpgrade⁔(Ꮡh, w, Ꮡreq);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (global::go.net_package.Conn, error) DialForUpgrade(this ref UpgradeAwareHandler h, ж<http.Request> Ꮡreq) => proxy_package.DialForUpgrade⁔(ref h, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool tryUpgrade(this ж<UpgradeAwareHandler> Ꮡh, http.ResponseWriter w, ж<http.Request> Ꮡreq) => proxy_package.tryUpgrade⁔(Ꮡh, w, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (global::go.net_package.Conn, error) DialForUpgrade(this ref UpgradeAwareHandler h, ж<http.Request> Ꮡreq) => proxy_package.DialForUpgrade⁔(ref h, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.RoundTripper defaultProxyTransport(this ref UpgradeAwareHandler h, ж<url.URL> Ꮡurl, http.RoundTripper internalTransport) => proxy_package.defaultProxyTransport⁔(ref h, Ꮡurl, internalTransport);
 }
 partial class proxyᴛcorsRemovingTransport {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Response>, error) RoundTrip(this ref corsRemovingTransport rt, ж<http.Request> Ꮡreq) => proxy_package.RoundTrip⁔(ref rt, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<http.Response>, error) RoundTrip(this ref corsRemovingTransport rt, ж<http.Request> Ꮡreq) => proxy_package.RoundTrip⁔(ref rt, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.RoundTripper WrappedRoundTripper(this ref corsRemovingTransport rt) => proxy_package.WrappedRoundTripper⁔(ref rt);
 }
 partial class proxyᴛnoSuppressPanicError {
@@ -206,10 +206,10 @@ partial class proxyᴛonewayRoundTripper {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Response>, error) RoundTrip(this onewayRoundTripper _, ж<http.Request> Ꮡreq) => proxy_package.RoundTrip⁔(_, Ꮡreq);
 }
 partial class proxyᴛsimpleResponder {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Error(this simpleResponder r, http.ResponseWriter w, ж<http.Request> Ꮡreq, error err) => proxy_package.Error⁔(r, w, Ꮡreq, err);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Error(this simpleResponder r, http.ResponseWriter w, ж<http.Request> Ꮡreq, error err) => proxy_package.Error⁔(r, w, Ꮡreq, err);
 }
 partial class proxyᴛupgradeRequestRoundTripper {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.RoundTripper WrappedRoundTripper(this ref upgradeRequestRoundTripper rt) => proxy_package.WrappedRoundTripper⁔(ref rt);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Request>, error) WrapRequest(this ref upgradeRequestRoundTripper rt, ж<http.Request> Ꮡreq) => proxy_package.WrapRequest⁔(ref rt, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<http.Request>, error) WrapRequest(this ref upgradeRequestRoundTripper rt, ж<http.Request> Ꮡreq) => proxy_package.WrapRequest⁔(ref rt, Ꮡreq);
 }
 // </MethodForwarders>

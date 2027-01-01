@@ -77,9 +77,9 @@ public static partial class v1beta1_package
     internal partial struct cronJobLister {}
     internal partial struct cronJobNamespaceLister {}
     public partial interface CronJobLister {}
-    [GoLocalName("CronJobListerExpansion")] public partial interface CronJobListerExpansionᴅ {}
+    [GoLocalName("CronJobListerExpansion", Stored = typeof(object))] public partial interface CronJobListerExpansionᴅ {}
     public partial interface CronJobNamespaceLister {}
-    [GoLocalName("CronJobNamespaceListerExpansion")] public partial interface CronJobNamespaceListerExpansionᴅ {}
+    [GoLocalName("CronJobNamespaceListerExpansion", Stored = typeof(object))] public partial interface CronJobNamespaceListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

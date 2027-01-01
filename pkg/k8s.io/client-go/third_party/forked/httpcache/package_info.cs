@@ -141,8 +141,8 @@ partial class httpcacheᴛTransport {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<http.Response> resp, error err) RoundTrip(this ж<Transport> Ꮡt, ж<http.Request> Ꮡreq) => httpcache_package.RoundTrip⁔(Ꮡt, Ꮡreq);
 }
 partial class httpcacheᴛcachingReadCloser {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint n, error err) Read(this ref cachingReadCloser r, slice<byte> p) => httpcache_package.Read⁔(ref r, p);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref cachingReadCloser r) => httpcache_package.Close⁔(ref r);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint n, error err) Read(this ref cachingReadCloser r, slice<byte> p) => httpcache_package.Read⁔(ref r, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref cachingReadCloser r) => httpcache_package.Close⁔(ref r);
 }
 partial class httpcacheᴛrealClock {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static time.Duration since(this ref realClock c, time.Time d) => httpcache_package.since⁔(ref c, d);

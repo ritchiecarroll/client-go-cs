@@ -161,7 +161,7 @@ internal static ValidationErrors /*errs*/ visitListItems⁔(/*this*/ ж<validati
         var v2 = v.prepareDescent(t.ElementType);
         v2.value = child;
         var peʗ1 = pe;
-        errs = appendꓸꓸꓸ(errs, v2.validate(() => peʗ1.String()));
+        errs = appendꓸꓸꓸ(errs, v2.validate([GoWrapper("PathElement.String-fm", "sigs.k8s.io/structured-merge-diff/v6/fieldpath")] () => peʗ1.String()));
         v.finishDescent(v2);
         iᴛ1 = i;
     }
@@ -200,12 +200,12 @@ internal static ValidationErrors /*errs*/ visitMapItems⁔(/*this*/ ж<validatin
             errs = appendꓸꓸꓸ(errs, evalᴛ3);
             return false;
         }
-        var v2 = Ꮡv.Value.prepareDescent(tr);
+        var v2 = Ꮡv.prepareDescent(tr);
         v2.value = val;
         var peʗ1 = pe;
         var evalᴛ4 = v2.validate([GoFunc("(*validatingObjectWalker).visitMapItems.func1.1")] () => peʗ1.String());
         errs = appendꓸꓸꓸ(errs, evalᴛ4);
-        Ꮡv.Value.finishDescent(v2);
+        Ꮡv.finishDescent(v2);
         return true;
     });
     return errs;

@@ -98,7 +98,7 @@ public static partial class protoreflect_package
     // via declarations below.
 
     // <TypeAccessibility>
-    [GoLocalName("doNotImplement")] internal partial interface doNotImplementᴅ {}
+    [GoLocalName("doNotImplement", Stored = typeof(go.google.golang.org.protobuf.@internal.pragma_package.DoNotImplement))] internal partial interface doNotImplementᴅ {}
     internal partial struct ifaceHeader {}
     public partial interface Descriptor {}
     public partial interface Enum {}
@@ -254,8 +254,8 @@ partial class protoreflectᴛRawFields {
 partial class protoreflectᴛSourcePath {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Equal(this SourcePath p1, SourcePath p2) => protoreflect_package.Equal⁔(p1, p2);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string String(this SourcePath pʗp) => protoreflect_package.String⁔(pʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<byte> appendSingularField(this ж<SourcePath> Ꮡp, slice<byte> b, @string name, appendFunc f) => protoreflect_package.appendSingularField⁔(Ꮡp, b, name, f);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<byte> appendRepeatedField(this ж<SourcePath> Ꮡp, slice<byte> b, @string name, appendFunc f) => protoreflect_package.appendRepeatedField⁔(Ꮡp, b, name, f);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static slice<byte> appendSingularField(this ж<SourcePath> Ꮡp, slice<byte> b, @string name, appendFunc f) => protoreflect_package.appendSingularField⁔(Ꮡp, b, name, f);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static slice<byte> appendRepeatedField(this ж<SourcePath> Ꮡp, slice<byte> b, @string name, appendFunc f) => protoreflect_package.appendRepeatedField⁔(Ꮡp, b, name, f);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<byte> appendFileDescriptorProto(this ж<SourcePath> Ꮡp, slice<byte> b) => protoreflect_package.appendFileDescriptorProto⁔(Ꮡp, b);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<byte> appendDescriptorProto(this ж<SourcePath> Ꮡp, slice<byte> b) => protoreflect_package.appendDescriptorProto⁔(Ꮡp, b);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<byte> appendEnumDescriptorProto(this ж<SourcePath> Ꮡp, slice<byte> b) => protoreflect_package.appendEnumDescriptorProto⁔(Ꮡp, b);

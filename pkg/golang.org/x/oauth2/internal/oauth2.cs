@@ -21,7 +21,8 @@ public static (ж<rsa.PrivateKey>, error) ParseKey(slice<byte> key) {
     }
     var (parsedKey, err) = x509.ParsePKCS8PrivateKey(key);
     if (err != nil) {
-        (parsedKey, err) = x509.ParsePKCS1PrivateKey(key);
+        (var parsedKeyᴛ1, err) = x509.ParsePKCS1PrivateKey(key);
+        parsedKey = parsedKeyᴛ1.OrTypedNil();
         if (err != nil) {
             return (default, fmt.Errorf("private key should be a PEM or plain PKCS1 or PKCS8; parse error: %v"u8, err));
         }

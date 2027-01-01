@@ -126,7 +126,7 @@ public static partial class errors_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class errorsᴛErrorReporter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static runtime.Object AsObject(this ref ErrorReporter r, error err) => errors_package.AsObject⁔(ref r, err);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static runtime.Object AsObject(this ref ErrorReporter r, error err) => errors_package.AsObject⁔(ref r, err);
 }
 partial class errorsᴛStatusError {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this ref StatusError e) => errors_package.Error⁔(ref e);

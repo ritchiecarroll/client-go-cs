@@ -120,8 +120,8 @@ partial class connrotationᴛConnectionTracker {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static net.Conn Track(this ж<ConnectionTracker> Ꮡc, net.Conn conn) => connrotation_package.Track⁔(Ꮡc, conn);
 }
 partial class connrotationᴛDialer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (net.Conn, error) Dial(this ref Dialer d, @string network, @string address) => connrotation_package.Dial⁔(ref d, network, address);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (net.Conn, error) DialContext(this ref Dialer d, context.Context ctx, @string network, @string address) => connrotation_package.DialContext⁔(ref d, ctx, network, address);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (net.Conn, error) Dial(this ref Dialer d, @string network, @string address) => connrotation_package.Dial⁔(ref d, network, address);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (net.Conn, error) DialContext(this ref Dialer d, context.Context ctx, @string network, @string address) => connrotation_package.DialContext⁔(ref d, ctx, network, address);
 }
 partial class connrotationᴛclosableConn {
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static net.Addr LocalAddr(this closableConn recvᴛ) => connrotation_package.LocalAddr⁔(recvᴛ);
@@ -131,6 +131,6 @@ partial class connrotationᴛclosableConn {
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error SetReadDeadline(this closableConn recvᴛ, time.Time t) => connrotation_package.SetReadDeadline⁔(recvᴛ, t);
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error SetWriteDeadline(this closableConn recvᴛ, time.Time t) => connrotation_package.SetWriteDeadline⁔(recvᴛ, t);
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Write(this closableConn recvᴛ, slice<byte> b) => connrotation_package.Write⁔(recvᴛ, b);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref closableConn c) => connrotation_package.Close⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref closableConn c) => connrotation_package.Close⁔(ref c);
 }
 // </MethodForwarders>

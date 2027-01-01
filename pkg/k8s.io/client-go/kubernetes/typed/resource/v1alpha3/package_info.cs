@@ -82,10 +82,10 @@ public static partial class v1alpha3_package
     // <TypeAccessibility>
     internal partial struct deviceTaintRules {}
     internal partial struct resourcePoolStatusRequests {}
-    [GoLocalName("DeviceTaintRuleExpansion")] public partial interface DeviceTaintRuleExpansionᴅ {}
+    [GoLocalName("DeviceTaintRuleExpansion", Stored = typeof(object))] public partial interface DeviceTaintRuleExpansionᴅ {}
     public partial interface DeviceTaintRuleInterface {}
     public partial interface DeviceTaintRulesGetter {}
-    [GoLocalName("ResourcePoolStatusRequestExpansion")] public partial interface ResourcePoolStatusRequestExpansionᴅ {}
+    [GoLocalName("ResourcePoolStatusRequestExpansion", Stored = typeof(object))] public partial interface ResourcePoolStatusRequestExpansionᴅ {}
     public partial interface ResourcePoolStatusRequestInterface {}
     public partial interface ResourcePoolStatusRequestsGetter {}
     public partial interface ResourceV1alpha3Interface {}

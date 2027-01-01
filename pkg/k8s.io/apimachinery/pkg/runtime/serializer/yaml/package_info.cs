@@ -116,6 +116,6 @@ partial class yamlᴛSimpleMetaFactory {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<schema.GroupVersionKind>, error) Interpret(this SimpleMetaFactory _, slice<byte> data) => yaml_package.Interpret⁔(_, data);
 }
 partial class yamlᴛyamlSerializer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, ж<schema.GroupVersionKind>, error) Decode(this yamlSerializer c, slice<byte> data, ж<schema.GroupVersionKind> Ꮡgvk, runtime.Object into) => yaml_package.Decode⁔(c, data, Ꮡgvk, into);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Object, ж<schema.GroupVersionKind>, error) Decode(this yamlSerializer c, slice<byte> data, ж<schema.GroupVersionKind> Ꮡgvk, runtime.Object into) => yaml_package.Decode⁔(c, data, Ꮡgvk, into);
 }
 // </MethodForwarders>

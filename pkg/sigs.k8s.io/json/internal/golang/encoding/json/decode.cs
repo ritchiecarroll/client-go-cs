@@ -522,7 +522,7 @@ internal static error object⁔(/*this*/ ж<decodeState> Ꮡd, reflect.Value v) 
                     ᏑseenKeys.ValueSlot = new map<@string, EmptyStruct>{};
                 }
                 var (_, seen) = ᏑseenKeys.ValueSlot[fieldName, ꟷ]; if (seen) {
-                    Ꮡd.Value.saveStrictError(Ꮡd.Value.newFieldError(duplicateStrictErrType, fieldName));
+                    Ꮡd.saveStrictError(Ꮡd.newFieldError(duplicateStrictErrType, fieldName));
                 } else {
                     ᏑseenKeys.ValueSlot[fieldName] = new EmptyStruct();
                 }
@@ -538,7 +538,7 @@ internal static error object⁔(/*this*/ ж<decodeState> Ꮡd, reflect.Value v) 
                 uint64 seenKeys = default;
                 checkDuplicateField = [GoFunc("(*decodeState).object.func2")] (nint fieldNameIndex, @string fieldName) => {
                     if ((seenKeys & (((uint64)1).Lsh((int64)(fieldNameIndex)))) != 0) {
-                        Ꮡd.Value.saveStrictError(Ꮡd.Value.newFieldError(duplicateStrictErrType, fieldName));
+                        Ꮡd.saveStrictError(Ꮡd.newFieldError(duplicateStrictErrType, fieldName));
                     } else {
                         seenKeys = seenKeys | (((uint64)1).Lsh((int64)(fieldNameIndex)));
                     }
@@ -551,7 +551,7 @@ internal static error object⁔(/*this*/ ж<decodeState> Ꮡd, reflect.Value v) 
                         ᏑseenIndexes.ValueSlot = new slice<bool>(len(fieldsʗ1.list));
                     }
                     if (ᏑseenIndexes.ValueSlot[fieldNameIndex]) {
-                        Ꮡd.Value.saveStrictError(Ꮡd.Value.newFieldError(duplicateStrictErrType, fieldName));
+                        Ꮡd.saveStrictError(Ꮡd.newFieldError(duplicateStrictErrType, fieldName));
                     } else {
                         ᏑseenIndexes.ValueSlot[fieldNameIndex] = true;
                     }

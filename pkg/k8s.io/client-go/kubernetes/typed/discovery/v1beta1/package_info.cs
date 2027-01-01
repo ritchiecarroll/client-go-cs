@@ -78,7 +78,7 @@ public static partial class v1beta1_package
     // <TypeAccessibility>
     internal partial struct endpointSlices {}
     public partial interface DiscoveryV1beta1Interface {}
-    [GoLocalName("EndpointSliceExpansion")] public partial interface EndpointSliceExpansionᴅ {}
+    [GoLocalName("EndpointSliceExpansion", Stored = typeof(object))] public partial interface EndpointSliceExpansionᴅ {}
     public partial interface EndpointSliceInterface {}
     public partial interface EndpointSlicesGetter {}
     public partial struct DiscoveryV1beta1Client {}

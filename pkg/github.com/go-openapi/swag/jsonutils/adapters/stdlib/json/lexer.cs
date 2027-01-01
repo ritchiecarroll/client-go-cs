@@ -273,7 +273,7 @@ internal static any Number⁔(/*this*/ ref jlexer l) {
         @string n = tok.Token._<stdjson.Number>().String();
         var (f, _) = strconv.ParseFloat(n, 64);
         if (conv.IsFloat64AJSONInteger(f)) {
-            return (int64)math.Trunc(f);
+            return trunc<int64>(math.Trunc(f));
         }
 
         return f;
@@ -281,7 +281,7 @@ internal static any Number⁔(/*this*/ ref jlexer l) {
     case var ᴛ when ᴛ == tokenFloat: {
         var f = tok.Token._<float64>();
         if (conv.IsFloat64AJSONInteger(f)) {
-            return (int64)math.Trunc(f);
+            return trunc<int64>(math.Trunc(f));
         }
 
         return f;

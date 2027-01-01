@@ -118,15 +118,15 @@ public static partial class v1alpha1_package
     internal partial struct volumeAttachmentTypedInformerAdapter {}
     internal partial struct volumeAttributesClassInformer {}
     internal partial struct volumeAttributesClassTypedInformerAdapter {}
-    [GoLocalName("CSIStorageCapacityIndexInformer")] public partial interface CSIStorageCapacityIndexInformerᴅ {}
+    [GoLocalName("CSIStorageCapacityIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.storage.v1alpha1_package.CSIStorageCapacity>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.storage.v1alpha1_package.CSIStorageCapacity>>>))] public partial interface CSIStorageCapacityIndexInformerᴅ {}
     public partial interface CSIStorageCapacityInformer {}
     public partial interface Interface {}
     public partial interface TypedCSIStorageCapacityInformer {}
     public partial interface TypedVolumeAttachmentInformer {}
     public partial interface TypedVolumeAttributesClassInformer {}
-    [GoLocalName("VolumeAttachmentIndexInformer")] public partial interface VolumeAttachmentIndexInformerᴅ {}
+    [GoLocalName("VolumeAttachmentIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.storage.v1alpha1_package.VolumeAttachment>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.storage.v1alpha1_package.VolumeAttachment>>>))] public partial interface VolumeAttachmentIndexInformerᴅ {}
     public partial interface VolumeAttachmentInformer {}
-    [GoLocalName("VolumeAttributesClassIndexInformer")] public partial interface VolumeAttributesClassIndexInformerᴅ {}
+    [GoLocalName("VolumeAttributesClassIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.storage.v1alpha1_package.VolumeAttributesClass>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.storage.v1alpha1_package.VolumeAttributesClass>>>))] public partial interface VolumeAttributesClassIndexInformerᴅ {}
     public partial interface VolumeAttributesClassInformer {}
     // </TypeAccessibility>
 
@@ -173,10 +173,10 @@ public static partial class v1alpha1_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1alpha1ᴛcSIStorageCapacityInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref cSIStorageCapacityInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<cSIStorageCapacityInformer> Ꮡf) => v1alpha1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static CSIStorageCapacityIndexInformer TypedInformer(this ж<cSIStorageCapacityInformer> Ꮡf) => v1alpha1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static storagev1alpha1.CSIStorageCapacityLister Lister(this ж<cSIStorageCapacityInformer> Ꮡf) => v1alpha1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref cSIStorageCapacityInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<cSIStorageCapacityInformer> Ꮡf) => v1alpha1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static CSIStorageCapacityIndexInformer TypedInformer(this ж<cSIStorageCapacityInformer> Ꮡf) => v1alpha1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static storagev1alpha1.CSIStorageCapacityLister Lister(this ж<cSIStorageCapacityInformer> Ꮡf) => v1alpha1_package.Lister⁔(Ꮡf);
 }
 partial class v1alpha1ᴛcSIStorageCapacityTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static CSIStorageCapacityIndexInformer TypedInformer(this ref cSIStorageCapacityTypedInformerAdapter a) => v1alpha1_package.TypedInformer⁔(ref a);
@@ -187,19 +187,19 @@ partial class v1alpha1ᴛversion {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static TypedVolumeAttributesClassInformer VolumeAttributesClasses(this ref version v) => v1alpha1_package.VolumeAttributesClasses⁔(ref v);
 }
 partial class v1alpha1ᴛvolumeAttachmentInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref volumeAttachmentInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<volumeAttachmentInformer> Ꮡf) => v1alpha1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static VolumeAttachmentIndexInformer TypedInformer(this ж<volumeAttachmentInformer> Ꮡf) => v1alpha1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static storagev1alpha1.VolumeAttachmentLister Lister(this ж<volumeAttachmentInformer> Ꮡf) => v1alpha1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref volumeAttachmentInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<volumeAttachmentInformer> Ꮡf) => v1alpha1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static VolumeAttachmentIndexInformer TypedInformer(this ж<volumeAttachmentInformer> Ꮡf) => v1alpha1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static storagev1alpha1.VolumeAttachmentLister Lister(this ж<volumeAttachmentInformer> Ꮡf) => v1alpha1_package.Lister⁔(Ꮡf);
 }
 partial class v1alpha1ᴛvolumeAttachmentTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static VolumeAttachmentIndexInformer TypedInformer(this ref volumeAttachmentTypedInformerAdapter a) => v1alpha1_package.TypedInformer⁔(ref a);
 }
 partial class v1alpha1ᴛvolumeAttributesClassInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref volumeAttributesClassInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<volumeAttributesClassInformer> Ꮡf) => v1alpha1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static VolumeAttributesClassIndexInformer TypedInformer(this ж<volumeAttributesClassInformer> Ꮡf) => v1alpha1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static storagev1alpha1.VolumeAttributesClassLister Lister(this ж<volumeAttributesClassInformer> Ꮡf) => v1alpha1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref volumeAttributesClassInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<volumeAttributesClassInformer> Ꮡf) => v1alpha1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static VolumeAttributesClassIndexInformer TypedInformer(this ж<volumeAttributesClassInformer> Ꮡf) => v1alpha1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static storagev1alpha1.VolumeAttributesClassLister Lister(this ж<volumeAttributesClassInformer> Ꮡf) => v1alpha1_package.Lister⁔(Ꮡf);
 }
 partial class v1alpha1ᴛvolumeAttributesClassTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static VolumeAttributesClassIndexInformer TypedInformer(this ref volumeAttributesClassTypedInformerAdapter a) => v1alpha1_package.TypedInformer⁔(ref a);

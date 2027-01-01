@@ -69,7 +69,7 @@ public static partial class v1alpha1_package
     // <TypeAccessibility>
     internal partial struct imageReviewLister {}
     public partial interface ImageReviewLister {}
-    [GoLocalName("ImageReviewListerExpansion")] public partial interface ImageReviewListerExpansionᴅ {}
+    [GoLocalName("ImageReviewListerExpansion", Stored = typeof(object))] public partial interface ImageReviewListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

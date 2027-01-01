@@ -111,7 +111,7 @@ internal static partial slice<Result<T>> prepareResultsLocked⁔<T, V>(/*this*/ 
     }
     for (nint i = 0; i < len(c.delegates); i++) {
         var res = ᐸꟷ(ch);
-        cacheResults[res.@int] = res.Result.ΔClone();
+        cacheResults[res.@int].AssignFrom(res.Result);
     }
     return cacheResults;
 }
@@ -143,7 +143,9 @@ internal static (V, @string, error) Get⁔<T, V>(/*this*/ ж<listMerger<T, V>> �
     var cacheResults = Ꮡc.prepareResultsLocked();
     if (c.needsRunningLocked(cacheResults)) {
         c.cache = cacheResults;
-        (c.result.Value, c.result.Etag, c.result.Err) = c.mergeFn(c.cache);
+        ref var cᴛ1 = ref c.result.Value;
+        (var cᴛ2, c.result.Etag, c.result.Err) = c.mergeFn(c.cache);
+        assign(ref cᴛ1, cᴛ2);
     }
     return (c.result.Value.ΔCopy(), c.result.Etag, c.result.Err);
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); return default; } finally { if (ᒐd1) Ꮡc.DerefOrNull().@lock.Unlock(); ᒐ.Run(); } }
@@ -173,7 +175,9 @@ internal static (T, @string, error) Get⁔<T>(/*this*/ ж<once<T>> Ꮡc) {
     ref var c = ref Ꮡc.DerefOrNull();
 
     Ꮡc.ᏑΔonce.Do([GoFunc("(*once[...]).Get.func1")] () => {
-        (Ꮡc.Value.result.Value, Ꮡc.Value.result.Etag, Ꮡc.Value.result.Err) = Ꮡc.Value.data.Get();
+        ref var cᴛ1 = ref Ꮡc.Value.result.Value;
+        (var cᴛ2, Ꮡc.Value.result.Etag, Ꮡc.Value.result.Err) = Ꮡc.Value.data.Get();
+        assign(ref cᴛ1, cᴛ2);
     });
     return (c.result.Value.ΔCopy(), c.result.Etag, c.result.Err);
 }

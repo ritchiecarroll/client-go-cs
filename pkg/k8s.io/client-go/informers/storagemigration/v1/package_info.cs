@@ -93,7 +93,7 @@ public static partial class v1_package
     internal partial struct storageVersionMigrationTypedInformerAdapter {}
     internal partial struct version {}
     public partial interface Interface {}
-    [GoLocalName("StorageVersionMigrationIndexInformer")] public partial interface StorageVersionMigrationIndexInformerᴅ {}
+    [GoLocalName("StorageVersionMigrationIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.storagemigration.v1_package.StorageVersionMigration>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.storagemigration.v1_package.StorageVersionMigration>>>))] public partial interface StorageVersionMigrationIndexInformerᴅ {}
     public partial interface StorageVersionMigrationInformer {}
     public partial interface TypedStorageVersionMigrationInformer {}
     // </TypeAccessibility>
@@ -137,10 +137,10 @@ public static partial class v1_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1ᴛstorageVersionMigrationInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref storageVersionMigrationInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<storageVersionMigrationInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static StorageVersionMigrationIndexInformer TypedInformer(this ж<storageVersionMigrationInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static storagemigrationv1.StorageVersionMigrationLister Lister(this ж<storageVersionMigrationInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref storageVersionMigrationInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<storageVersionMigrationInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static StorageVersionMigrationIndexInformer TypedInformer(this ж<storageVersionMigrationInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static storagemigrationv1.StorageVersionMigrationLister Lister(this ж<storageVersionMigrationInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
 }
 partial class v1ᴛstorageVersionMigrationTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static StorageVersionMigrationIndexInformer TypedInformer(this ref storageVersionMigrationTypedInformerAdapter a) => v1_package.TypedInformer⁔(ref a);

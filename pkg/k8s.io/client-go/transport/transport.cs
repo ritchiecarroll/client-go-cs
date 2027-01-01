@@ -137,7 +137,7 @@ public static (ж<tls.Config>, error) TLSConfigFor(ж<Config> Ꮡc) {
             if (dynamicCertLoaderʗ1 != nil) {
                 return dynamicCertLoaderʗ1();
             }
-            if (Ꮡc.Value.HasCertCallback()) {
+            if (Ꮡc.HasCertCallback()) {
                 var (cert, err) = Ꮡc.Value.TLS.GetCertHolder.GetCert();
                 if (err != nil) {
                     return (default, err);

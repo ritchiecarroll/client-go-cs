@@ -93,7 +93,7 @@ public static partial class v1_package
     internal partial struct priorityClassTypedInformerAdapter {}
     internal partial struct version {}
     public partial interface Interface {}
-    [GoLocalName("PriorityClassIndexInformer")] public partial interface PriorityClassIndexInformerᴅ {}
+    [GoLocalName("PriorityClassIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.scheduling.v1_package.PriorityClass>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.scheduling.v1_package.PriorityClass>>>))] public partial interface PriorityClassIndexInformerᴅ {}
     public partial interface PriorityClassInformer {}
     public partial interface TypedPriorityClassInformer {}
     // </TypeAccessibility>
@@ -137,10 +137,10 @@ public static partial class v1_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1ᴛpriorityClassInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref priorityClassInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<priorityClassInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static PriorityClassIndexInformer TypedInformer(this ж<priorityClassInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static schedulingv1.PriorityClassLister Lister(this ж<priorityClassInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref priorityClassInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<priorityClassInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static PriorityClassIndexInformer TypedInformer(this ж<priorityClassInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static schedulingv1.PriorityClassLister Lister(this ж<priorityClassInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
 }
 partial class v1ᴛpriorityClassTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static PriorityClassIndexInformer TypedInformer(this ref priorityClassTypedInformerAdapter a) => v1_package.TypedInformer⁔(ref a);

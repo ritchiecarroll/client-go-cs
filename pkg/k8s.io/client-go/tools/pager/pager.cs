@@ -152,8 +152,7 @@ internal static partial error eachListChunkBuffered⁔(/*this*/ ж<ListPager> �
     }
 
     (ctx, var cancel) = context.WithCancel(ctx);
-    var cancelʗ1 = cancel;
-    defer(() => cancelʗ1(), ref ᒐ);
+    defer(ᴛ0 => ᴛ0(), cancel, ref ᒐ);
 
     var chunkC = new channel<runtime.Object>(p.PageBufferSize);
     var bgResultC = new channel<error>(1);
@@ -173,7 +172,7 @@ internal static partial error eachListChunkBuffered⁔(/*this*/ ж<ListPager> �
         }, ref ᒐ);
         var chunkCʗ3 = chunkCʗ1;
         var ctxʗ2 = ctxʗ1;
-        Ꮡerr.ValueSlot = Ꮡp.Value.eachListChunk(ctxʗ1, optionsʗ1, [GoFunc("(*ListPager).eachListChunkBuffered.func1.2")] error (runtime.Object chunk) => {
+        Ꮡerr.ValueSlot = Ꮡp.eachListChunk(ctxʗ1, optionsʗ1, [GoFunc("(*ListPager).eachListChunkBuffered.func1.2")] error (runtime.Object chunk) => {
             var chunkCᴛ1 = chunkCʗ3.ᐸꟷ(chunk, ꓸꓸꓸ);
             var selᴛ3 = ctxʗ2.Done();
             switch (select(chunkCᴛ1, ᐸꟷ(selᴛ3, ꓸꓸꓸ))) {

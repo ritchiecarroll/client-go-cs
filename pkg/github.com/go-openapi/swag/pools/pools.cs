@@ -62,7 +62,7 @@ public static ж<PoolRedeemable<T>> NewRedeemable<T>() {
             var pʗ2 = pʗ1;
             var rʗ1 = r;
             r.redeemer = [GoFunc("NewRedeemable[...].func1.1")] () => {
-                if (!rʗ1.Ꮡstate.CompareAndSwap(stateBorrowed, stateIdle)) {
+                if (!rʗ1.state.CompareAndSwap(stateBorrowed, stateIdle)) {
                     throw panic(redeemPanic);
                 }
                 resetIfResettable(rʗ1.inner);
@@ -80,7 +80,7 @@ public static ж<PoolRedeemable<T>> NewRedeemable<T>() {
 internal static ж<T> Borrow⁔<T>(/*this*/ ж<Pool<T>> Ꮡp) {
     ref var p = ref Ꮡp.DerefOrNull();
 
-    var target = Ꮡp.Ꮡpool.Get()._<ж<T>>();
+    var target = Ꮡp.Ꮡpool.Get()._<ж<T>>([]);
     resetIfResettable(target);
     p.tracker.onBorrow(target);
 
@@ -102,7 +102,7 @@ internal static (ж<T>, Action) BorrowWithRedeem⁔<T>(/*this*/ ж<PoolRedeemabl
     ref var p = ref Ꮡp.DerefOrNull();
 
     var container = Ꮡp.Ꮡpool.Get()._<ж<redeemable<T>>>();
-    container.Ꮡstate.Store(stateBorrowed);
+    container.state.Store(stateBorrowed);
     resetIfResettable(container.inner);
 
     var evalᴛ1 = p.tracker.borrowRedeemer(container, container.redeemer);
@@ -224,7 +224,7 @@ public static ж<PoolSlice<T>> NewPoolSlice<T>(params ꓸꓸꓸPoolSliceOption o
             var rpʗ2 = rpʗ1;
             var sʗ1 = s;
             s.redeemer = [GoFunc("NewPoolSlice[...].func1.1")] () => {
-                if (!sʗ1.Ꮡstate.CompareAndSwap(stateBorrowed, stateIdle)) {
+                if (!sʗ1.state.CompareAndSwap(stateBorrowed, stateIdle)) {
                     throw panic(redeemPanic);
                 }
                 if (Ꮡo.Value.maxCapacity > 0 && sʗ1.inner.Cap() > Ꮡo.Value.maxCapacity) {

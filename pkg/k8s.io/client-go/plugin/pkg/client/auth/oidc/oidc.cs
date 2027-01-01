@@ -338,7 +338,7 @@ internal static error UnmarshalJSON⁔(/*this*/ ref jsonTime j, slice<byte> b) {
             if (errΔ1 != nil) {
                 return errΔ1;
             }
-            unix = (int64)f;
+            unix = trunc<int64>(f);
         }
     }
     j = (jsonTime)time.Unix(unix, 0);

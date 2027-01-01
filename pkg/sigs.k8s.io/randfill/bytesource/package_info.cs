@@ -106,7 +106,7 @@ public static partial class bytesource_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class bytesourceᴛByteSource {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static uint64 Uint64(this ref ByteSource s) => bytesource_package.Uint64⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static uint64 Uint64(this ref ByteSource s) => bytesource_package.Uint64⁔(ref s);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static int64 Int63(this ref ByteSource s) => bytesource_package.Int63⁔(ref s);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Seed(this ref ByteSource s, int64 seed) => bytesource_package.Seed⁔(ref s, seed);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static uint64 consumeUint64(this ref ByteSource s) => bytesource_package.consumeUint64⁔(ref s);

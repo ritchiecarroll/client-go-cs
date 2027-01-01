@@ -126,20 +126,20 @@ public static partial class dynamiclister_package
 // <MethodForwarders>
 partial class dynamiclisterᴛdynamicLister {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<ж<unstructured.Unstructured>> ret, error err) List(this ref dynamicLister l, labels.Selector selector) => dynamiclister_package.List⁔(ref l, selector);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<unstructured.Unstructured>, error) Get(this ref dynamicLister l, @string name) => dynamiclister_package.Get⁔(ref l, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<unstructured.Unstructured>, error) Get(this ref dynamicLister l, @string name) => dynamiclister_package.Get⁔(ref l, name);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static NamespaceLister Namespace(this ref dynamicLister l, @string @namespace) => dynamiclister_package.Namespace⁔(ref l, @namespace);
 }
 partial class dynamiclisterᴛdynamicListerShim {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<runtime.Object> ret, error err) List(this ref dynamicListerShim s, labels.Selector selector) => dynamiclister_package.List⁔(ref s, selector);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, error) Get(this ref dynamicListerShim s, @string name) => dynamiclister_package.Get⁔(ref s, name);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.GenericNamespaceLister ByNamespace(this ref dynamicListerShim s, @string @namespace) => dynamiclister_package.ByNamespace⁔(ref s, @namespace);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Object, error) Get(this ref dynamicListerShim s, @string name) => dynamiclister_package.Get⁔(ref s, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.GenericNamespaceLister ByNamespace(this ref dynamicListerShim s, @string @namespace) => dynamiclister_package.ByNamespace⁔(ref s, @namespace);
 }
 partial class dynamiclisterᴛdynamicNamespaceLister {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<ж<unstructured.Unstructured>> ret, error err) List(this ref dynamicNamespaceLister l, labels.Selector selector) => dynamiclister_package.List⁔(ref l, selector);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<unstructured.Unstructured>, error) Get(this ref dynamicNamespaceLister l, @string name) => dynamiclister_package.Get⁔(ref l, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<unstructured.Unstructured>, error) Get(this ref dynamicNamespaceLister l, @string name) => dynamiclister_package.Get⁔(ref l, name);
 }
 partial class dynamiclisterᴛdynamicNamespaceListerShim {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<runtime.Object> ret, error err) List(this ref dynamicNamespaceListerShim ns, labels.Selector selector) => dynamiclister_package.List⁔(ref ns, selector);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, error) Get(this ref dynamicNamespaceListerShim ns, @string name) => dynamiclister_package.Get⁔(ref ns, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Object, error) Get(this ref dynamicNamespaceListerShim ns, @string name) => dynamiclister_package.Get⁔(ref ns, name);
 }
 // </MethodForwarders>

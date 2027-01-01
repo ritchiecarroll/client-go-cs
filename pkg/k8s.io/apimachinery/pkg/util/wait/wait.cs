@@ -71,7 +71,7 @@ public static partial time.Duration Jitter(time.Duration duration, float64 maxFa
     if (maxFactor <= 0.0D) {
         maxFactor = 1.0D;
     }
-    var wait = duration + ((time.Duration)(int64)(jitterRand() * maxFactor * (float64)duration));
+    var wait = duration + ((time.Duration)trunc<int64>(jitterRand() * maxFactor * (float64)duration));
     return wait;
 }
 
@@ -119,18 +119,17 @@ internal static (bool, error) runConditionWithCrashProtectionWithContext(context
     return condition(ctx);
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); return default; } finally { ᒐ.Run(); } }
 
-internal delegate /*<-*/channel<EmptyStruct> waitFunc(/*<-*/channel<EmptyStruct> done);
+[GoDescriptorType(Self = typeof(Func<global::go.golib.RecvChanᴅ<EmptyStruct>, global::go.golib.RecvChanᴅ<EmptyStruct>>))] internal delegate /*<-*/channel<EmptyStruct> waitFunc(/*<-*/channel<EmptyStruct> done);
 
 internal static waitWithContextFunc WithContext⁔(/*this*/ waitFunc w) {
     return [GoFunc("waitFunc.WithContext.func1")] (context.Context ctx) => w(ctx.Done());
 }
 
-internal delegate /*<-*/channel<EmptyStruct> waitWithContextFunc(context.Context ctx);
+[GoDescriptorType(Self = typeof(Func<context.Context, global::go.golib.RecvChanᴅ<EmptyStruct>>))] internal delegate /*<-*/channel<EmptyStruct> waitWithContextFunc(context.Context ctx);
 
 internal static error waitForWithContext(context.Context ctx, waitWithContextFunc wait, ConditionWithContextFunc fn) { GoFrame ᒐ = default; try {
     var (waitCtx, cancel) = context.WithCancel(context.Background());
-    var cancelʗ1 = cancel;
-    defer(() => cancelʗ1(), ref ᒐ);
+    defer(ᴛ0 => ᴛ0(), cancel, ref ᒐ);
     var c = wait(waitCtx);
     for (;;) {
         var cᴛ1 = c;

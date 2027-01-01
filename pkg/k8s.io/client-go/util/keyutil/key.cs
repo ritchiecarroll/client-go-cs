@@ -249,7 +249,8 @@ internal static (ж<rsa.PrivateKey>, error) parseRSAPrivateKey(slice<byte> data)
     error err = default;
 
     any parsedKey = default;
-    (parsedKey, err) = x509.ParsePKCS1PrivateKey(data); if (err != nil) {
+    (var parsedKeyᴛ1, err) = x509.ParsePKCS1PrivateKey(data);
+    parsedKey = parsedKeyᴛ1.OrTypedNil(); if (err != nil) {
         (parsedKey, err) = x509.ParsePKCS8PrivateKey(data); if (err != nil) {
             return (default, err);
         }
@@ -289,7 +290,8 @@ internal static (ж<ecdsa.PrivateKey>, error) parseECPrivateKey(slice<byte> data
     error err = default;
 
     any parsedKey = default;
-    (parsedKey, err) = x509.ParseECPrivateKey(data); if (err != nil) {
+    (var parsedKeyᴛ1, err) = x509.ParseECPrivateKey(data);
+    parsedKey = parsedKeyᴛ1.OrTypedNil(); if (err != nil) {
         return (default, err);
     }
 

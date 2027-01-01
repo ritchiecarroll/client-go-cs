@@ -248,7 +248,7 @@ public static partial class informers_package
 // <MethodForwarders>
 partial class informersᴛgenericInformer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ref genericInformer f) => informers_package.Informer⁔(ref f);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.GenericLister Lister(this ref genericInformer f) => informers_package.Lister⁔(ref f);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.GenericLister Lister(this ref genericInformer f) => informers_package.Lister⁔(ref f);
 }
 partial class informersᴛsharedInformerFactory {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<cache.InformerName> InformerName(this ref sharedInformerFactory f) => informers_package.InformerName⁔(ref f);

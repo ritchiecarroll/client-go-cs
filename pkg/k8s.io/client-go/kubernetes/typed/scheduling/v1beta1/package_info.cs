@@ -87,14 +87,14 @@ public static partial class v1beta1_package
     internal partial struct podGroups {}
     internal partial struct priorityClasses {}
     internal partial struct workloads {}
-    [GoLocalName("PodGroupExpansion")] public partial interface PodGroupExpansionᴅ {}
+    [GoLocalName("PodGroupExpansion", Stored = typeof(object))] public partial interface PodGroupExpansionᴅ {}
     public partial interface PodGroupInterface {}
     public partial interface PodGroupsGetter {}
-    [GoLocalName("PriorityClassExpansion")] public partial interface PriorityClassExpansionᴅ {}
+    [GoLocalName("PriorityClassExpansion", Stored = typeof(object))] public partial interface PriorityClassExpansionᴅ {}
     public partial interface PriorityClassInterface {}
     public partial interface PriorityClassesGetter {}
     public partial interface SchedulingV1beta1Interface {}
-    [GoLocalName("WorkloadExpansion")] public partial interface WorkloadExpansionᴅ {}
+    [GoLocalName("WorkloadExpansion", Stored = typeof(object))] public partial interface WorkloadExpansionᴅ {}
     public partial interface WorkloadInterface {}
     public partial interface WorkloadsGetter {}
     public partial struct SchedulingV1beta1Client {}

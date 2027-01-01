@@ -48,7 +48,6 @@ using connrotation = global::go.k8s.io.client_go.util.connrotation_package;
 using klog = global::go.k8s.io.klog.v2.klog_package;
 using clock = global::go.k8s.io.utils.clock_package;
 using dump = global::go.k8s.io.utils.dump_package;
-using context = context_package;
 using crypto;
 using global::go.k8s.io.apimachinery.pkg;
 using global::go.k8s.io.apimachinery.pkg.runtime;
@@ -552,7 +551,7 @@ internal static error updateCommandAndCheckAllowlistLocked⁔(/*this*/ ref Authe
 
     var exprᴛ1 = a.execPluginPolicy.PolicyType;
     switch (ᐧ) {
-    case {} when exprᴛ1 == (api.PolicyType)(""u8) || exprᴛ1 == api.PluginPolicyAllowAll: {
+    case {} when exprᴛ1 == ""u8 || exprᴛ1 == api.PluginPolicyAllowAll: {
         return default;
     }
     case {} when exprᴛ1 == api.PluginPolicyDenyAll: {
@@ -627,7 +626,7 @@ internal static void resolveAllowListEntriesLocked⁔(/*this*/ ref Authenticator
 public static error ValidatePluginPolicy(api.PluginPolicy policy) {
     var exprᴛ1 = policy.PolicyType;
     switch (ᐧ) {
-    case {} when exprᴛ1 == (api.PolicyType)(""u8) || exprᴛ1 == api.PluginPolicyAllowAll || exprᴛ1 == api.PluginPolicyDenyAll: {
+    case {} when exprᴛ1 == ""u8 || exprᴛ1 == api.PluginPolicyAllowAll || exprᴛ1 == api.PluginPolicyDenyAll: {
         if (policy.Allowlist != nil) {
             return fmt.Errorf("misconfigured credential plugin allowlist: plugin policy is %q but allowlist is non-nil"u8, policy.PolicyType);
         }

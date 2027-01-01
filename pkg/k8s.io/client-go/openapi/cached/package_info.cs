@@ -123,6 +123,6 @@ partial class cachedᴛClient {
 partial class cachedᴛgroupversion {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, error) Schema(this ж<groupversion> Ꮡg, @string contentType) => cached_package.Schema⁔(Ꮡg, contentType);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, error) SchemaWithContext(this ж<groupversion> Ꮡg, context.Context ctx, @string contentType) => cached_package.SchemaWithContext⁔(Ꮡg, ctx, contentType);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string ServerRelativeURL(this ref groupversion c) => cached_package.ServerRelativeURL⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static @string ServerRelativeURL(this ref groupversion c) => cached_package.ServerRelativeURL⁔(ref c);
 }
 // </MethodForwarders>

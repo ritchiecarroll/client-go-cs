@@ -168,11 +168,11 @@ public static partial class cbor_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class cborᴛdefaultMetaFactory {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<schema.GroupVersionKind>, error) Interpret(this ref defaultMetaFactory mf, slice<byte> data) => cbor_package.Interpret⁔(ref mf, data);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<schema.GroupVersionKind>, error) Interpret(this ref defaultMetaFactory mf, slice<byte> data) => cbor_package.Interpret⁔(ref mf, data);
 }
 partial class cborᴛframeReader {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Read(this ref frameReader fr, slice<byte> dst) => cbor_package.Read⁔(ref fr, dst);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref frameReader fr) => cbor_package.Close⁔(ref fr);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref frameReader fr) => cbor_package.Close⁔(ref fr);
 }
 partial class cborᴛframer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static io.ReadCloser NewFrameReader(this framer _, io.ReadCloser rc) => cbor_package.NewFrameReader⁔(_, rc);
@@ -181,11 +181,11 @@ partial class cborᴛframer {
 partial class cborᴛserializer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void @private(this serializer _) => cbor_package.private⁔(_);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static runtime.Identifier Identifier(this ref serializer s) => cbor_package.Identifier⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Encode(this ref serializer s, runtime.Object obj, io.Writer w) => cbor_package.Encode⁔(ref s, obj, w);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error EncodeNondeterministic(this ref serializer s, runtime.Object obj, io.Writer w) => cbor_package.EncodeNondeterministic⁔(ref s, obj, w);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error encode(this ref serializer s, modes.EncMode mode, runtime.Object obj, io.Writer w) => cbor_package.encode⁔(ref s, mode, obj, w);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Encode(this ref serializer s, runtime.Object obj, io.Writer w) => cbor_package.Encode⁔(ref s, obj, w);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error EncodeNondeterministic(this ref serializer s, runtime.Object obj, io.Writer w) => cbor_package.EncodeNondeterministic⁔(ref s, obj, w);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error encode(this ref serializer s, modes.EncMode mode, runtime.Object obj, io.Writer w) => cbor_package.encode⁔(ref s, mode, obj, w);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (error strict, error lax) unmarshal(this ж<serializer> Ꮡs, slice<byte> data, any into) => cbor_package.unmarshal⁔(Ꮡs, data, into);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, ж<schema.GroupVersionKind>, error) Decode(this ж<serializer> Ꮡs, slice<byte> data, ж<schema.GroupVersionKind> Ꮡgvk, runtime.Object into) => cbor_package.Decode⁔(Ꮡs, data, Ꮡgvk, into);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Object, ж<schema.GroupVersionKind>, error) Decode(this ж<serializer> Ꮡs, slice<byte> data, ж<schema.GroupVersionKind> Ꮡgvk, runtime.Object into) => cbor_package.Decode⁔(Ꮡs, data, Ꮡgvk, into);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (bool ok, bool unknown, error err) RecognizesData(this ref serializer s, slice<byte> data) => cbor_package.RecognizesData⁔(ref s, data);
 }
 partial class cborᴛtranscoders {

@@ -147,9 +147,9 @@ internal static (unmarshalOutput @out, error err) unmarshalMessageSet(ж<Message
     var optsʗ1 = opts;
     var pʗ1 = p;
     err = messageset.Unmarshal(b, true, [GoFunc("unmarshalMessageSet.func1")] error (protowire.Number num, slice<byte> v) => {
-        var (o, errΔ1) = Ꮡmi.Value.unmarshalExtension(v, num, protowire.BytesType, extʗ1, optsʗ1);
+        var (o, errΔ1) = Ꮡmi.unmarshalExtension(v, num, protowire.BytesType, extʗ1, optsʗ1);
         if (AreEqual(errΔ1, errUnknown)) {
-            var u = Ꮡmi.Value.mutableUnknownBytes(pʗ1);
+            var u = Ꮡmi.mutableUnknownBytes(pʗ1);
             u.ValueSlot = protowire.AppendTag(u.ValueSlot, num, protowire.BytesType);
             u.ValueSlot = appendꓸꓸꓸ(u.ValueSlot, v);
             return default;

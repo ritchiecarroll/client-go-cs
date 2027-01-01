@@ -78,7 +78,7 @@ public static partial class v1alpha1_package
     // <TypeAccessibility>
     internal partial struct storageVersions {}
     public partial interface InternalV1alpha1Interface {}
-    [GoLocalName("StorageVersionExpansion")] public partial interface StorageVersionExpansionᴅ {}
+    [GoLocalName("StorageVersionExpansion", Stored = typeof(object))] public partial interface StorageVersionExpansionᴅ {}
     public partial interface StorageVersionInterface {}
     public partial interface StorageVersionsGetter {}
     public partial struct InternalV1alpha1Client {}

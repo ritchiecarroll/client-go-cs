@@ -145,7 +145,7 @@ internal static ж<oneofInfo> makeOneofInfoOpaque(ж<MessageInfo> Ꮡmi, protore
             if (p.IsNil()) {
                 return 0;
             }
-            if (!Ꮡmi.Value.present(p, index)) {
+            if (!Ꮡmi.present(p, index)) {
                 return 0;
             }
             return od.Fields().Get(0).Number();
@@ -270,12 +270,12 @@ internal static fieldInfo fieldInfoForScalarListOpaque⁔(/*this*/ ж<MessageInf
             if (pv.IsNil()) {
                 throw panic(fmt.Sprintf("invalid value: setting repeated field to read-only value"u8));
             }
-            Ꮡmi.Value.setPresent(p, index);
+            Ꮡmi.setPresent(p, index);
             var rv = p.Apply(fieldOffset).AsValueOf(fsʗ4.Type).Elem();
             rv.Set(pv.Elem());
         },
         mutable: [GoFunc("(*MessageInfo).fieldInfoForScalarListOpaque.func5")] (pointer p) => {
-            Ꮡmi.Value.setPresent(p, index);
+            Ꮡmi.setPresent(p, index);
             return convʗ3.PBValueOf(p.Apply(fieldOffset).AsValueOf(fsʗ5.Type));
         },
         newField: [GoFunc("(*MessageInfo).fieldInfoForScalarListOpaque.func6")] () => convʗ4.New()
@@ -313,12 +313,12 @@ internal static fieldInfo fieldInfoForMessageListOpaque⁔(/*this*/ ж<MessageIn
             if (p.IsNil()) {
                 return false;
             }
-            if (!Ꮡmi.Value.present(p, index)) {
+            if (!Ꮡmi.present(p, index)) {
                 return false;
             }
             var sp = p.Apply(fieldOffset).AtomicGetPointer();
             if (sp.IsNil()) {
-                Ꮡmi.Value.lazyUnmarshal(p, fieldNumber);
+                Ꮡmi.lazyUnmarshal(p, fieldNumber);
                 sp = p.Apply(fieldOffset).AtomicGetPointer();
             }
             var rv = sp.AsValueOf(fsʗ1.Type.Elem());
@@ -329,7 +329,7 @@ internal static fieldInfo fieldInfoForMessageListOpaque⁔(/*this*/ ж<MessageIn
             var sp = fp.AtomicGetPointer();
             if (sp.IsNil()) {
                 sp = fp.AtomicSetPointerIfNil(pointerOfValue(reflect.New(fsʗ2.Type.Elem())));
-                Ꮡmi.Value.setPresent(p, index);
+                Ꮡmi.setPresent(p, index);
             }
             var rv = sp.AsValueOf(fsʗ2.Type.Elem());
             rv.Elem().Set(reflect.Zero(rv.Type().Elem()));
@@ -338,12 +338,12 @@ internal static fieldInfo fieldInfoForMessageListOpaque⁔(/*this*/ ж<MessageIn
             if (p.IsNil()) {
                 return convʗ1.Zero();
             }
-            if (!Ꮡmi.Value.present(p, index)) {
+            if (!Ꮡmi.present(p, index)) {
                 return convʗ1.Zero();
             }
             var sp = p.Apply(fieldOffset).AtomicGetPointer();
             if (sp.IsNil()) {
-                Ꮡmi.Value.lazyUnmarshal(p, fieldNumber);
+                Ꮡmi.lazyUnmarshal(p, fieldNumber);
                 sp = p.Apply(fieldOffset).AtomicGetPointer();
             }
             var rv = sp.AsValueOf(fsʗ3.Type.Elem());
@@ -357,7 +357,7 @@ internal static fieldInfo fieldInfoForMessageListOpaque⁔(/*this*/ ж<MessageIn
             var sp = fp.AtomicGetPointer();
             if (sp.IsNil()) {
                 sp = fp.AtomicSetPointerIfNil(pointerOfValue(reflect.New(fsʗ4.Type.Elem())));
-                Ꮡmi.Value.setPresent(p, index);
+                Ꮡmi.setPresent(p, index);
             }
             var rv = sp.AsValueOf(fsʗ4.Type.Elem());
             var val = convʗ2.GoValueOf(v);
@@ -371,12 +371,12 @@ internal static fieldInfo fieldInfoForMessageListOpaque⁔(/*this*/ ж<MessageIn
             var fp = p.Apply(fieldOffset);
             var sp = fp.AtomicGetPointer();
             if (sp.IsNil()) {
-                if (Ꮡmi.Value.present(p, index)) {
-                    Ꮡmi.Value.lazyUnmarshal(p, fieldNumber);
+                if (Ꮡmi.present(p, index)) {
+                    Ꮡmi.lazyUnmarshal(p, fieldNumber);
                     sp = p.Apply(fieldOffset).AtomicGetPointer();
                 } else {
                     sp = fp.AtomicSetPointerIfNil(pointerOfValue(reflect.New(fsʗ5.Type.Elem())));
-                    Ꮡmi.Value.setPresent(p, index);
+                    Ꮡmi.setPresent(p, index);
                 }
             }
             var rv = sp.AsValueOf(fsʗ5.Type.Elem());
@@ -499,7 +499,7 @@ internal static fieldInfo fieldInfoForScalarOpaque⁔(/*this*/ ж<MessageInfo> �
                 return false;
             }
             if (nullable) {
-                return Ꮡmi.Value.present(p, index);
+                return Ꮡmi.present(p, index);
             }
             var rv = p.Apply(fieldOffset).AsValueOf(fsʗ1.Type).Elem();
             switch (rv.Kind()) {
@@ -526,7 +526,7 @@ internal static fieldInfo fieldInfoForScalarOpaque⁔(/*this*/ ж<MessageInfo> �
         },
         clear: [GoFunc("(*MessageInfo).fieldInfoForScalarOpaque.func2")] (pointer p) => {
             if (nullable) {
-                Ꮡmi.Value.clearPresent(p, index);
+                Ꮡmi.clearPresent(p, index);
             }
             var rv = p.Apply(fieldOffset).AsValueOf(fsʗ2.Type).Elem();
             rv.Set(reflect.Zero(rv.Type()));
@@ -546,7 +546,7 @@ internal static fieldInfo fieldInfoForScalarOpaque⁔(/*this*/ ж<MessageInfo> �
                 rv.Set(emptyBytes);
             }
             if (nullable) {
-                Ꮡmi.Value.setPresent(p, index);
+                Ꮡmi.setPresent(p, index);
             }
         },
         newField: [GoFunc("(*MessageInfo).fieldInfoForScalarOpaque.func4")] () => convʗ2.New()
@@ -579,20 +579,20 @@ internal static fieldInfo fieldInfoForMessageOpaque⁔(/*this*/ ж<MessageInfo> 
             if (p.IsNil()) {
                 return false;
             }
-            return Ꮡmi.Value.present(p, index);
+            return Ꮡmi.present(p, index);
         },
         clear: [GoFunc("(*MessageInfo).fieldInfoForMessageOpaque.func2")] (pointer p) => {
-            Ꮡmi.Value.clearPresent(p, index);
+            Ꮡmi.clearPresent(p, index);
             p.Apply(fieldOffset).AtomicSetNilPointer();
         },
         get: [GoFunc("(*MessageInfo).fieldInfoForMessageOpaque.func3")] (pointer p) => {
-            if (p.IsNil() || !Ꮡmi.Value.present(p, index)) {
+            if (p.IsNil() || !Ꮡmi.present(p, index)) {
                 return convʗ1.Zero();
             }
             var fp = p.Apply(fieldOffset);
             var mp = fp.AtomicGetPointer();
             if (mp.IsNil()) {
-                Ꮡmi.Value.lazyUnmarshal(p, fieldNumber);
+                Ꮡmi.lazyUnmarshal(p, fieldNumber);
                 mp = fp.AtomicGetPointer();
             }
             var rv = mp.AsValueOf(elemTypeʗ1);
@@ -604,19 +604,19 @@ internal static fieldInfo fieldInfoForMessageOpaque⁔(/*this*/ ж<MessageInfo> 
                 throw panic("invalid nil pointer");
             }
             p.Apply(fieldOffset).AtomicSetPointer(val);
-            Ꮡmi.Value.setPresent(p, index);
+            Ꮡmi.setPresent(p, index);
         },
         mutable: [GoFunc("(*MessageInfo).fieldInfoForMessageOpaque.func5")] (pointer p) => {
             var fp = p.Apply(fieldOffset);
             var mp = fp.AtomicGetPointer();
             if (mp.IsNil()) {
-                if (Ꮡmi.Value.present(p, index)) {
-                    Ꮡmi.Value.lazyUnmarshal(p, fieldNumber);
+                if (Ꮡmi.present(p, index)) {
+                    Ꮡmi.lazyUnmarshal(p, fieldNumber);
                     mp = fp.AtomicGetPointer();
                 } else {
                     mp = pointerOfValue(convʗ3.GoValueOf(convʗ3.New()));
                     fp.AtomicSetPointer(mp);
-                    Ꮡmi.Value.setPresent(p, index);
+                    Ꮡmi.setPresent(p, index);
                 }
             }
             return convʗ3.PBValueOf(mp.AsValueOf(fsʗ1.Type.Elem()));

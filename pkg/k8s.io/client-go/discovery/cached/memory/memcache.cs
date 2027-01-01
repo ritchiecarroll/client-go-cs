@@ -344,7 +344,7 @@ internal static partial error refreshLocked⁔(/*this*/ ж<memCacheClient> Ꮡd,
                 defer(wgʗ2.Done, ref ᒐ);
                 defer(ᴛ1 => utilruntime.HandleCrashWithContext(ᴛ1), ctx, ref ᒐ);
 
-                var (r, errΔ2) = Ꮡd.Value.serverResourcesForGroupVersion(ctx, gv);
+                var (r, errΔ2) = Ꮡd.serverResourcesForGroupVersion(ctx, gv);
                 if (errΔ2 != nil) {
                     var (_, emptyErr) = errΔ2._<ж<emptyResponseError>>(ᐧ); if (emptyErr) {
                         klog.FromContext(ctx).V(3).Info(errΔ2.Error());

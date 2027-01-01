@@ -60,7 +60,7 @@ internal static error account⁔(/*this*/ ref yamlWalker w) {
         w.aliasCount++;
     }
 
-    if (w.aliasCount > aliasCountThreshold && w.decodeCount > decodeCountThreshold && (float64)w.aliasCount / (float64)w.decodeCount > allowedAliasRatio(w.decodeCount)) {
+    if (w.aliasCount > aliasCountThreshold && w.decodeCount > decodeCountThreshold && ((allowedAliasRatio(w.decodeCount)) is var evalᴛ1 && (float64)w.aliasCount / (float64)w.decodeCount > evalᴛ1)) {
         return errExcessiveAliasing;
     }
 

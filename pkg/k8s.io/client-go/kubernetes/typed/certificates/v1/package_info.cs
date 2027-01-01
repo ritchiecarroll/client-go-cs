@@ -93,14 +93,14 @@ public static partial class v1_package
     internal partial struct certificateSigningRequests {}
     internal partial struct clusterTrustBundles {}
     internal partial struct podCertificateRequests {}
-    [GoLocalName("CertificateSigningRequestExpansion")] public partial interface CertificateSigningRequestExpansionᴅ {}
+    [GoLocalName("CertificateSigningRequestExpansion", Stored = typeof(object))] public partial interface CertificateSigningRequestExpansionᴅ {}
     public partial interface CertificateSigningRequestInterface {}
     public partial interface CertificateSigningRequestsGetter {}
     public partial interface CertificatesV1Interface {}
-    [GoLocalName("ClusterTrustBundleExpansion")] public partial interface ClusterTrustBundleExpansionᴅ {}
+    [GoLocalName("ClusterTrustBundleExpansion", Stored = typeof(object))] public partial interface ClusterTrustBundleExpansionᴅ {}
     public partial interface ClusterTrustBundleInterface {}
     public partial interface ClusterTrustBundlesGetter {}
-    [GoLocalName("PodCertificateRequestExpansion")] public partial interface PodCertificateRequestExpansionᴅ {}
+    [GoLocalName("PodCertificateRequestExpansion", Stored = typeof(object))] public partial interface PodCertificateRequestExpansionᴅ {}
     public partial interface PodCertificateRequestInterface {}
     public partial interface PodCertificateRequestsGetter {}
     public partial struct CertificatesV1Client {}
@@ -148,6 +148,6 @@ partial class v1ᴛCertificatesV1Client {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static rest.Interface RESTClient(this ж<CertificatesV1Client> Ꮡc) => v1_package.RESTClient⁔(Ꮡc);
 }
 partial class v1ᴛcertificateSigningRequests {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<certificatesv1.CertificateSigningRequest> result, error err) UpdateApproval(this ref certificateSigningRequests c, context.Context ctx, @string certificateSigningRequestName, ж<certificatesv1.CertificateSigningRequest> ᏑcertificateSigningRequest, metav1.UpdateOptions optsʗp) => v1_package.UpdateApproval⁔(ref c, ctx, certificateSigningRequestName, ᏑcertificateSigningRequest, optsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<certificatesv1.CertificateSigningRequest> result, error err) UpdateApproval(this ref certificateSigningRequests c, context.Context ctx, @string certificateSigningRequestName, ж<certificatesv1.CertificateSigningRequest> ᏑcertificateSigningRequest, metav1.UpdateOptions optsʗp) => v1_package.UpdateApproval⁔(ref c, ctx, certificateSigningRequestName, ᏑcertificateSigningRequest, optsʗp);
 }
 // </MethodForwarders>

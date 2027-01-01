@@ -140,7 +140,7 @@ partial class flowrateᴛPercent {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string String(this Percent p) => flowrate_package.String⁔(p);
 }
 partial class flowrateᴛReader {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (nint n, error err) Read(this ж<Reader> Ꮡr, slice<byte> p) => flowrate_package.Read⁔(Ꮡr, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (nint n, error err) Read(this ж<Reader> Ꮡr, slice<byte> p) => flowrate_package.Read⁔(Ꮡr, p);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static int64 /*old*/ SetLimit(this ref Reader r, int64 @new) => flowrate_package.SetLimit⁔(ref r, @new);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool /*old*/ SetBlocking(this ref Reader r, bool @new) => flowrate_package.SetBlocking⁔(ref r, @new);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Close(this ж<Reader> Ꮡr) => flowrate_package.Close⁔(Ꮡr);

@@ -159,12 +159,12 @@ internal static ValidationErrors /*errs*/ visitListItems⁔(/*this*/ ж<reconcil
 
     [GoFunc("(*reconcileWithSchemaWalker).visitListItems.func1")] void handleElement(fieldpath.PathElement pe, bool isMember) {
         bool hasChildren = default;
-        var v2 = Ꮡv.Value.prepareDescent(pe, t.Value.ElementType);
+        var v2 = Ꮡv.prepareDescent(pe, t.Value.ElementType);
         (v2.fieldSet, hasChildren) = Ꮡelement.Value.Children.Get(pe);
         v2.isAtomic = isMember && !hasChildren;
         var evalᴛ1 = v2.reconcile();
         errs = appendꓸꓸꓸ(errs, evalᴛ1);
-        Ꮡv.Value.finishDescent(v2);
+        Ꮡv.finishDescent(v2);
     }
     var handleElementʗ1 = handleElement;
     element.Children.Iterate([GoFunc("(*reconcileWithSchemaWalker).visitListItems.func2")] (fieldpath.PathElement pe) => {
@@ -203,12 +203,12 @@ internal static ValidationErrors /*errs*/ visitMapItems⁔(/*this*/ ж<reconcile
     [GoFunc("(*reconcileWithSchemaWalker).visitMapItems.func1")] void handleElement(fieldpath.PathElement pe, bool isMember) {
         bool hasChildren = default;
         var (tr, ok) = typeRefAtPath(t, pe); if (ok) {
-            var v2 = Ꮡv.Value.prepareDescent(pe, tr);
+            var v2 = Ꮡv.prepareDescent(pe, tr);
             (v2.fieldSet, hasChildren) = Ꮡelement.Value.Children.Get(pe);
             v2.isAtomic = isMember && !hasChildren;
             var evalᴛ1 = v2.reconcile();
             errs = appendꓸꓸꓸ(errs, evalᴛ1);
-            Ꮡv.Value.finishDescent(v2);
+            Ꮡv.finishDescent(v2);
         }
     }
     var handleElementʗ1 = handleElement;

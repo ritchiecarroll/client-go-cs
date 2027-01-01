@@ -120,7 +120,7 @@ internal static Status Status⁔(/*this*/ ж<Monitor> Ꮡm) {
                     if (ns > (float64)timeRemLimit) {
                         ns = (float64)timeRemLimit;
                     }
-                    s.TimeRem = clockRound((time.Duration)(int64)ns);
+                    s.TimeRem = clockRound((time.Duration)trunc<int64>(ns));
                 }
             }
         }

@@ -32,7 +32,7 @@ internal static Timer Timer⁔(/*this*/ DelayFunc fn, clock.Clock c) {
 
 internal static error Until⁔(/*this*/ DelayFunc fn, context.Context ctx, bool immediate, bool sliding, ConditionWithContextFunc condition) {
     var internalClockʗ1 = internalClock;
-    return loopConditionUntilContext(ctx, new variableTimerжTimer(Ꮡ(new variableTimer(fn: fn, @new: (time.Duration p1) => internalClockʗ1.NewTimer(p1)))), immediate, sliding, condition);
+    return loopConditionUntilContext(ctx, new variableTimerжTimer(Ꮡ(new variableTimer(fn: fn, @new: [GoWrapper("RealClock.NewTimer-fm", "k8s.io/utils/clock")] (time.Duration p1) => internalClockʗ1.NewTimer(p1)))), immediate, sliding, condition);
 }
 
 internal static DelayFunc Concurrent⁔(/*this*/ DelayFunc fn) {

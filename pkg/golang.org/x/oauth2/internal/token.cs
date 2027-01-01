@@ -85,12 +85,12 @@ partial struct LazyAuthStyleCache {
 }
 
 internal static ж<AuthStyleCache> Get⁔(/*this*/ ж<LazyAuthStyleCache> Ꮡlc) {
-    var (cΔ1, ok) = Ꮡlc.Ꮡv.Load()._<ж<AuthStyleCache>>(ᐧ); if (ok) {
+    var (cΔ1, ok) = Ꮡlc.v.Load()._<ж<AuthStyleCache>>(ᐧ); if (ok) {
         return cΔ1;
     }
     var c = @new<AuthStyleCache>();
-    if (!Ꮡlc.Ꮡv.CompareAndSwap(default, c.OrTypedNil())) {
-        c = Ꮡlc.Ꮡv.Load()._<ж<AuthStyleCache>>();
+    if (!Ꮡlc.v.CompareAndSwap(default, c.OrTypedNil())) {
+        c = Ꮡlc.v.Load()._<ж<AuthStyleCache>>();
     }
     return c;
 }

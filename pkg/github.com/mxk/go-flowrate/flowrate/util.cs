@@ -24,9 +24,9 @@ internal static time.Duration clockRound(time.Duration d) {
 
 internal static int64 round(float64 x) {
     var (_, frac) = math.Modf(x); if (frac >= 0.5D) {
-        return (int64)math.Ceil(x);
+        return trunc<int64>(math.Ceil(x));
     }
-    return (int64)math.Floor(x);
+    return trunc<int64>(math.Floor(x));
 }
 
 partial struct Percent /*num:uint32*/;

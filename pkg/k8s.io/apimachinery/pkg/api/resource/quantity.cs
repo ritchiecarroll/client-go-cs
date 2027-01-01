@@ -234,7 +234,7 @@ public static (Quantity, error) ParseQuantity(@string str) {
         switch (ᐧ) {
         case {} when exponent >= 0 && len(denom) == 0: {
             mantissa = (int64)(((int64)mantissa).Lsh((uint64)exponent));
-            precision = 15 - (int32)len(num) - (int32)((float32)exponent * 3F / 10F) - 1;
+            precision = 15 - (int32)len(num) - trunc<int32>((float32)exponent * 3F / 10F) - 1;
             break;
         }
         default: {

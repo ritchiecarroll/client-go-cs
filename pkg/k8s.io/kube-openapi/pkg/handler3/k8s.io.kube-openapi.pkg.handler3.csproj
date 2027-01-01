@@ -34,7 +34,9 @@
     <InterceptorsNamespaces>$(InterceptorsNamespaces);go2cs.Interceptors</InterceptorsNamespaces>
     <WarningsAsErrors>$(WarningsAsErrors);CS8032;CS8034;CS8784;CS8785;CS9057</WarningsAsErrors>
     <!-- What this package's conversion is a function of; nugetgo-pack.ps1 checks its validation proof names the same -->
-    <GoInputDigest>sha256-11da1abab4fb93eb77c5baeae5bcbe3b6ba3427384bf49bbed4166e669596024</GoInputDigest>
+    <GoInputDigest>sha256-c486d2abf53aa4fe24d7638383b95e019b6244aecbcc097c2cce3fb068ef06c3</GoInputDigest>
+    <!-- The go2cs release that converted this package; go.lib stops a build against go.* packages it is too old for (GO2CS3005) -->
+    <GoConvertedWith>1.26.12.3</GoConvertedWith>
   </PropertyGroup>
 
   <!-- Same-package Go tests run in a separate assembly but retain package-private access. -->
@@ -97,8 +99,24 @@
     </PropertyGroup>
     <ItemGroup>
       <PublishReadyToRunExclude Include="$(AssemblyName).dll" />
+      <_GoOwnAssembly Include="@(ResolvedFileToPublish)" Condition="'%(Filename)%(Extension)'=='$(AssemblyName).dll'" />
       <PublishReadyToRunExclude Include="%(ResolvedFileToPublish.Filename)%(ResolvedFileToPublish.Extension)"
                                 Condition="'%(ResolvedFileToPublish.ReferenceSourceTarget)'=='ProjectReference' AND '%(ResolvedFileToPublish.Extension)'=='.dll' AND !$([System.String]::Copy('%(ResolvedFileToPublish.MSBuildSourceProjectFile)').ToLowerInvariant().StartsWith('$(_GoCoreRoot)'))" />
+    </ItemGroup>
+    <!-- The .NET 10 SDK does not read that list for a composite image: take the assemblies out of the compilation themselves. -->
+    <PropertyGroup>
+      <_GoReadyToRunExclude>;@(PublishReadyToRunExclude);</_GoReadyToRunExclude>
+    </PropertyGroup>
+    <ItemGroup Condition="'$(PublishReadyToRunComposite)'=='true'">
+      <ResolvedFileToPublish Condition="$(_GoReadyToRunExclude.Contains(';%(Filename)%(Extension);'))" PostprocessAssembly="false" />
+    </ItemGroup>
+  </Target>
+
+  <!-- For a composite image some SDKs (11.0) take the main assembly out of the publish, in the image or not: put it back. -->
+  <Target Name="GoKeepOwnAssemblyInPublish" AfterTargets="CreateReadyToRunImages">
+    <ItemGroup>
+      <_GoOwnAssembly Remove="@(ResolvedFileToPublish)" MatchOnMetadata="RelativePath" />
+      <ResolvedFileToPublish Include="@(_GoOwnAssembly)" />
     </ItemGroup>
   </Target>
 
@@ -206,8 +224,8 @@
     <PackageReference Include="go.strings" Version="$(GoStdLibVersion)" />
     <PackageReference Include="go.sync" Version="$(GoStdLibVersion)" />
     <PackageReference Include="go.time" Version="$(GoStdLibVersion)" />
-    <PackageReference Include="nugetgo.github.com.google.uuid" Version="[1.6.0.5]" />
     <ProjectReference Include="../../../../github.com/google/gnostic-models/openapiv3/github.com.google.gnostic-models.openapiv3.csproj" />
+    <ProjectReference Include="../../../../github.com/google/uuid/github.com.google.uuid.csproj" />
     <ProjectReference Include="../../../../github.com/munnerz/goautoneg/github.com.munnerz.goautoneg.csproj" />
     <ProjectReference Include="../../../../google.golang.org/protobuf/proto/google.golang.org.protobuf.proto.csproj" />
     <ProjectReference Include="../../../klog/v2/k8s.io.klog.v2.csproj" />

@@ -112,9 +112,9 @@ public static partial class watch_package
 // <MethodForwarders>
 partial class watchᴛDecoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (watch.EventType, runtime.Object, error) Decode(this ref Decoder d) => watch_package.Decode⁔(ref d);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Close(this ref Decoder d) => watch_package.Close⁔(ref d);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Close(this ref Decoder d) => watch_package.Close⁔(ref d);
 }
 partial class watchᴛEncoder {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Encode(this ref Encoder e, ж<watch.Event> Ꮡevent) => watch_package.Encode⁔(ref e, Ꮡevent);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Encode(this ref Encoder e, ж<watch.Event> Ꮡevent) => watch_package.Encode⁔(ref e, Ꮡevent);
 }
 // </MethodForwarders>

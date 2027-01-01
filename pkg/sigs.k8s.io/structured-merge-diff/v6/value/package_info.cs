@@ -132,7 +132,7 @@ public static partial class value_package
     internal partial struct mapUnstructuredString {}
     internal partial struct reflectCacheMap {}
     internal partial struct tagOptions {}
-    [GoBoxViews] internal partial struct typeReflectCache {}
+    internal partial struct typeReflectCache {}
     internal partial struct unstructuredConverterWithNilError {}
     public partial interface Allocator {}
     public partial interface List {}
@@ -222,7 +222,7 @@ public static partial class value_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class valueᴛFieldCacheEntry {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool CanOmit(this ref FieldCacheEntry f, reflect.Value fieldVal) => value_package.CanOmit⁔(ref f, fieldVal);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool CanOmit(this ref FieldCacheEntry f, reflect.Value fieldVal) => value_package.CanOmit⁔(ref f, fieldVal);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static reflect.Value GetFrom(this ref FieldCacheEntry f, reflect.Value structVal) => value_package.GetFrom⁔(ref f, structVal);
 }
 partial class valueᴛFieldList {
@@ -238,7 +238,7 @@ partial class valueᴛTypeReflectCacheEntry {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool CanConvertToUnstructured(this TypeReflectCacheEntry e) => value_package.CanConvertToUnstructured⁔(e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (any, error) ToUnstructured(this TypeReflectCacheEntry e, reflect.Value sv) => value_package.ToUnstructured⁔(e, sv);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool CanConvertFromUnstructured(this TypeReflectCacheEntry e) => value_package.CanConvertFromUnstructured⁔(e);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error FromUnstructured(this TypeReflectCacheEntry e, reflect.Value sv, reflect.Value dv) => value_package.FromUnstructured⁔(e, sv, dv);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error FromUnstructured(this TypeReflectCacheEntry e, reflect.Value sv, reflect.Value dv) => value_package.FromUnstructured⁔(e, sv, dv);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (json.Marshaler, bool) getJsonMarshaler(this TypeReflectCacheEntry e, reflect.Value v) => value_package.getJsonMarshaler⁔(e, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (json.Unmarshaler, bool) getJsonUnmarshaler(this TypeReflectCacheEntry e, reflect.Value v) => value_package.getJsonUnmarshaler⁔(e, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (UnstructuredConverterWithError, bool) getUnstructuredConverter(this TypeReflectCacheEntry e, reflect.Value v) => value_package.getUnstructuredConverter⁔(e, v);
@@ -248,7 +248,7 @@ partial class valueᴛemptyRange {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (nint index, Value value) Item(this ref emptyRange _) => value_package.Item⁔(ref _);
 }
 partial class valueᴛfreelist {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static T allocate<T>(this ref freelist<T> f) => value_package.allocate⁔<T>(ref f);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static T allocate<T>(this ref freelist<T> f) => value_package.allocate⁔<T>(ref f);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void free<T>(this ref freelist<T> f, T v) => value_package.free⁔<T>(ref f, v);
 }
 partial class valueᴛfreelistAllocator {
@@ -274,10 +274,10 @@ partial class valueᴛheapAllocator {
 partial class valueᴛlistReflect {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static nint Length(this listReflect r) => value_package.Length⁔(r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Value At(this listReflect r, nint i) => value_package.At⁔(r, i);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Value AtUsing(this listReflect r, Allocator a, nint i) => value_package.AtUsing⁔(r, a, i);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static Value AtUsing(this listReflect r, Allocator a, nint i) => value_package.AtUsing⁔(r, a, i);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static any Unstructured(this listReflect r) => value_package.Unstructured⁔(r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ListRange Range(this listReflect r) => value_package.Range⁔(r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ListRange RangeUsing(this listReflect r, Allocator a) => value_package.RangeUsing⁔(r, a);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static ListRange Range(this listReflect r) => value_package.Range⁔(r);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static ListRange RangeUsing(this listReflect r, Allocator a) => value_package.RangeUsing⁔(r, a);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool ΔEquals(this listReflect r, List other) => value_package.ΔEquals⁔(r, other);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool EqualsUsing(this listReflect rʗp, Allocator a, List other) => value_package.EqualsUsing⁔(rʗp, a, other);
 }
@@ -288,11 +288,11 @@ partial class valueᴛlistReflectRange {
 partial class valueᴛlistUnstructured {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint Length(this listUnstructured l) => value_package.Length⁔(l);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Value At(this listUnstructured l, nint i) => value_package.At⁔(l, i);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Value AtUsing(this listUnstructured l, Allocator a, nint i) => value_package.AtUsing⁔(l, a, i);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static Value AtUsing(this listUnstructured l, Allocator a, nint i) => value_package.AtUsing⁔(l, a, i);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool ΔEquals(this listUnstructured l, List other) => value_package.ΔEquals⁔(l, other);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool EqualsUsing(this listUnstructured lʗp, Allocator a, List other) => value_package.EqualsUsing⁔(lʗp, a, other);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ListRange Range(this listUnstructured l) => value_package.Range⁔(l);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ListRange RangeUsing(this listUnstructured l, Allocator a) => value_package.RangeUsing⁔(l, a);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ListRange Range(this listUnstructured l) => value_package.Range⁔(l);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ListRange RangeUsing(this listUnstructured l, Allocator a) => value_package.RangeUsing⁔(l, a);
 }
 partial class valueᴛlistUnstructuredRange {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Next(this ref listUnstructuredRange r) => value_package.Next⁔(ref r);
@@ -301,13 +301,13 @@ partial class valueᴛlistUnstructuredRange {
 partial class valueᴛmapReflect {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static nint Length(this mapReflect r) => value_package.Length⁔(r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Empty(this mapReflect r) => value_package.Empty⁔(r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (Value, bool) Get(this mapReflect r, @string key) => value_package.Get⁔(r, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (Value, bool) GetUsing(this mapReflect rʗp, Allocator a, @string key) => value_package.GetUsing⁔(rʗp, a, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (Value, bool) Get(this mapReflect r, @string key) => value_package.Get⁔(r, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (Value, bool) GetUsing(this mapReflect rʗp, Allocator a, @string key) => value_package.GetUsing⁔(rʗp, a, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (reflect.Value key, reflect.Value value, bool ok) get(this mapReflect r, @string k) => value_package.get⁔(r, k);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Has(this mapReflect r, @string key) => value_package.Has⁔(r, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Set(this mapReflect r, @string key, Value val) => value_package.Set⁔(r, key, val);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Set(this mapReflect r, @string key, Value val) => value_package.Set⁔(r, key, val);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Delete(this mapReflect r, @string key) => value_package.Delete⁔(r, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static reflect.Value toMapKey(this mapReflect r, @string key) => value_package.toMapKey⁔(r, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static reflect.Value toMapKey(this mapReflect r, @string key) => value_package.toMapKey⁔(r, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Iterate(this mapReflect r, Func<@string, Value, bool> fn) => value_package.Iterate⁔(r, fn);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IterateUsing(this mapReflect rʗp, Allocator a, Func<@string, Value, bool> fn) => value_package.IterateUsing⁔(rʗp, a, fn);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static any Unstructured(this mapReflect r) => value_package.Unstructured⁔(r);
@@ -318,9 +318,9 @@ partial class valueᴛmapReflect {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool unorderedReflectZip(this mapReflect r, Allocator a, ж<mapReflect> Ꮡother, Func<@string, Value, Value, bool> fn) => value_package.unorderedReflectZip⁔(r, a, Ꮡother, fn);
 }
 partial class valueᴛmapUnstructuredInterface {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Set(this mapUnstructuredInterface m, @string key, Value val) => value_package.Set⁔(m, key, val);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Value, bool) Get(this mapUnstructuredInterface m, @string key) => value_package.Get⁔(m, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Value, bool) GetUsing(this mapUnstructuredInterface m, Allocator a, @string key) => value_package.GetUsing⁔(m, a, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Set(this mapUnstructuredInterface m, @string key, Value val) => value_package.Set⁔(m, key, val);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (Value, bool) Get(this mapUnstructuredInterface m, @string key) => value_package.Get⁔(m, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (Value, bool) GetUsing(this mapUnstructuredInterface m, Allocator a, @string key) => value_package.GetUsing⁔(m, a, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Has(this mapUnstructuredInterface m, @string key) => value_package.Has⁔(m, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Delete(this mapUnstructuredInterface m, @string key) => value_package.Delete⁔(m, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Iterate(this mapUnstructuredInterface m, Func<@string, Value, bool> fn) => value_package.Iterate⁔(m, fn);
@@ -333,9 +333,9 @@ partial class valueᴛmapUnstructuredInterface {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool ZipUsing(this mapUnstructuredInterface m, Allocator a, Map other, MapTraverseOrder order, Func<@string, Value, Value, bool> fn) => value_package.ZipUsing⁔(m, a, other, order, fn);
 }
 partial class valueᴛmapUnstructuredString {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Set(this mapUnstructuredString m, @string key, Value val) => value_package.Set⁔(m, key, val);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Value, bool) Get(this mapUnstructuredString m, @string key) => value_package.Get⁔(m, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Value, bool) GetUsing(this mapUnstructuredString m, Allocator a, @string key) => value_package.GetUsing⁔(m, a, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Set(this mapUnstructuredString m, @string key, Value val) => value_package.Set⁔(m, key, val);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (Value, bool) Get(this mapUnstructuredString m, @string key) => value_package.Get⁔(m, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (Value, bool) GetUsing(this mapUnstructuredString m, Allocator a, @string key) => value_package.GetUsing⁔(m, a, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Has(this mapUnstructuredString m, @string key) => value_package.Has⁔(m, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Delete(this mapUnstructuredString m, @string key) => value_package.Delete⁔(m, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Iterate(this mapUnstructuredString m, Func<@string, Value, bool> fn) => value_package.Iterate⁔(m, fn);
@@ -350,10 +350,10 @@ partial class valueᴛmapUnstructuredString {
 partial class valueᴛstructReflect {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static nint Length(this structReflect r) => value_package.Length⁔(r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Empty(this structReflect r) => value_package.Empty⁔(r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (Value, bool) Get(this structReflect r, @string key) => value_package.Get⁔(r, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (Value, bool) GetUsing(this structReflect r, Allocator a, @string key) => value_package.GetUsing⁔(r, a, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (Value, bool) Get(this structReflect r, @string key) => value_package.Get⁔(r, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (Value, bool) GetUsing(this structReflect r, Allocator a, @string key) => value_package.GetUsing⁔(r, a, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Has(this structReflect r, @string key) => value_package.Has⁔(r, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Set(this structReflect r, @string key, Value val) => value_package.Set⁔(r, key, val);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Set(this structReflect r, @string key, Value val) => value_package.Set⁔(r, key, val);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Delete(this structReflect r, @string key) => value_package.Delete⁔(r, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void update(this structReflect r, ж<FieldCacheEntry> ᏑfieldEntry, @string key, reflect.Value oldVal, reflect.Value newVal) => value_package.update⁔(r, ᏑfieldEntry, key, oldVal, newVal);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Iterate(this structReflect r, Func<@string, Value, bool> fn) => value_package.Iterate⁔(r, fn);
@@ -375,7 +375,7 @@ partial class valueᴛtypeReflectCache {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void update(this ж<typeReflectCache> Ꮡc, reflectCacheMap updates) => value_package.update⁔(Ꮡc, updates);
 }
 partial class valueᴛunstructuredConverterWithNilError {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (any, error) ToUnstructuredWithError(this unstructuredConverterWithNilError c) => value_package.ToUnstructuredWithError⁔(c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (any, error) ToUnstructuredWithError(this unstructuredConverterWithNilError c) => value_package.ToUnstructuredWithError⁔(c);
 }
 partial class valueᴛvalueReflect {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Value, error) reuse(this ж<valueReflect> Ꮡr, reflect.Value value, ж<TypeReflectCacheEntry> ᏑcacheEntry, ж<reflect.Value> ᏑparentMap, ж<reflect.Value> ᏑparentMapKey) => value_package.reuse⁔(Ꮡr, value, ᏑcacheEntry, ᏑparentMap, ᏑparentMapKey);
@@ -389,8 +389,8 @@ partial class valueᴛvalueReflect {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsNull(this valueReflect r) => value_package.IsNull⁔(r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Map AsMap(this valueReflect r) => value_package.AsMap⁔(r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Map AsMapUsing(this valueReflect r, Allocator a) => value_package.AsMapUsing⁔(r, a);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static List AsList(this valueReflect r) => value_package.AsList⁔(r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static List AsListUsing(this valueReflect r, Allocator a) => value_package.AsListUsing⁔(r, a);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static List AsList(this valueReflect r) => value_package.AsList⁔(r);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static List AsListUsing(this valueReflect r, Allocator a) => value_package.AsListUsing⁔(r, a);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool AsBool(this valueReflect r) => value_package.AsBool⁔(r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static int64 AsInt(this valueReflect r) => value_package.AsInt⁔(r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static float64 AsFloat(this valueReflect r) => value_package.AsFloat⁔(r);

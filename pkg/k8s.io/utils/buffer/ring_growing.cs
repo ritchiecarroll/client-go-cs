@@ -54,7 +54,7 @@ internal static (T data, bool ok) ReadOne⁔<T>(/*this*/ ref TypedRingGrowing<T>
     r.readable--;
     var element = r.data[r.beg].ΔCopy();
     T zero = builtin.GoZero<T>();
-    r.data[r.beg] = zero.ΔCopy();
+    assign(ref r.data[r.beg], zero);
     if (r.beg == r.n - 1) {
         r.beg = 0;
     } else {
@@ -83,7 +83,7 @@ internal static void WriteOne⁔<T>(/*this*/ ref TypedRingGrowing<T> r, T data) 
         r.data = newData;
         r.n = newN;
     }
-    r.data[rem((r.readable + r.beg), r.n)] = data.ΔCopy();
+    assign(ref r.data[rem((r.readable + r.beg), r.n)], data);
     r.readable++;
 }
 

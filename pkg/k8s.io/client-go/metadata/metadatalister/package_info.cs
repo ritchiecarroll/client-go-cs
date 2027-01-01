@@ -126,20 +126,20 @@ public static partial class metadatalister_package
 // <MethodForwarders>
 partial class metadatalisterᴛmetadataLister {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<ж<metav1.PartialObjectMetadata>> ret, error err) List(this ref metadataLister l, labels.Selector selector) => metadatalister_package.List⁔(ref l, selector);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<metav1.PartialObjectMetadata>, error) Get(this ref metadataLister l, @string name) => metadatalister_package.Get⁔(ref l, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<metav1.PartialObjectMetadata>, error) Get(this ref metadataLister l, @string name) => metadatalister_package.Get⁔(ref l, name);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static NamespaceLister Namespace(this ref metadataLister l, @string @namespace) => metadatalister_package.Namespace⁔(ref l, @namespace);
 }
 partial class metadatalisterᴛmetadataListerShim {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<runtime.Object> ret, error err) List(this ref metadataListerShim s, labels.Selector selector) => metadatalister_package.List⁔(ref s, selector);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, error) Get(this ref metadataListerShim s, @string name) => metadatalister_package.Get⁔(ref s, name);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.GenericNamespaceLister ByNamespace(this ref metadataListerShim s, @string @namespace) => metadatalister_package.ByNamespace⁔(ref s, @namespace);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Object, error) Get(this ref metadataListerShim s, @string name) => metadatalister_package.Get⁔(ref s, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.GenericNamespaceLister ByNamespace(this ref metadataListerShim s, @string @namespace) => metadatalister_package.ByNamespace⁔(ref s, @namespace);
 }
 partial class metadatalisterᴛmetadataNamespaceLister {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<ж<metav1.PartialObjectMetadata>> ret, error err) List(this ref metadataNamespaceLister l, labels.Selector selector) => metadatalister_package.List⁔(ref l, selector);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<metav1.PartialObjectMetadata>, error) Get(this ref metadataNamespaceLister l, @string name) => metadatalister_package.Get⁔(ref l, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<metav1.PartialObjectMetadata>, error) Get(this ref metadataNamespaceLister l, @string name) => metadatalister_package.Get⁔(ref l, name);
 }
 partial class metadatalisterᴛmetadataNamespaceListerShim {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<runtime.Object> ret, error err) List(this ref metadataNamespaceListerShim ns, labels.Selector selector) => metadatalister_package.List⁔(ref ns, selector);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, error) Get(this ref metadataNamespaceListerShim ns, @string name) => metadatalister_package.Get⁔(ref ns, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Object, error) Get(this ref metadataNamespaceListerShim ns, @string name) => metadatalister_package.Get⁔(ref ns, name);
 }
 // </MethodForwarders>

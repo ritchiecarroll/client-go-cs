@@ -44,7 +44,7 @@ internal static (slice<byte>, error) MarshalJSON⁔(/*this*/ DeviceAuthResponse 
 
     ref var expiresIn = ref heap(new int64(), out var ᏑexpiresIn);
     if (!d.Expiry.IsZero()) {
-        expiresIn = (int64)time.Until(d.Expiry).Seconds();
+        expiresIn = trunc<int64>(time.Until(d.Expiry).Seconds());
     }
     return json.Marshal(Ꮡ(new MarshalJSON_type(
         ExpiresIn: expiresIn,
@@ -179,8 +179,7 @@ internal static (ж<Token>, error) DeviceAccessToken⁔(/*this*/ ж<Config> Ꮡc
     if (!da.Expiry.IsZero()) {
         context.CancelFunc cancel = default;
         (ctx, cancel) = context.WithDeadline(ctx, da.Expiry);
-        var cancelʗ1 = cancel;
-        defer(() => cancelʗ1(), ref ᒐ);
+        defer(ᴛ0 => ᴛ0(), cancel, ref ᒐ);
     }
 
     var v = new url.Values(new map<@string, slice<@string>>{

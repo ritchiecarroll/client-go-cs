@@ -118,12 +118,12 @@ public static partial class v1_package
     internal partial struct podCertificateRequestInformer {}
     internal partial struct podCertificateRequestTypedInformerAdapter {}
     internal partial struct version {}
-    [GoLocalName("CertificateSigningRequestIndexInformer")] public partial interface CertificateSigningRequestIndexInformerᴅ {}
+    [GoLocalName("CertificateSigningRequestIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.certificates.v1_package.CertificateSigningRequest>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.certificates.v1_package.CertificateSigningRequest>>>))] public partial interface CertificateSigningRequestIndexInformerᴅ {}
     public partial interface CertificateSigningRequestInformer {}
-    [GoLocalName("ClusterTrustBundleIndexInformer")] public partial interface ClusterTrustBundleIndexInformerᴅ {}
+    [GoLocalName("ClusterTrustBundleIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.certificates.v1_package.ClusterTrustBundle>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.certificates.v1_package.ClusterTrustBundle>>>))] public partial interface ClusterTrustBundleIndexInformerᴅ {}
     public partial interface ClusterTrustBundleInformer {}
     public partial interface Interface {}
-    [GoLocalName("PodCertificateRequestIndexInformer")] public partial interface PodCertificateRequestIndexInformerᴅ {}
+    [GoLocalName("PodCertificateRequestIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.certificates.v1_package.PodCertificateRequest>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.certificates.v1_package.PodCertificateRequest>>>))] public partial interface PodCertificateRequestIndexInformerᴅ {}
     public partial interface PodCertificateRequestInformer {}
     public partial interface TypedCertificateSigningRequestInformer {}
     public partial interface TypedClusterTrustBundleInformer {}
@@ -173,28 +173,28 @@ public static partial class v1_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1ᴛcertificateSigningRequestInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref certificateSigningRequestInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<certificateSigningRequestInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static CertificateSigningRequestIndexInformer TypedInformer(this ж<certificateSigningRequestInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static certificatesv1.CertificateSigningRequestLister Lister(this ж<certificateSigningRequestInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref certificateSigningRequestInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<certificateSigningRequestInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static CertificateSigningRequestIndexInformer TypedInformer(this ж<certificateSigningRequestInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static certificatesv1.CertificateSigningRequestLister Lister(this ж<certificateSigningRequestInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
 }
 partial class v1ᴛcertificateSigningRequestTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static CertificateSigningRequestIndexInformer TypedInformer(this ref certificateSigningRequestTypedInformerAdapter a) => v1_package.TypedInformer⁔(ref a);
 }
 partial class v1ᴛclusterTrustBundleInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref clusterTrustBundleInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<clusterTrustBundleInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ClusterTrustBundleIndexInformer TypedInformer(this ж<clusterTrustBundleInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static certificatesv1.ClusterTrustBundleLister Lister(this ж<clusterTrustBundleInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref clusterTrustBundleInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<clusterTrustBundleInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ClusterTrustBundleIndexInformer TypedInformer(this ж<clusterTrustBundleInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static certificatesv1.ClusterTrustBundleLister Lister(this ж<clusterTrustBundleInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
 }
 partial class v1ᴛclusterTrustBundleTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ClusterTrustBundleIndexInformer TypedInformer(this ref clusterTrustBundleTypedInformerAdapter a) => v1_package.TypedInformer⁔(ref a);
 }
 partial class v1ᴛpodCertificateRequestInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref podCertificateRequestInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<podCertificateRequestInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static PodCertificateRequestIndexInformer TypedInformer(this ж<podCertificateRequestInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static certificatesv1.PodCertificateRequestLister Lister(this ж<podCertificateRequestInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref podCertificateRequestInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<podCertificateRequestInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static PodCertificateRequestIndexInformer TypedInformer(this ж<podCertificateRequestInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static certificatesv1.PodCertificateRequestLister Lister(this ж<podCertificateRequestInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
 }
 partial class v1ᴛpodCertificateRequestTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static PodCertificateRequestIndexInformer TypedInformer(this ref podCertificateRequestTypedInformerAdapter a) => v1_package.TypedInformer⁔(ref a);

@@ -932,7 +932,7 @@ partial struct SimpleReactor {
 }
 
 internal static partial bool Handles⁔(/*this*/ ref SimpleReactor r, Action action) {
-    var verbCovers = r.Verb == "*"u8 || r.Verb == action.GetVerb();
+    var verbCovers = r.Verb == "*"u8 || ((action.GetVerb()) is var evalᴛ1 && r.Verb == evalᴛ1);
     if (!verbCovers) {
         return false;
     }

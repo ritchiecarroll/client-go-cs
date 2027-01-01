@@ -1111,7 +1111,7 @@ internal static error /*err*/ encodeStructToArray(ж<bytes.Buffer> Ꮡe, ж<encM
             fv = v.Field(f.idx[0]);
         } else {
             (fv, _) = getFieldValue(v, f.idx, [GoFunc("encodeStructToArray.func1")] (reflect.Value _Δp0) => {
-                Ꮡe.Value.Write(cborNil);
+                Ꮡe.Write(cborNil);
                 return (new reflect.Value(), default);
             });
             if (!fv.IsValid()) {
@@ -1635,9 +1635,9 @@ internal static (encodeFunc ef, isEmptyFunc ief, isZeroFunc izf) getEncodeFuncIn
                 alternateIsEmpty: ief
             ), out var Ꮡbme);
             var bmeʗ1 = bme;
-                        ef = (ж<bytes.Buffer> p1, ж<encMode> p2, reflect.Value p3) => bmeʗ1.encode(p1, p2, p3);
+                        ef = [GoWrapper("binaryMarshalerEncoder.encode-fm")] (ж<bytes.Buffer> p1, ж<encMode> p2, reflect.Value p3) => bmeʗ1.encode(p1, p2, p3);
             var bmeʗ2 = bme;
-                        ief = (ж<encMode> p1, reflect.Value p2) => bmeʗ2.isEmpty(p1, p2);
+                        ief = [GoWrapper("binaryMarshalerEncoder.isEmpty-fm")] (ж<encMode> p1, reflect.Value p2) => bmeʗ2.isEmpty(p1, p2);
         }, ref ᒐ);
     }
     if (reflect.PointerTo(t).Implements(typeTextMarshaler)) {
@@ -1647,9 +1647,9 @@ internal static (encodeFunc ef, isEmptyFunc ief, isZeroFunc izf) getEncodeFuncIn
                 alternateIsEmpty: ief
             ), out var Ꮡtme);
             var tmeʗ1 = tme;
-                        ef = (ж<bytes.Buffer> p1, ж<encMode> p2, reflect.Value p3) => tmeʗ1.encode(p1, p2, p3);
+                        ef = [GoWrapper("textMarshalerEncoder.encode-fm")] (ж<bytes.Buffer> p1, ж<encMode> p2, reflect.Value p3) => tmeʗ1.encode(p1, p2, p3);
             var tmeʗ2 = tme;
-                        ief = (ж<encMode> p1, reflect.Value p2) => tmeʗ2.isEmpty(p1, p2);
+                        ief = [GoWrapper("textMarshalerEncoder.isEmpty-fm")] (ж<encMode> p1, reflect.Value p2) => tmeʗ2.isEmpty(p1, p2);
         }, ref ᒐ);
     }
     if (reflect.PointerTo(t).Implements(typeJSONMarshaler)) {
@@ -1659,9 +1659,9 @@ internal static (encodeFunc ef, isEmptyFunc ief, isZeroFunc izf) getEncodeFuncIn
                 alternateIsEmpty: ief
             ), out var Ꮡjme);
             var jmeʗ1 = jme;
-                        ef = (ж<bytes.Buffer> p1, ж<encMode> p2, reflect.Value p3) => jmeʗ1.encode(p1, p2, p3);
+                        ef = [GoWrapper("jsonMarshalerEncoder.encode-fm")] (ж<bytes.Buffer> p1, ж<encMode> p2, reflect.Value p3) => jmeʗ1.encode(p1, p2, p3);
             var jmeʗ2 = jme;
-                        ief = (ж<encMode> p1, reflect.Value p2) => jmeʗ2.isEmpty(p1, p2);
+                        ief = [GoWrapper("jsonMarshalerEncoder.isEmpty-fm")] (ж<encMode> p1, reflect.Value p2) => jmeʗ2.isEmpty(p1, p2);
         }, ref ᒐ);
     }
 
@@ -1693,7 +1693,7 @@ internal static (encodeFunc ef, isEmptyFunc ief, isZeroFunc izf) getEncodeFuncIn
             (ef, ief, izf) = (default, default, default); goto ᒐdone;
         }
         var recvʗ1 = new arrayEncodeFunc(f: f);
-        (ef, ief, izf) = ((ж<bytes.Buffer> p1, ж<encMode> p2, reflect.Value p3) => recvʗ1.encode(p1, p2, p3), isEmptySlice, getIsZeroFunc(t)); goto ᒐdone;
+        (ef, ief, izf) = ([GoWrapper("arrayEncodeFunc.encode-fm")] (ж<bytes.Buffer> p1, ж<encMode> p2, reflect.Value p3) => recvʗ1.encode(p1, p2, p3), isEmptySlice, getIsZeroFunc(t)); goto ᒐdone;
     }
     if (k == reflect.Map) { matchᴛ1 = true;
         var f = getEncodeMapFunc(t);

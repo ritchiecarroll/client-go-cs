@@ -38,7 +38,7 @@ internal static slog.Level GetLevel⁔(/*this*/ ref slogHandler l) {
 }
 
 internal static partial bool Enabled⁔(/*this*/ ref slogHandler l, context.Context _, slog.Level level) {
-    return l.sink != nil && (level >= slog.LevelError || l.sink.Enabled(l.levelFromSlog(level)));
+    return l.sink != nil && (level >= slog.LevelError || ((l.levelFromSlog(level)) is var evalᴛ1 && l.sink.Enabled(evalᴛ1)));
 }
 
 internal static error Handle⁔(/*this*/ ж<slogHandler> Ꮡl, context.Context ctx, slog.Record record) {

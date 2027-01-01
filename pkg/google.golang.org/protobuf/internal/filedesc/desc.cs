@@ -702,7 +702,7 @@ internal static protoreflect.Value get⁔(/*this*/ ref defaultValue dv, protoref
 
     }
 
-    if (len(dv.bytes) > 0 && !bytes.Equal(dv.bytes, dv.val.Bytes())) {
+    if (len(dv.bytes) > 0 && ((dv.val.Bytes()) is var evalᴛ1 && !bytes.Equal(dv.bytes, evalᴛ1))) {
         throw panic(fmt.Sprintf("detected mutation on the default bytes for %v"u8, fd.FullName()));
     }
     return dv.val;

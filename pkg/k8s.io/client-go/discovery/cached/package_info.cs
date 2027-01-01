@@ -13,7 +13,7 @@
 // </ImportedTypeAliases>
 
 using go;
-using static go.k8s.io.client_go.discovery.cached.memory_package;
+using static go.k8s.io.client_go.discovery.cachedΔ.memory_package;
 
 // For encountered type alias declarations, e.g., `type Table = map[string]int`,
 // go2cs code converter will generate a `global using` statement for the alias in
@@ -52,7 +52,7 @@ using static go.k8s.io.client_go.discovery.cached.memory_package;
 [assembly: GoPositionMap("k8s.io/client-go@v0.37.0/discovery/cached/legacy.go", "legacy.cs", "ABkygqg=")]
 // </GoSourcePositionMaps>
 
-namespace go.k8s.io.client_go.discovery.cached;
+namespace go.k8s.io.client_go.discovery.cachedΔ;
 
 [GoPackage("memory", ImportPath = "k8s.io/client-go/discovery/cached")]
 public static partial class memory_package

@@ -248,7 +248,7 @@ internal static (ж<http.Response>, error) rewriteResponse⁔(/*this*/ ж<Transp
         return (Ꮡresp, default);
     }}
 
-    var urlRewriter = [GoFunc("(*Transport).rewriteResponse.func2")] @string (ж<url.URL> targetUrl) => Ꮡt.Value.rewriteURL(targetUrl, Ꮡreq.Value.URL, Ꮡreq.Value.Host);
+    var urlRewriter = [GoFunc("(*Transport).rewriteResponse.func2")] @string (ж<url.URL> targetUrl) => Ꮡt.rewriteURL(targetUrl, Ꮡreq.Value.URL, Ꮡreq.Value.Host);
     var err = rewriteHTML(reader, writer, urlRewriter);
     if (err != nil) {
         klog.FromContext(req.Context()).Error(err, "Failed to rewrite URLs");

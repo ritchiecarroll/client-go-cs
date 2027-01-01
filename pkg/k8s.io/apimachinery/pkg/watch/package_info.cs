@@ -109,7 +109,7 @@ public static partial class watch_package
     public partial struct FakeOptions {}
     [GoBoxViews] public partial struct FakeWatcher {}
     public partial struct FullChannelBehavior {}
-    public partial struct MockWatcher {}
+    [GoMemberRecord("ResultChanFunc", GoMemberFact.Descriptor, typeof(Func<global::go.golib.RecvChanᴅ<Event>>))] public partial struct MockWatcher {}
     public partial struct ProxyWatcher {}
     [GoBoxViews] public partial struct RaceFreeFakeWatcher {}
     public partial struct Recorder {}
@@ -174,7 +174,7 @@ partial class watchᴛBroadcaster {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void distribute(this ref Broadcaster m, Event @event) => watch_package.distribute⁔(ref m, @event);
 }
 partial class watchᴛEvent {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void DeepCopyInto(this ref Event @in, ж<Event> Ꮡout) => watch_package.DeepCopyInto⁔(ref @in, Ꮡout);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void DeepCopyInto(this ref Event @in, ж<Event> Ꮡout) => watch_package.DeepCopyInto⁔(ref @in, Ꮡout);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Event> DeepCopy(this ж<Event> Ꮡin) => watch_package.DeepCopy⁔(Ꮡin);
 }
 partial class watchᴛFakeWatcher {
@@ -189,8 +189,8 @@ partial class watchᴛFakeWatcher {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Action(this ref FakeWatcher f, EventType action, Δruntime.Object obj) => watch_package.Action⁔(ref f, action, obj);
 }
 partial class watchᴛMockWatcher {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Stop(this MockWatcher mw) => watch_package.Stop⁔(mw);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static /*<-*/channel<Event> ResultChan(this MockWatcher mw) => watch_package.ResultChan⁔(mw);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Stop(this MockWatcher mw) => watch_package.Stop⁔(mw);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static /*<-*/channel<Event> ResultChan(this MockWatcher mw) => watch_package.ResultChan⁔(mw);
 }
 partial class watchᴛProxyWatcher {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Stop(this ж<ProxyWatcher> Ꮡpw) => watch_package.Stop⁔(Ꮡpw);
@@ -228,7 +228,7 @@ partial class watchᴛemptyWatch {
 }
 partial class watchᴛfilteredWatch {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static /*<-*/channel<Event> ResultChan(this ref filteredWatch fw) => watch_package.ResultChan⁔(ref fw);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Stop(this ref filteredWatch fw) => watch_package.Stop⁔(ref fw);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Stop(this ref filteredWatch fw) => watch_package.Stop⁔(ref fw);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void loop(this ж<filteredWatch> Ꮡfw) => watch_package.loop⁔(Ꮡfw);
 }
 partial class watchᴛfunctionFakeRuntimeObject {

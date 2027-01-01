@@ -123,7 +123,7 @@ using System.Runtime.CompilerServices;
 
 // <GoSourcePositionMaps>
 [assembly: GoPositionMap("github.com/fxamacker/cbor/v2@v2.9.1/bytestring.go", "bytestring.cs", "AAwmgqiCgpaWgoKUAAIQgoKmnoKCpq6igqqCgqaWgqaCgg==")]
-[assembly: GoPositionMap("github.com/fxamacker/cbor/v2@v2.9.1/cache.go", "cache.cs", "ADRqgpSCppSClIKClJSCgoKCgoKCgoKmlLSCtgAKFoKCgoKUppSUgqaClIKGgoK2griCgpaCpoKUloKmgpSm7MqCpoKChoKCtoK47LiCAAsYopSkpAAIEIKmgqaC7oKmgqaCgpSmgoKCgpSmlIKmgoKUlIKUgoKWgoKCgqiChoK2gqaCgpSClIKSlJSCgpKCmoKGpqiCuoKClIKCgoKm7oKmgoKCgoKCgoK4uIKmgoKClIKCpoKClIKCpoKCgg==", "", "", "129=Error/1/1/1,New/1/1/1;143=Errorf/1/1/1;152=Errorf/1/1/1;161=getTypeInfo/1/1/2;182=Error/1/1/1,New/1/1/1;191=getTypeInfo/1/1/2;304=Error/1/1/1,New/1/1/1;335=getAdditionalInformation/1/1/1")]
+[assembly: GoPositionMap("github.com/fxamacker/cbor/v2@v2.9.1/cache.go", "cache.cs", "ADRqgpSCppSClIKClJSCgoKCgoKCgoKmlLSCtgAKFoKCgoKUppSUgqaClIKGgoK2griCgpaCpoKUloKmgpSm7MqCpoKChoKCtoK47LiCAAsYopSkpAAIEIKmgqaC7oKmgqaCgpSmgoKCgpSmlIKmgoKUlIKUgoKWgoKCgqiChoK2gqaCgpSClIKSlJSCgpKCmoKGpqiCuoKClIKCgoKm7oKmgoKCgpKCgoK4uIKmgoKClIKCpoKClIKCpoKCgg==", "", "", "129=Error/1/1/1,New/1/1/1;143=Errorf/1/1/1;152=Errorf/1/1/1;161=getTypeInfo/1/1/2;182=Error/1/1/1,New/1/1/1;191=getTypeInfo/1/1/2;304=Error/1/1/1,New/1/1/1;335=getAdditionalInformation/1/1/1")]
 [assembly: GoPositionMap("github.com/fxamacker/cbor/v2@v2.9.1/common.go", "common.cs", "ABYygpSkpKSkpKSkpAAXPoIABSCCpoKmgqaCABEugoKCgoKYgoKWgsqogsqoggAGEAACEKY=", "", "", "124=String/1/1/3;133=String/1/1/3;142=String/1/1/5,Sprintf/1/1/1")]
 [assembly: GoPositionMap("github.com/fxamacker/cbor/v2@v2.9.1/decode.go", "decode.cs", "ABvWAYIAAhKCAAIeggACEoIADiaCAAkWgoKClJSClAAGEoIABxKCAAYQggAHFoIABxaCpoKUpqamyIIACRyK7oKmgoLeAAg2ggAIIIIACCCCAApSggAIOoIACSKCAAgmggAIJoIACCSCAAkuggAIIIIACCaCAAkuggAGFoKCgpSCvqKCgoKmAAgiggAIJIIACCCCAApCggAIJIIACCSCAAgkggAhqgKCuoKClIKUhMqCuqiCgpSCgqiCgoKCgqaUgqaogoKUgoKUggAMIoKCgpSogoKmgqaCpoKmgqaCpoKCgqiCgoKogoKCqIKmgqaCpoKmgqaGpoKmgqaClIKCpoKmgqaCpoKmgqaCpoKmgqYAHj4AK6IBloKChqYAH0qCloKCgoKmAAISopaCgpiCqIKoAAIeggACEoKCqIIACTCEgpSCgoKClIKqtoKCgqaChIKWhIKCgoKUlIKChIKCAAYSgoKCgpSUqIKCgoKCuoKCgoKCppSClIKClKamhIKUgoKUgpSmpqqClMqCgoKCgsqCgriUlIKmgoSCgoKUgoKU3IKmgoKClIKmgoKUpoKUgqaCpoKmgtyWqKYACAqCloKUgoKUgpSClAAGEIKCgpSCgpSClIKUAAYSgoKC2qaUpKSmgqaUpKSCpqaihIKmgoKCqJaCgqaCqoSAgoSCgpSCgqiCgoK4goLIgKSCgoKClJSmgoKUgoKkpoKC3KaCgobc3KaCgpS2tramhJSCgtym3IKCgqaClIKCgpSCqoKCgqaClIKCgpSCrKKCgqaClICCgoKCgqKUpIKqpIKCgoKCgsyCgoKCgqaUgpSUlKaC7qaCgoKUpgAIDpSEgoKUgu6ClKaCpoKCgpSCgpSUlIKUgoKmpoaUgoLYgoKUpoKClJSCgoKmlKaCmoKClKaCmoKClAAIDoKUgpSmgoKClIKUqoSCgpTIhIKCgpSCgoKCgpS6goKClIKUpoKCyoKmlqimgqaCpoLYtoKCgoKUlKaugoKCgoKWgoKCgpSuAAAQlIKmlIKCpoKCpoKCquiIppSCgoKUpoKCgpSmgoKClNisgoKCgoKClJaCgoKCgoKClJSUpqKCgoKClIKCgoKCgpSUlKaygoKCgpSClIKCgoKCuKaygoKCgoKCgoSCgqaUqIKCpqaigoKCgoKCgpCEgoKUgqiCgoKClIKClIK6goKUqJaCgoKCgoSCgpSUtqaygoKCgoKClJSCgoKCgoKCgoKCgoK4kISCgoKUgoKUgqiCgoKCgoKCpoKClILMgoKClIKClKiWgoKCgoKCgoSCgpSUlLamsoKCpoKCgu6CgoKCgpSCgoLcgoKWgoKUhIKUgpSClIKCuIKCgoKUyqiCgoK8hISCqoSEgqrClIKUgoSClIKUgoK4goKClKamsoKCpoKCggAGEIKCloKCgoaClLqUlJSCmIKCppSCgoKCgoKUgqaogIKUlIKUtKSC6oCC2JSCgoKC3IKUlIKCgtyClKiAgpSUgpS0pILqgILcgu6ChIKCgoKWgoKmpoCC+qqkgoKCpoKUpoKClKqClIKUgoKClOqUtoLIgsjY3IKCqMKCgpSCpoKCgqaCgoKCpoKCgoKmgoKCgpSmgoKCgoKUgqyCgoKUpoKCgqaCpoLsgoKCgoKCgoKCloKUgqSmgpSC3ILcgqaC3IKmgoKmgoKClKaClILcgqaCgqSCgoKUpoKCgpSmgpSC3IKkpoKCgoKIppSCgoKChoKUpqaCgqaCgoSClIKUgoKCgpaCgqaUpoSCgoKGgpSmpoKCpqaCnKbIgpSmlIKk1gACEoKUpoKCtg==", "605-611:1;1671-1673:1;2120-2122:1;2619-2626:1;2687-2694:1", "", "512=Invoke/1/1/6;548=Itoa/2/3/1,Itoa/3/3/1;554=Itoa/2/3/1,Itoa/3/3/1;560=Itoa/2/3/1,Itoa/3/3/1;583=Kind/1/3/1,Kind/2/3/2,Elem/1/1/2,Kind/3/3/2;843=PointerTo/1/1/1,Implements/2/2/1;929=String/1/2/1,String/2/2/2;959=String/1/3/1,String/2/3/2,String/3/3/3;1001=String/1/1/1,FormatInt/1/1/2;1040=String/1/4/1,String/2/4/2,String/3/4/3,Type/1/1/3,String/4/4/3;1062=String/1/4/1,String/2/4/2,String/3/4/3,Type/1/1/3,String/4/4/3;1192=String/1/2/1,String/2/2/2,Sprintf/1/1/3;1204=String/1/2/1,String/2/2/2;1210=String/1/2/1,String/2/2/2,Sprintf/1/1/3;1243=String/1/2/1,String/2/2/2,Sprintf/1/1/3;1358=String/1/2/1,TypeOf/1/1/2,String/2/2/2,FormatUint/1/1/3;1393=String/1/3/1,TypeOf/1/1/2,String/2/3/2,String/3/3/3;1555=String/1/1/1,FormatInt/1/1/2;1972=String/1/2/1,String/2/2/2;1989=String/1/2/1,String/2/2/2;2099=String/1/2/1,String/2/2/2;2190=String/1/2/1,TypeOf/1/1/2,String/2/2/2,FormatUint/1/1/3;2204=String/1/2/1,TypeOf/1/1/2,String/2/2/2,FormatUint/1/1/3;2249=String/1/3/1,TypeOf/1/1/2,String/2/3/2,String/3/3/3;2464=String/1/3/1,Type/1/2/2,String/2/3/2,FormatUint/1/1/3,Type/2/2/3,String/3/3/3;2471=String/1/3/1,Type/1/2/2,String/2/3/2,FormatUint/1/1/3,Type/2/2/3,String/3/3/3;2482=String/1/3/1,Type/1/2/2,String/2/3/2,FormatUint/1/1/3,Type/2/2/3,String/3/3/3;2509=String/1/3/1,Type/1/2/2,String/2/3/2,FormatInt/1/1/3,Type/2/2/3,String/3/3/3;2544=String/1/3/1,Type/1/2/2,String/2/3/2,FormatFloat/1/1/3,Type/2/2/3,String/3/3/3", "", "1071:71,1072:21,1517:64,1518:21")]
 [assembly: GoPositionMap("github.com/fxamacker/cbor/v2@v2.9.1/decode_map_utils.go", "decode_map_utils.cs", "AA8qgoKClIKUroqClIKUqoKCgoKUgqYAAhAAAhKUgqaCgpSClKiC")]
@@ -441,7 +441,7 @@ partial class cborᴛByteString {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<byte> Bytes(this ByteString bs) => cbor_package.Bytes⁔(bs);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) MarshalCBOR(this ByteString bs) => cbor_package.MarshalCBOR⁔(bs);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error UnmarshalCBOR(this ж<ByteString> Ꮡbs, slice<byte> data) => cbor_package.UnmarshalCBOR⁔(Ꮡbs, data);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error unmarshalCBOR(this ж<ByteString> Ꮡbs, slice<byte> data) => cbor_package.unmarshalCBOR⁔(Ꮡbs, data);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error unmarshalCBOR(this ж<ByteString> Ꮡbs, slice<byte> data) => cbor_package.unmarshalCBOR⁔(Ꮡbs, data);
 }
 partial class cborᴛByteStringEncoding {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool valid(this ByteStringEncoding bse) => cbor_package.valid⁔(bse);
@@ -460,11 +460,11 @@ partial class cborᴛByteStringToTimeMode {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool valid(this ByteStringToTimeMode bttm) => cbor_package.valid⁔(bttm);
 }
 partial class cborᴛDecOptions {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (DecMode, error) DecMode(this DecOptions opts) => cbor_package.DecMode⁔(opts);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (DecMode, error) DecMode(this DecOptions opts) => cbor_package.DecMode⁔(opts);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error validForTags(this DecOptions opts, TagSet tags) => cbor_package.validForTags⁔(opts, tags);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (DecMode, error) DecModeWithTags(this DecOptions opts, TagSet tags) => cbor_package.DecModeWithTags⁔(opts, tags);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (DecMode, error) DecModeWithSharedTags(this DecOptions opts, TagSet tags) => cbor_package.DecModeWithSharedTags⁔(opts, tags);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<decMode>, error) decMode(this DecOptions opts) => cbor_package.decMode⁔(opts);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<decMode>, error) decMode(this DecOptions opts) => cbor_package.decMode⁔(opts);
 }
 partial class cborᴛDecTagMode {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool valid(this DecTagMode dtm) => cbor_package.valid⁔(dtm);
@@ -475,7 +475,7 @@ partial class cborᴛDecoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static nint NumBytesRead(this ref Decoder dec) => cbor_package.NumBytesRead⁔(ref dec);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static io.Reader Buffered(this ref Decoder dec) => cbor_package.Buffered⁔(ref dec);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) readNext(this ref Decoder dec) => cbor_package.readNext⁔(ref dec);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) read(this ref Decoder dec) => cbor_package.read⁔(ref dec);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) read(this ref Decoder dec) => cbor_package.read⁔(ref dec);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void overwriteBuf(this ref Decoder dec, slice<byte> newBuf) => cbor_package.overwriteBuf⁔(ref dec, newBuf);
 }
 partial class cborᴛDiagOptions {
@@ -506,7 +506,7 @@ partial class cborᴛEncoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error StartIndefiniteTextString(this ref Encoder enc) => cbor_package.StartIndefiniteTextString⁔(ref enc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error StartIndefiniteArray(this ref Encoder enc) => cbor_package.StartIndefiniteArray⁔(ref enc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error StartIndefiniteMap(this ref Encoder enc) => cbor_package.StartIndefiniteMap⁔(ref enc);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error EndIndefinite(this ref Encoder enc) => cbor_package.EndIndefinite⁔(ref enc);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error EndIndefinite(this ref Encoder enc) => cbor_package.EndIndefinite⁔(ref enc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error startIndefinite(this ref Encoder enc, cborType typ) => cbor_package.startIndefinite⁔(ref enc, typ);
 }
 partial class cborᴛExtraDecErrorCond {
@@ -552,7 +552,7 @@ partial class cborᴛMapKeyByteStringMode {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool valid(this MapKeyByteStringMode mkbsm) => cbor_package.valid⁔(mkbsm);
 }
 partial class cborᴛMarshalerError {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this ref MarshalerError e) => cbor_package.Error⁔(ref e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Error(this ref MarshalerError e) => cbor_package.Error⁔(ref e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Unwrap(this ref MarshalerError e) => cbor_package.Unwrap⁔(ref e);
 }
 partial class cborᴛMaxArrayElementsError {
@@ -582,7 +582,7 @@ partial class cborᴛRawMessage {
 }
 partial class cborᴛRawTag {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error UnmarshalCBOR(this ж<RawTag> Ꮡt, slice<byte> data) => cbor_package.UnmarshalCBOR⁔(Ꮡt, data);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error unmarshalCBOR(this ж<RawTag> Ꮡt, slice<byte> data) => cbor_package.unmarshalCBOR⁔(Ꮡt, data);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error unmarshalCBOR(this ж<RawTag> Ꮡt, slice<byte> data) => cbor_package.unmarshalCBOR⁔(Ꮡt, data);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) MarshalCBOR(this RawTag t) => cbor_package.MarshalCBOR⁔(t);
 }
 partial class cborᴛSemanticError {
@@ -624,7 +624,7 @@ partial class cborᴛTimeTagToAnyMode {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool valid(this TimeTagToAnyMode tttam) => cbor_package.valid⁔(tttam);
 }
 partial class cborᴛTranscodeError {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this TranscodeError e) => cbor_package.Error⁔(e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Error(this TranscodeError e) => cbor_package.Error⁔(e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Unwrap(this TranscodeError e) => cbor_package.Unwrap⁔(e);
 }
 partial class cborᴛUTF8Mode {
@@ -643,13 +643,13 @@ partial class cborᴛUnrecognizedTagToAnyMode {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool valid(this UnrecognizedTagToAnyMode uttam) => cbor_package.valid⁔(uttam);
 }
 partial class cborᴛUnsupportedTypeError {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this ref UnsupportedTypeError e) => cbor_package.Error⁔(ref e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Error(this ref UnsupportedTypeError e) => cbor_package.Error⁔(ref e);
 }
 partial class cborᴛUnsupportedValueError {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this ref UnsupportedValueError e) => cbor_package.Error⁔(ref e);
 }
 partial class cborᴛWrongTagError {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this ref WrongTagError e) => cbor_package.Error⁔(ref e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Error(this ref WrongTagError e) => cbor_package.Error⁔(ref e);
 }
 partial class cborᴛadditionalInformation {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool isIndefiniteLength(this additionalInformation ai) => cbor_package.isIndefiniteLength⁔(ai);
@@ -658,8 +658,8 @@ partial class cborᴛarrayEncodeFunc {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error encode(this arrayEncodeFunc ae, ж<bytes.Buffer> Ꮡe, ж<encMode> Ꮡem, reflect.Value v) => cbor_package.encode⁔(ae, Ꮡe, Ꮡem, v);
 }
 partial class cborᴛbinaryMarshalerEncoder {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error encode(this binaryMarshalerEncoder bme, ж<bytes.Buffer> Ꮡe, ж<encMode> Ꮡem, reflect.Value v) => cbor_package.encode⁔(bme, Ꮡe, Ꮡem, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (bool, error) isEmpty(this binaryMarshalerEncoder bme, ж<encMode> Ꮡem, reflect.Value v) => cbor_package.isEmpty⁔(bme, Ꮡem, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error encode(this binaryMarshalerEncoder bme, ж<bytes.Buffer> Ꮡe, ж<encMode> Ꮡem, reflect.Value v) => cbor_package.encode⁔(bme, Ꮡe, Ꮡem, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (bool, error) isEmpty(this binaryMarshalerEncoder bme, ж<encMode> Ꮡem, reflect.Value v) => cbor_package.isEmpty⁔(bme, Ꮡem, v);
 }
 partial class cborᴛbytewiseFieldSorter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint Len(this ref bytewiseFieldSorter x) => cbor_package.Len⁔(ref x);
@@ -683,12 +683,12 @@ partial class cborᴛdecMode {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<Decoder> NewDecoder(this ж<decMode> Ꮡdm, io.Reader r) => cbor_package.NewDecoder⁔(Ꮡdm, r);
 }
 partial class cborᴛdecoder {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error value(this ж<decoder> Ꮡd, any v) => cbor_package.value⁔(Ꮡd, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error value(this ж<decoder> Ꮡd, any v) => cbor_package.value⁔(Ꮡd, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error parseToValue(this ж<decoder> Ꮡd, reflect.Value v, ж<typeInfo> ᏑtInfo) => cbor_package.parseToValue⁔(Ꮡd, v, ᏑtInfo);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error parseToTag(this ж<decoder> Ꮡd, reflect.Value v) => cbor_package.parseToTag⁔(Ꮡd, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error parseToTag(this ж<decoder> Ꮡd, reflect.Value v) => cbor_package.parseToTag⁔(Ꮡd, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (time.Time, bool, error) parseToTime(this ref decoder d) => cbor_package.parseToTime⁔(ref d);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error parseToUnmarshaler(this ref decoder d, reflect.Value v) => cbor_package.parseToUnmarshaler⁔(ref d, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error parseToUnexportedUnmarshaler(this ref decoder d, reflect.Value v) => cbor_package.parseToUnexportedUnmarshaler⁔(ref d, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error parseToUnmarshaler(this ref decoder d, reflect.Value v) => cbor_package.parseToUnmarshaler⁔(ref d, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error parseToUnexportedUnmarshaler(this ref decoder d, reflect.Value v) => cbor_package.parseToUnexportedUnmarshaler⁔(ref d, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error parseToJSONUnmarshaler(this ж<decoder> Ꮡd, reflect.Value v) => cbor_package.parseToJSONUnmarshaler⁔(Ꮡd, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (any, error) parse(this ж<decoder> Ꮡd, bool skipSelfDescribedTag) => cbor_package.parse⁔(Ꮡd, skipSelfDescribedTag);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, bool) parseByteString(this ref decoder d) => cbor_package.parseByteString⁔(ref d);
@@ -706,7 +706,7 @@ partial class cborᴛdecoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error decodeToStructField(this ж<decoder> Ꮡd, reflect.Value v, ж<decodingField> Ꮡf, ж<typeInfo> ᏑtInfo) => cbor_package.decodeToStructField⁔(Ꮡd, v, Ꮡf, ᏑtInfo);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error parseMapToStruct(this ж<decoder> Ꮡd, reflect.Value v, ж<typeInfo> ᏑtInfo) => cbor_package.parseMapToStruct⁔(Ꮡd, v, ᏑtInfo);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error validRegisteredTagNums(this ref decoder d, ж<tagItem> ᏑregisteredTag) => cbor_package.validRegisteredTagNums⁔(ref d, ᏑregisteredTag);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<tagItem> getRegisteredTagItem(this ref decoder d, reflect.Type vt) => cbor_package.getRegisteredTagItem⁔(ref d, vt);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ж<tagItem> getRegisteredTagItem(this ref decoder d, reflect.Type vt) => cbor_package.getRegisteredTagItem⁔(ref d, vt);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void skip(this ref decoder d) => cbor_package.skip⁔(ref d);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (cborType t, byte ai, uint64 val, bool indefiniteLength) getHeadWithIndefiniteLengthFlag(this ref decoder d) => cbor_package.getHeadWithIndefiniteLengthFlag⁔(ref d);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (cborType t, byte ai, uint64 val) getHead(this ref decoder d) => cbor_package.getHead⁔(ref d);
@@ -741,9 +741,9 @@ partial class cborᴛdiagnose {
 partial class cborᴛencMode {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static EncOptions EncOptions(this ref encMode em) => cbor_package.EncOptions⁔(ref em);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void unexport(this ref encMode em) => cbor_package.unexport⁔(ref em);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<byte> encTagBytes(this ref encMode em, reflect.Type t) => cbor_package.encTagBytes⁔(ref em, t);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static slice<byte> encTagBytes(this ref encMode em, reflect.Type t) => cbor_package.encTagBytes⁔(ref em, t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, error) Marshal(this ж<encMode> Ꮡem, any v) => cbor_package.Marshal⁔(Ꮡem, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error MarshalToBuffer(this ж<encMode> Ꮡem, any v, ж<bytes.Buffer> Ꮡbuf) => cbor_package.MarshalToBuffer⁔(Ꮡem, v, Ꮡbuf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error MarshalToBuffer(this ж<encMode> Ꮡem, any v, ж<bytes.Buffer> Ꮡbuf) => cbor_package.MarshalToBuffer⁔(Ꮡem, v, Ꮡbuf);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<Encoder> NewEncoder(this ж<encMode> Ꮡem, io.Writer w) => cbor_package.NewEncoder⁔(Ꮡem, w);
 }
 partial class cborᴛencodingStructType {
@@ -755,8 +755,8 @@ partial class cborᴛindexFieldSorter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Less(this ref indexFieldSorter x, nint i, nint j) => cbor_package.Less⁔(ref x, i, j);
 }
 partial class cborᴛjsonMarshalerEncoder {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error encode(this jsonMarshalerEncoder jme, ж<bytes.Buffer> Ꮡe, ж<encMode> Ꮡem, reflect.Value v) => cbor_package.encode⁔(jme, Ꮡe, Ꮡem, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (bool, error) isEmpty(this jsonMarshalerEncoder jme, ж<encMode> Ꮡem, reflect.Value v) => cbor_package.isEmpty⁔(jme, Ꮡem, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error encode(this jsonMarshalerEncoder jme, ж<bytes.Buffer> Ꮡe, ж<encMode> Ꮡem, reflect.Value v) => cbor_package.encode⁔(jme, Ꮡe, Ꮡem, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (bool, error) isEmpty(this jsonMarshalerEncoder jme, ж<encMode> Ꮡem, reflect.Value v) => cbor_package.isEmpty⁔(jme, Ꮡem, v);
 }
 partial class cborᴛlengthFirstFieldSorter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint Len(this ref lengthFirstFieldSorter x) => cbor_package.Len⁔(ref x);
@@ -793,7 +793,7 @@ partial class cborᴛtagSet {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static reflect.Type getTypeFromTagNum(this tagSet t, slice<uint64> num) => cbor_package.getTypeFromTagNum⁔(t, num);
 }
 partial class cborᴛtextMarshalerEncoder {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error encode(this textMarshalerEncoder tme, ж<bytes.Buffer> Ꮡe, ж<encMode> Ꮡem, reflect.Value v) => cbor_package.encode⁔(tme, Ꮡe, Ꮡem, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (bool, error) isEmpty(this textMarshalerEncoder tme, ж<encMode> Ꮡem, reflect.Value v) => cbor_package.isEmpty⁔(tme, Ꮡem, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error encode(this textMarshalerEncoder tme, ж<bytes.Buffer> Ꮡe, ж<encMode> Ꮡem, reflect.Value v) => cbor_package.encode⁔(tme, Ꮡe, Ꮡem, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (bool, error) isEmpty(this textMarshalerEncoder tme, ж<encMode> Ꮡem, reflect.Value v) => cbor_package.isEmpty⁔(tme, Ꮡem, v);
 }
 // </MethodForwarders>

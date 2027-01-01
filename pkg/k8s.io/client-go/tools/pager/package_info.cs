@@ -59,7 +59,7 @@ using System.Runtime.CompilerServices;
 // or has none - golib, the BCL and hand-written conversions - and reports its own C# position.
 
 // <GoSourcePositionMaps>
-[assembly: GoPositionMap("k8s.io/client-go@v0.37.0/tools/pager/pager.go", "pager.cs", "ACdMggAJLIIABySCroKmgoKUgoKClIKk2IKKgpiCgoKCgpSCgqiCqIKCkqSCgpSAgoKUuIKoiIKEAAMiggACEoIAAhqigq6CpIKCwpSCooKUouaUlJSCpMaCgqgAAhKCgpSCpNiCgpSCgpSCloKW", "39-41:1;146-149:1;184-186:1;194-196:1;221-237:1;225-228:1.1;229-236:1.2", "", "", "156:17,165:21", "170:76,171:13")]
+[assembly: GoPositionMap("k8s.io/client-go@v0.37.0/tools/pager/pager.go", "pager.cs", "ACdMggAJLIIABySCroKmgoKUgoKClIKk2IKKgpiCgoKCgpSCgqiCqIKCkqSCgpSAgoKUuIKoiIKEAAMiggACEoIAAhqigq6ClIKCwpSCooKUouaUlJSCpMaCgqgAAhKCgpSCpNiCgpSCgpSCloKW", "39-41:1;146-149:1;184-186:1;194-196:1;221-237:1;225-228:1.1;229-236:1.2", "", "", "155:17,164:21", "169:76,170:13")]
 // </GoSourcePositionMaps>
 
 namespace go.k8s.io.client_go.tools;
@@ -121,7 +121,7 @@ partial class pagerᴛListPager {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, bool, error) list(this ref ListPager p, context.Context ctx, metav1.ListOptions options, bool allocNew) => pager_package.list⁔(ref p, ctx, options, allocNew);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error EachListItem(this ж<ListPager> Ꮡp, context.Context ctx, metav1.ListOptions options, Func<runtime.Object, error> fn) => pager_package.EachListItem⁔(Ꮡp, ctx, options, fn);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error EachListItemWithAlloc(this ж<ListPager> Ꮡp, context.Context ctx, metav1.ListOptions options, Func<runtime.Object, error> fn) => pager_package.EachListItemWithAlloc⁔(Ꮡp, ctx, options, fn);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error eachListChunkBuffered(this ж<ListPager> Ꮡp, context.Context ctx, metav1.ListOptions options, Func<runtime.Object, error> fn) => pager_package.eachListChunkBuffered⁔(Ꮡp, ctx, options, fn);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error eachListChunkBuffered(this ж<ListPager> Ꮡp, context.Context ctx, metav1.ListOptions options, Func<runtime.Object, error> fn) => pager_package.eachListChunkBuffered⁔(Ꮡp, ctx, options, fn);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error eachListChunk(this ref ListPager p, context.Context ctx, metav1.ListOptions options, Func<runtime.Object, error> fn) => pager_package.eachListChunk⁔(ref p, ctx, options, fn);
 }
 // </MethodForwarders>

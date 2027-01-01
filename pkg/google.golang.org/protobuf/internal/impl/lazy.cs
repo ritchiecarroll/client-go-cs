@@ -202,7 +202,7 @@ internal static (unmarshalOutput @out, error err) unmarshalPointerLazy⁔(/*this
         if (opts.CanBeLazy()) {
             lazyDecode = true;
             if (lazy.ValueSlot == nil) {
-                lazy.ValueSlot = Ꮡ(new protolazy.XXX_lazyUnmarshalInfo());
+                global::go.golib.HeaderStore.StoreSlot(lazy, Ꮡ(new protolazy.XXX_lazyUnmarshalInfo()));
             }
             (lazy.ValueSlot).SetUnmarshalFlags(opts.flags);
             if (!opts.AliasBuffer()) {
@@ -405,7 +405,7 @@ Field:
             }
             initialized = false;
             if (lazy.ValueSlot == nil) {
-                lazy.ValueSlot = Ꮡ(new protolazy.XXX_lazyUnmarshalInfo());
+                global::go.golib.HeaderStore.StoreSlot(lazy, Ꮡ(new protolazy.XXX_lazyUnmarshalInfo()));
             }
             var errΔ2 = mi.unmarshalField((lazy.ValueSlot).Buffer(), p.Apply(f.offset), f, lazy.ValueSlot, opts.flags); if (errΔ2 != nil) {
                 return (@out, errΔ2);
@@ -419,7 +419,7 @@ Field:
             sort.Slice(lazyIndex, [GoFunc("(*MessageInfo).unmarshalPointerLazy.func1")] (nint i, nint j) => lazyIndexʗ1[i].FieldNum < lazyIndexʗ1[j].FieldNum || (lazyIndexʗ1[i].FieldNum == lazyIndexʗ1[j].FieldNum && lazyIndexʗ1[i].Start < lazyIndexʗ1[j].Start));
         }
         if (lazy.ValueSlot == nil) {
-            lazy.ValueSlot = Ꮡ(new protolazy.XXX_lazyUnmarshalInfo());
+            global::go.golib.HeaderStore.StoreSlot(lazy, Ꮡ(new protolazy.XXX_lazyUnmarshalInfo()));
         }
 
         (lazy.ValueSlot).SetIndex(lazyIndex);

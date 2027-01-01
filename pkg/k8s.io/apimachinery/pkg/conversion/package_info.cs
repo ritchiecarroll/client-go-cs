@@ -113,22 +113,22 @@ public static partial class conversion_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class conversionᴛConversionFuncs {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error AddUntyped(this ConversionFuncs c, any a, any b, ConversionFunc fn) => conversion_package.AddUntyped⁔(c, a, b, fn);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error AddUntyped(this ConversionFuncs c, any a, any b, ConversionFunc fn) => conversion_package.AddUntyped⁔(c, a, b, fn);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ConversionFuncs Merge(this ConversionFuncs c, ConversionFuncs other) => conversion_package.Merge⁔(c, other);
 }
 partial class conversionᴛConverter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Converter> WithConversions(this ref Converter c, ConversionFuncs fns) => conversion_package.WithConversions⁔(ref c, fns);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Meta> DefaultMeta(this ref Converter c, global::go.reflect_package.Type t) => conversion_package.DefaultMeta⁔(ref c, t);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error RegisterUntypedConversionFunc(this ref Converter c, any a, any b, ConversionFunc fn) => conversion_package.RegisterUntypedConversionFunc⁔(ref c, a, b, fn);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error RegisterGeneratedUntypedConversionFunc(this ref Converter c, any a, any b, ConversionFunc fn) => conversion_package.RegisterGeneratedUntypedConversionFunc⁔(ref c, a, b, fn);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error RegisterIgnoredConversion(this ref Converter c, any from, any to) => conversion_package.RegisterIgnoredConversion⁔(ref c, from, to);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Convert(this ж<Converter> Ꮡc, any src, any dest, ж<Meta> Ꮡmeta) => conversion_package.Convert⁔(Ꮡc, src, dest, Ꮡmeta);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error RegisterUntypedConversionFunc(this ref Converter c, any a, any b, ConversionFunc fn) => conversion_package.RegisterUntypedConversionFunc⁔(ref c, a, b, fn);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error RegisterGeneratedUntypedConversionFunc(this ref Converter c, any a, any b, ConversionFunc fn) => conversion_package.RegisterGeneratedUntypedConversionFunc⁔(ref c, a, b, fn);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error RegisterIgnoredConversion(this ref Converter c, any from, any to) => conversion_package.RegisterIgnoredConversion⁔(ref c, from, to);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Convert(this ж<Converter> Ꮡc, any src, any dest, ж<Meta> Ꮡmeta) => conversion_package.Convert⁔(Ꮡc, src, dest, Ꮡmeta);
 }
 partial class conversionᴛEqualities {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Equalities Copy(this Equalities e) => conversion_package.Copy⁔(e);
 }
 partial class conversionᴛscope {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Convert(this ref scope s, any src, any dest) => conversion_package.Convert⁔(ref s, src, dest);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Convert(this ref scope s, any src, any dest) => conversion_package.Convert⁔(ref s, src, dest);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<Meta> Meta(this ref scope s) => conversion_package.Meta⁔(ref s);
 }
 // </MethodForwarders>

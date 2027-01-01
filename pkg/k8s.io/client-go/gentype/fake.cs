@@ -153,7 +153,7 @@ public static slice<T> FromPointerSlice<T>(slice<ж<T>> src) {
     }
     var result = new slice<T>(len(src));
     foreach (var i in range(len(src))) {
-        result[i] = src[i].ValueSlot.ΔCopy();
+        assign(ref result[i], src[i].ValueSlot);
     }
     return result;
 }

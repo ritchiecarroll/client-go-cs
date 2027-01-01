@@ -144,7 +144,7 @@ partial class flowcontrolᴛBackoff {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void DeleteEntry(this ж<Backoff> Ꮡp, @string id) => flowcontrol_package.DeleteEntry⁔(Ꮡp, id);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<backoffEntry> initEntryUnsafe(this ref Backoff p, @string id) => flowcontrol_package.initEntryUnsafe⁔(ref p, id);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static time.Duration jitter(this ref Backoff p, time.Duration delay) => flowcontrol_package.jitter⁔(ref p, delay);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool hasExpired(this ref Backoff p, time.Time eventTime, time.Time lastUpdate, time.Duration maxDuration) => flowcontrol_package.hasExpired⁔(ref p, eventTime, lastUpdate, maxDuration);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool hasExpired(this ref Backoff p, time.Time eventTime, time.Time lastUpdate, time.Duration maxDuration) => flowcontrol_package.hasExpired⁔(ref p, eventTime, lastUpdate, maxDuration);
 }
 partial class flowcontrolᴛfakeAlwaysRateLimiter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool TryAccept(this ref fakeAlwaysRateLimiter t) => flowcontrol_package.TryAccept⁔(ref t);
@@ -163,10 +163,10 @@ partial class flowcontrolᴛfakeNeverRateLimiter {
 partial class flowcontrolᴛtokenBucketPassiveRateLimiter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Stop(this ref tokenBucketPassiveRateLimiter tbprl) => flowcontrol_package.Stop⁔(ref tbprl);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static float32 QPS(this ref tokenBucketPassiveRateLimiter tbprl) => flowcontrol_package.QPS⁔(ref tbprl);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool TryAccept(this ref tokenBucketPassiveRateLimiter tbprl) => flowcontrol_package.TryAccept⁔(ref tbprl);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool TryAccept(this ref tokenBucketPassiveRateLimiter tbprl) => flowcontrol_package.TryAccept⁔(ref tbprl);
 }
 partial class flowcontrolᴛtokenBucketRateLimiter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Accept(this ref tokenBucketRateLimiter tbrl) => flowcontrol_package.Accept⁔(ref tbrl);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Accept(this ref tokenBucketRateLimiter tbrl) => flowcontrol_package.Accept⁔(ref tbrl);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Wait(this ref tokenBucketRateLimiter tbrl, context.Context ctx) => flowcontrol_package.Wait⁔(ref tbrl, ctx);
 }
 // </MethodForwarders>

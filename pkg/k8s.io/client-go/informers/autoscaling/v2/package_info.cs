@@ -92,7 +92,7 @@ public static partial class v2_package
     internal partial struct horizontalPodAutoscalerInformer {}
     internal partial struct horizontalPodAutoscalerTypedInformerAdapter {}
     internal partial struct version {}
-    [GoLocalName("HorizontalPodAutoscalerIndexInformer")] public partial interface HorizontalPodAutoscalerIndexInformerᴅ {}
+    [GoLocalName("HorizontalPodAutoscalerIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.autoscaling.v2_package.HorizontalPodAutoscaler>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.autoscaling.v2_package.HorizontalPodAutoscaler>>>))] public partial interface HorizontalPodAutoscalerIndexInformerᴅ {}
     public partial interface HorizontalPodAutoscalerInformer {}
     public partial interface Interface {}
     public partial interface TypedHorizontalPodAutoscalerInformer {}
@@ -137,10 +137,10 @@ public static partial class v2_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v2ᴛhorizontalPodAutoscalerInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref horizontalPodAutoscalerInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v2_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<horizontalPodAutoscalerInformer> Ꮡf) => v2_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static HorizontalPodAutoscalerIndexInformer TypedInformer(this ж<horizontalPodAutoscalerInformer> Ꮡf) => v2_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static autoscalingv2.HorizontalPodAutoscalerLister Lister(this ж<horizontalPodAutoscalerInformer> Ꮡf) => v2_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref horizontalPodAutoscalerInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v2_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<horizontalPodAutoscalerInformer> Ꮡf) => v2_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static HorizontalPodAutoscalerIndexInformer TypedInformer(this ж<horizontalPodAutoscalerInformer> Ꮡf) => v2_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static autoscalingv2.HorizontalPodAutoscalerLister Lister(this ж<horizontalPodAutoscalerInformer> Ꮡf) => v2_package.Lister⁔(Ꮡf);
 }
 partial class v2ᴛhorizontalPodAutoscalerTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static HorizontalPodAutoscalerIndexInformer TypedInformer(this ref horizontalPodAutoscalerTypedInformerAdapter a) => v2_package.TypedInformer⁔(ref a);

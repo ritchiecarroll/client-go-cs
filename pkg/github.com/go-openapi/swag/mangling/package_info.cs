@@ -60,7 +60,7 @@ using System.Runtime.CompilerServices;
 // or has none - golib, the BCL and hand-written conversions - and reports its own C# position.
 
 // <GoSourcePositionMaps>
-[assembly: GoPositionMap("github.com/go-openapi/swag/mangling@v0.27.1/initialism_index.go", "initialism_index.cs", "AA54ggAxZoLKsoSUgoKqgqSmlKaCgoKUgqaiAAkYgoKCggAIHoKUpKSkAAQYgoKmgqaCpoKmyoKUgqyCgqamgoKCpqaClIKmqIKCgqY=")]
+[assembly: GoPositionMap("github.com/go-openapi/swag/mangling@v0.27.1/initialism_index.go", "initialism_index.cs", "AA54ggAxZoLKsoSUgoKqgqSmlKaCgoKUgqaiAAoYgoKCggAIHoKUpKSkAAQYgoKmgqaCpoKmyoKUgqyCgqamgoKCpqaClIKmqIKCgqY=")]
 [assembly: GoPositionMap("github.com/go-openapi/swag/mangling@v0.27.1/name_lexem.go", "name_lexem.cs", "ABg4gu6CAAUUooKUpoKmhIKWlKSUqMiAhJaUpIKUptqChqaCgpSsooKUpoKmhIKWlKSUqMiAhJaUpIKUptqChqaCgpSmgqaC", "", "", "34=trim/1/1/2")]
 [assembly: GoPositionMap("github.com/go-openapi/swag/mangling@v0.27.1/name_mangler.go", "name_mangler.cs", "ABVgoriYvMwAAiKiqIIAAhCClJSkpIKCkqaCgqYABBiCgoKUgpSUAAIWgoKClIKUlAACGoKCgpSCgpS4lAACFoKClIKCgoKUppQAAhaCgoKUgoKClKaUAAIiggACQoKmgoKCkpSUgqaCkqaCgoqCpgAAEIK4iIa4pqKCqIKCgpSCpJQ=", "111-113:1;301-303:1;311-313:2", "", "25=optionsWithDefaults/1/1/1,newIndexOfInitialisms/1/1/2;31=withInitialismsCache/1/1/1,withReplaceFunc/1/1/2;35=withInitialismsCache/1/1/1,withReplaceFunc/1/1/2", "", "67:60,68:13,173:60,174:9,184:60,185:9")]
 [assembly: GoPositionMap("github.com/go-openapi/swag/mangling@v0.27.1/options.go", "options.cs", "ABY4goKmAAIggoIAAx6CggADGKKSvqKSAAMegoK4gqiClKSkpKSkpKTIgtyCpg==", "50-52:1;67-69:1;81-83:1;90-92:1;107-109:1", "", "101=DefaultInitialisms/1/1/1")]

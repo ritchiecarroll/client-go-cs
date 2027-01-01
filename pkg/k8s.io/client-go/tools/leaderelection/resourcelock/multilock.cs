@@ -39,7 +39,7 @@ internal static partial (ж<LeaderElectionRecord>, slice<byte>, error) Get⁔(/*
 
     (var secondary, var secondaryRaw, err) = ml.Secondary.Get(ctx);
     if (err != nil) {
-        if (apierrors.IsNotFound(err) && primary.HolderIdentity != ml.Identity()) {
+        if (apierrors.IsNotFound(err) && ((ml.Identity()) is var evalᴛ1 && primary.HolderIdentity != evalᴛ1)) {
             return (primary, primaryRaw, default);
         }
         return (default, default, err);

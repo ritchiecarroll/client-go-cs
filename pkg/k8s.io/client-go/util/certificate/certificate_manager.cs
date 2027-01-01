@@ -236,8 +236,8 @@ public static partial (Manager, error) NewManager(ж<Config> Ꮡconfig) {
     }
     (m.cert, m.forceRotation) = (cert, forceRotation);
 
-    (m.ctx, var mᴛ1) = context.WithCancelCause(context.Background());
-    m.cancel = (mᴛ1 is {} fnᴛ1 ? new Action<error>(fnᴛ1) : null);
+    var (ᴛ1, ᴛ2) = context.WithCancelCause(context.Background());
+    (m.ctx, m.cancel) = (ᴛ1, (ᴛ2 is {} fnᴛ1 ? new Action<error>(fnᴛ1) : null));
     if (config.Ctx != nil && (config.Ctx.ValueSlot).Done() != nil) {
         var ctx = config.Ctx.ValueSlot;
         var ctxʗ1 = ctx;
@@ -475,8 +475,7 @@ internal static (bool, error) rotateCerts⁔(/*this*/ ж<manager> Ꮡm, context.
     }
 
     (ctx, var cancel) = context.WithTimeout(ctx, certificateWaitTimeout);
-    var cancelʗ1 = cancel;
-    defer(() => cancelʗ1(), ref ᒐ);
+    defer(ᴛ0 => ᴛ0(), cancel, ref ᒐ);
 
     Ꮡm.setLastRequest(cancel, template);
 
@@ -596,7 +595,7 @@ internal static time.Time nextRotationDeadline⁔(/*this*/ ж<manager> Ꮡm, log
     return deadline;
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); return default; } finally { if (ᒐd1) Ꮡm.ᏑcertAccessLock.RUnlock(); ᒐ.Run(); } }
 
-[GoLazy] partial class lazyᴛjitteryDuration { internal static Func<float64, time.Duration> jitteryDuration = [GoFunc("init.func3")] (float64 totalDuration) => wait.Jitter((time.Duration)(int64)totalDuration, 0.2D) - ((time.Duration)(int64)(totalDuration * 0.3D)); }
+[GoLazy] partial class lazyᴛjitteryDuration { internal static Func<float64, time.Duration> jitteryDuration = [GoFunc("init.func3")] (float64 totalDuration) => wait.Jitter((time.Duration)trunc<int64>(totalDuration), 0.2D) - ((time.Duration)trunc<int64>(totalDuration * 0.3D)); }
 
 internal static ж<tls.Certificate> updateCached⁔(/*this*/ ж<manager> Ꮡm, ж<tls.Certificate> Ꮡcert) { GoFrame ᒐ = default; bool ᒐd1 = false; try {
     ref var m = ref Ꮡm.DerefOrNull();
@@ -635,8 +634,8 @@ internal static error updateServerError⁔(/*this*/ ж<manager> Ꮡm, error err)
 internal static Func<(crypto.Signer, error)> generateKeyFunc = generateKeyFuncImpl;
 
 internal static (crypto.Signer, error) generateKeyFuncImpl() {
-    var (ᴛ1, ᴛ2) = ecdsa.GenerateKey(elliptic.P256(), cryptorand.Reader);
-    return (new ecdsa_PrivateKeyжSigner(ᴛ1), ᴛ2);
+    var (ᴛ3, ᴛ4) = ecdsa.GenerateKey(elliptic.P256(), cryptorand.Reader);
+    return (new ecdsa_PrivateKeyжSigner(ᴛ3), ᴛ4);
 }
 
 internal static partial (ж<x509.CertificateRequest> template, slice<byte> csrPEM, slice<byte> keyPEM, any key, error err) generateCSR⁔(/*this*/ ref manager m) {

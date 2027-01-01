@@ -46,7 +46,7 @@ public static partial (ж<LeaderElector>, error) NewLeaderElector(LeaderElection
     if (lec.LeaseDuration <= lec.RenewDeadline) {
         return (default, fmt.Errorf("leaseDuration must be greater than renewDeadline"u8));
     }
-    if (lec.RenewDeadline <= ((time.Duration)(int64)((float64)JitterFactor * (float64)lec.RetryPeriod))) {
+    if (lec.RenewDeadline <= ((time.Duration)trunc<int64>((float64)JitterFactor * (float64)lec.RetryPeriod))) {
         return (default, fmt.Errorf("renewDeadline must be greater than retryPeriod*JitterFactor"u8));
     }
     if (lec.LeaseDuration < 1) {
@@ -119,8 +119,7 @@ internal static partial void Run⁔(/*this*/ ж<LeaderElector> Ꮡle, context.Co
         return;
     }
     (ctx, var cancel) = context.WithCancel(ctx);
-    var cancelʗ1 = cancel;
-    defer(() => cancelʗ1(), ref ᒐ);
+    defer(ᴛ0 => ᴛ0(), cancel, ref ᒐ);
     goǃ(Ꮡle.Value.config.Callbacks.OnStartedLeading, ctx);
     Ꮡle.renew(ctx);
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); } finally { ᒐ.Run(); } }
@@ -153,13 +152,12 @@ internal static bool acquire⁔(/*this*/ ж<LeaderElector> Ꮡle, context.Contex
     ref var le = ref Ꮡle.DerefOrNull();
 
     (ctx, var cancel) = context.WithCancel(ctx);
-    var cancelʗ1 = cancel;
-    defer(() => cancelʗ1(), ref ᒐ);
+    defer(ᴛ0 => ᴛ0(), cancel, ref ᒐ);
     var succeeded = false;
     @string desc = le.config.Lock.Describe();
     ref var logger = ref heap<logr.Logger>(klog.FromContext(ctx), out var Ꮡlogger);
     logger.Info("Attempting to acquire leader lease...", "lock", desc);
-    var cancelʗ2 = cancel;
+    var cancelʗ1 = cancel;
     var loggerʗ1 = logger;
     wait.JitterUntilWithContext(ctx, [GoFunc("(*LeaderElector).acquire.func1")] (context.Context ctxΔ1) => {
         if (!Ꮡle.Value.config.Coordinated) {
@@ -167,7 +165,7 @@ internal static bool acquire⁔(/*this*/ ж<LeaderElector> Ꮡle, context.Contex
         } else {
             succeeded = Ꮡle.tryCoordinatedRenew(ctxΔ1);
         }
-        Ꮡle.Value.maybeReportTransition();
+        Ꮡle.maybeReportTransition();
         if (!succeeded) {
             loggerʗ1.V(4).Info("Failed to acquire lease", lockˢ, desc);
             return;
@@ -175,7 +173,7 @@ internal static bool acquire⁔(/*this*/ ж<LeaderElector> Ꮡle, context.Contex
         Ꮡle.Value.config.Lock.RecordEvent("became leader");
         Ꮡle.Value.metrics.leaderOn(Ꮡle.Value.config.Name);
         loggerʗ1.Info("Successfully acquired lease", "lock", desc);
-        cancelʗ2();
+        cancelʗ1();
     }, le.config.RetryPeriod, JitterFactor, true);
     return succeeded;
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); return default; } finally { ᒐ.Run(); } }
@@ -185,10 +183,9 @@ internal static void renew⁔(/*this*/ ж<LeaderElector> Ꮡle, context.Context 
 
     defer(Ꮡle.Value.config.Lock.RecordEvent, (@string)"stopped leading", ref ᒐ);
     (ctx, var cancel) = context.WithCancel(ctx);
-    var cancelʗ1 = cancel;
-    defer(() => cancelʗ1(), ref ᒐ);
+    defer(ᴛ0 => ᴛ0(), cancel, ref ᒐ);
     ref var logger = ref heap<logr.Logger>(klog.FromContext(ctx), out var Ꮡlogger);
-    var cancelʗ2 = cancel;
+    var cancelʗ1 = cancel;
     var loggerʗ1 = logger;
     wait.UntilWithContext(ctx, [GoFunc("(*LeaderElector).renew.func1")] (context.Context ctxΔ1) => {
         var err = wait.PollUntilContextTimeout(ctxΔ1, Ꮡle.Value.config.RetryPeriod, Ꮡle.Value.config.RenewDeadline, true, [GoFunc("(*LeaderElector).renew.func1.1")] (context.Context ctxΔ2) => {
@@ -201,7 +198,7 @@ internal static void renew⁔(/*this*/ ж<LeaderElector> Ꮡle, context.Context 
                 return (Ꮡle.tryCoordinatedRenew(ctxΔ2), default);
             }
         });
-        Ꮡle.Value.maybeReportTransition();
+        Ꮡle.maybeReportTransition();
         @string desc = Ꮡle.Value.config.Lock.Describe();
         if (err == nil) {
             loggerʗ1.V(5).Info("Successfully renewed lease", lockˢ, desc);
@@ -209,7 +206,7 @@ internal static void renew⁔(/*this*/ ж<LeaderElector> Ꮡle, context.Context 
         }
         Ꮡle.Value.metrics.leaderOff(Ꮡle.Value.config.Name);
         loggerʗ1.Info("Failed to renew lease", "lock", desc, "err", err);
-        cancelʗ2();
+        cancelʗ1();
     }, le.config.RetryPeriod);
 
     if (le.config.ReleaseOnCancel) {
@@ -222,8 +219,7 @@ internal static bool release⁔(/*this*/ ж<LeaderElector> Ꮡle, logr.Logger lo
 
     var ctx = klog.NewContext(context.Background(), logger);
     var (timeoutCtx, timeoutCancel) = context.WithTimeout(ctx, le.config.RenewDeadline);
-    var timeoutCancelʗ1 = timeoutCancel;
-    defer(() => timeoutCancelʗ1(), ref ᒐ);
+    defer(ᴛ0 => ᴛ0(), timeoutCancel, ref ᒐ);
     return Ꮡle.tryRelease(timeoutCtx);
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); return default; } finally { ᒐ.Run(); } }
 

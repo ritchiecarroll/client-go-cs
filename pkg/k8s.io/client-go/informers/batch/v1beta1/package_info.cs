@@ -92,7 +92,7 @@ public static partial class v1beta1_package
     internal partial struct cronJobInformer {}
     internal partial struct cronJobTypedInformerAdapter {}
     internal partial struct version {}
-    [GoLocalName("CronJobIndexInformer")] public partial interface CronJobIndexInformerᴅ {}
+    [GoLocalName("CronJobIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.batch.v1beta1_package.CronJob>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.batch.v1beta1_package.CronJob>>>))] public partial interface CronJobIndexInformerᴅ {}
     public partial interface CronJobInformer {}
     public partial interface Interface {}
     public partial interface TypedCronJobInformer {}
@@ -137,10 +137,10 @@ public static partial class v1beta1_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1beta1ᴛcronJobInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref cronJobInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<cronJobInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static CronJobIndexInformer TypedInformer(this ж<cronJobInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static batchv1beta1.CronJobLister Lister(this ж<cronJobInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref cronJobInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<cronJobInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static CronJobIndexInformer TypedInformer(this ж<cronJobInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static batchv1beta1.CronJobLister Lister(this ж<cronJobInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
 }
 partial class v1beta1ᴛcronJobTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static CronJobIndexInformer TypedInformer(this ref cronJobTypedInformerAdapter a) => v1beta1_package.TypedInformer⁔(ref a);

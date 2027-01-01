@@ -166,17 +166,17 @@ partial class diskvᴛDiskv {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Write(this ж<Diskv> Ꮡd, @string key, slice<byte> val) => diskv_package.Write⁔(Ꮡd, key, val);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error WriteStream(this ж<Diskv> Ꮡd, @string key, io.Reader r, bool sync) => diskv_package.WriteStream⁔(Ꮡd, key, r, sync);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<os.File>, error) createKeyFileWithLock(this ref Diskv d, @string key) => diskv_package.createKeyFileWithLock⁔(ref d, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error writeStreamWithLock(this ref Diskv d, @string key, io.Reader r, bool sync) => diskv_package.writeStreamWithLock⁔(ref d, key, r, sync);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error writeStreamWithLock(this ref Diskv d, @string key, io.Reader r, bool sync) => diskv_package.writeStreamWithLock⁔(ref d, key, r, sync);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error /*err*/ Import(this ж<Diskv> Ꮡd, @string srcFilename, @string dstKey, bool move) => diskv_package.Import⁔(Ꮡd, srcFilename, dstKey, move);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) Read(this ж<Diskv> Ꮡd, @string key) => diskv_package.Read⁔(Ꮡd, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (io.ReadCloser, error) ReadStream(this ж<Diskv> Ꮡd, @string key, bool direct) => diskv_package.ReadStream⁔(Ꮡd, key, direct);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (io.ReadCloser, error) readWithRLock(this ж<Diskv> Ꮡd, @string key) => diskv_package.readWithRLock⁔(Ꮡd, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (io.ReadCloser, error) ReadStream(this ж<Diskv> Ꮡd, @string key, bool direct) => diskv_package.ReadStream⁔(Ꮡd, key, direct);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (io.ReadCloser, error) readWithRLock(this ж<Diskv> Ꮡd, @string key) => diskv_package.readWithRLock⁔(Ꮡd, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Erase(this ж<Diskv> Ꮡd, @string key) => diskv_package.Erase⁔(Ꮡd, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error EraseAll(this ж<Diskv> Ꮡd) => diskv_package.EraseAll⁔(Ꮡd);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Has(this ж<Diskv> Ꮡd, @string key) => diskv_package.Has⁔(Ꮡd, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static /*<-*/channel<@string> Keys(this ref Diskv d, /*<-*/channel<EmptyStruct> cancel) => diskv_package.Keys⁔(ref d, cancel);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static /*<-*/channel<@string> KeysPrefix(this ref Diskv d, @string prefix, /*<-*/channel<EmptyStruct> cancel) => diskv_package.KeysPrefix⁔(ref d, prefix, cancel);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string pathFor(this ref Diskv d, @string key) => diskv_package.pathFor⁔(ref d, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static /*<-*/channel<@string> KeysPrefix(this ref Diskv d, @string prefix, /*<-*/channel<EmptyStruct> cancel) => diskv_package.KeysPrefix⁔(ref d, prefix, cancel);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static @string pathFor(this ref Diskv d, @string key) => diskv_package.pathFor⁔(ref d, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error ensurePathWithLock(this ref Diskv d, @string key) => diskv_package.ensurePathWithLock⁔(ref d, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string completeFilename(this ref Diskv d, @string key) => diskv_package.completeFilename⁔(ref d, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error cacheWithLock(this ж<Diskv> Ꮡd, @string key, slice<byte> val) => diskv_package.cacheWithLock⁔(Ꮡd, key, val);
@@ -187,17 +187,17 @@ partial class diskvᴛDiskv {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error ensureCacheSpaceWithLock(this ж<Diskv> Ꮡd, uint64 valueSize) => diskv_package.ensureCacheSpaceWithLock⁔(Ꮡd, valueSize);
 }
 partial class diskvᴛbtreeString {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Less(this btreeString s, btree.Item i) => diskv_package.Less⁔(s, i);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool Less(this btreeString s, btree.Item i) => diskv_package.Less⁔(s, i);
 }
 partial class diskvᴛclosingReader {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Read(this closingReader cr, slice<byte> p) => diskv_package.Read⁔(cr, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Read(this closingReader cr, slice<byte> p) => diskv_package.Read⁔(cr, p);
 }
 partial class diskvᴛgenericCompression {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (io.WriteCloser, error) Writer(this ref genericCompression g, io.Writer dst) => diskv_package.Writer⁔(ref g, dst);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (io.ReadCloser, error) Reader(this ref genericCompression g, io.Reader src) => diskv_package.Reader⁔(ref g, src);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (io.WriteCloser, error) Writer(this ref genericCompression g, io.Writer dst) => diskv_package.Writer⁔(ref g, dst);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (io.ReadCloser, error) Reader(this ref genericCompression g, io.Reader src) => diskv_package.Reader⁔(ref g, src);
 }
 partial class diskvᴛnopWriteCloser {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Write(this ref nopWriteCloser wc, slice<byte> p) => diskv_package.Write⁔(ref wc, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Write(this ref nopWriteCloser wc, slice<byte> p) => diskv_package.Write⁔(ref wc, p);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref nopWriteCloser wc) => diskv_package.Close⁔(ref wc);
 }
 partial class diskvᴛsiphon {

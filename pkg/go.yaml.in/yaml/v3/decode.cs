@@ -511,7 +511,7 @@ internal static bool /*good*/ unmarshal⁔(/*this*/ ж<decoder> Ꮡd, ж<Node> �
     if (d.aliasDepth > 0) {
         d.aliasCount++;
     }
-    if (d.aliasCount > 100 && d.decodeCount > 1000 && (float64)d.aliasCount / (float64)d.decodeCount > allowedAliasRatio(d.decodeCount)) {
+    if (d.aliasCount > 100 && d.decodeCount > 1000 && ((allowedAliasRatio(d.decodeCount)) is var evalᴛ1 && (float64)d.aliasCount / (float64)d.decodeCount > evalᴛ1)) {
         failf("document contains excessive aliasing");
     }
     if (AreEqual(@out.Type(), nodeType)) {
@@ -684,8 +684,8 @@ internal static bool scalar⁔(/*this*/ ref decoder d, ж<Node> Ꮡn, reflect.Va
             break;
         }
         case float64 resolvedΔ5: {
-            if (!isDuration && resolvedΔ5 <= math.MaxInt64 && !@out.OverflowInt((int64)resolvedΔ5)) {
-                @out.SetInt((int64)resolvedΔ5);
+            if (!isDuration && resolvedΔ5 <= math.MaxInt64 && !@out.OverflowInt(trunc<int64>(resolvedΔ5))) {
+                @out.SetInt(trunc<int64>(resolvedΔ5));
                 return true;
             }
             break;
@@ -726,8 +726,8 @@ internal static bool scalar⁔(/*this*/ ref decoder d, ж<Node> Ꮡn, reflect.Va
             break;
         }
         case float64 resolvedΔ6: {
-            if (resolvedΔ6 <= math.MaxUint64 && !@out.OverflowUint((uint64)resolvedΔ6)) {
-                @out.SetUint((uint64)resolvedΔ6);
+            if (resolvedΔ6 <= math.MaxUint64 && !@out.OverflowUint(trunc<uint64>(resolvedΔ6))) {
+                @out.SetUint(trunc<uint64>(resolvedΔ6));
                 return true;
             }
             break;

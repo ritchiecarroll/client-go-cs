@@ -102,23 +102,23 @@ public static partial class v1_package
     internal partial struct storageClasses {}
     internal partial struct volumeAttachments {}
     internal partial struct volumeAttributesClasses {}
-    [GoLocalName("CSIDriverExpansion")] public partial interface CSIDriverExpansionᴅ {}
+    [GoLocalName("CSIDriverExpansion", Stored = typeof(object))] public partial interface CSIDriverExpansionᴅ {}
     public partial interface CSIDriverInterface {}
     public partial interface CSIDriversGetter {}
-    [GoLocalName("CSINodeExpansion")] public partial interface CSINodeExpansionᴅ {}
+    [GoLocalName("CSINodeExpansion", Stored = typeof(object))] public partial interface CSINodeExpansionᴅ {}
     public partial interface CSINodeInterface {}
     public partial interface CSINodesGetter {}
     public partial interface CSIStorageCapacitiesGetter {}
-    [GoLocalName("CSIStorageCapacityExpansion")] public partial interface CSIStorageCapacityExpansionᴅ {}
+    [GoLocalName("CSIStorageCapacityExpansion", Stored = typeof(object))] public partial interface CSIStorageCapacityExpansionᴅ {}
     public partial interface CSIStorageCapacityInterface {}
-    [GoLocalName("StorageClassExpansion")] public partial interface StorageClassExpansionᴅ {}
+    [GoLocalName("StorageClassExpansion", Stored = typeof(object))] public partial interface StorageClassExpansionᴅ {}
     public partial interface StorageClassInterface {}
     public partial interface StorageClassesGetter {}
     public partial interface StorageV1Interface {}
-    [GoLocalName("VolumeAttachmentExpansion")] public partial interface VolumeAttachmentExpansionᴅ {}
+    [GoLocalName("VolumeAttachmentExpansion", Stored = typeof(object))] public partial interface VolumeAttachmentExpansionᴅ {}
     public partial interface VolumeAttachmentInterface {}
     public partial interface VolumeAttachmentsGetter {}
-    [GoLocalName("VolumeAttributesClassExpansion")] public partial interface VolumeAttributesClassExpansionᴅ {}
+    [GoLocalName("VolumeAttributesClassExpansion", Stored = typeof(object))] public partial interface VolumeAttributesClassExpansionᴅ {}
     public partial interface VolumeAttributesClassInterface {}
     public partial interface VolumeAttributesClassesGetter {}
     public partial struct StorageV1Client {}

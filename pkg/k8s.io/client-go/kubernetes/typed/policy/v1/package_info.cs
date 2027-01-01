@@ -89,7 +89,7 @@ public static partial class v1_package
     public partial interface EvictionExpansion {}
     public partial interface EvictionInterface {}
     public partial interface EvictionsGetter {}
-    [GoLocalName("PodDisruptionBudgetExpansion")] public partial interface PodDisruptionBudgetExpansionᴅ {}
+    [GoLocalName("PodDisruptionBudgetExpansion", Stored = typeof(object))] public partial interface PodDisruptionBudgetExpansionᴅ {}
     public partial interface PodDisruptionBudgetInterface {}
     public partial interface PodDisruptionBudgetsGetter {}
     public partial interface PolicyV1Interface {}
@@ -137,6 +137,6 @@ partial class v1ᴛPolicyV1Client {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static rest.Interface RESTClient(this ж<PolicyV1Client> Ꮡc) => v1_package.RESTClient⁔(Ꮡc);
 }
 partial class v1ᴛevictions {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Evict(this ref evictions c, context.Context ctx, ж<policy.Eviction> Ꮡeviction) => v1_package.Evict⁔(ref c, ctx, Ꮡeviction);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Evict(this ref evictions c, context.Context ctx, ж<policy.Eviction> Ꮡeviction) => v1_package.Evict⁔(ref c, ctx, Ꮡeviction);
 }
 // </MethodForwarders>

@@ -221,24 +221,24 @@ partial class websocketᴛCloseError {
 partial class websocketᴛConn {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error setReadRemaining(this ref Conn c, int64 n) => websocket_package.setReadRemaining⁔(ref c, n);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Subprotocol(this ref Conn c) => websocket_package.Subprotocol⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Close(this ref Conn c) => websocket_package.Close⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static net.Addr LocalAddr(this ref Conn c) => websocket_package.LocalAddr⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static net.Addr RemoteAddr(this ref Conn c) => websocket_package.RemoteAddr⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Close(this ref Conn c) => websocket_package.Close⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static net.Addr LocalAddr(this ref Conn c) => websocket_package.LocalAddr⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static net.Addr RemoteAddr(this ref Conn c) => websocket_package.RemoteAddr⁔(ref c);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error writeFatal(this ж<Conn> Ꮡc, error err) => websocket_package.writeFatal⁔(Ꮡc, err);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, error) read(this ref Conn c, nint n) => websocket_package.read⁔(ref c, n);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error write(this ж<Conn> Ꮡc, nint frameType, time.Time deadline, slice<byte> buf0, slice<byte> buf1) => websocket_package.write⁔(Ꮡc, frameType, deadline, buf0, buf1);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error writeBufs(this ref Conn c, params variadic<slice<byte>> bufsʗp) => websocket_package.writeBufs⁔(ref c, bufsʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error WriteControl(this ж<Conn> Ꮡc, nint messageType, slice<byte> data, time.Time deadline) => websocket_package.WriteControl⁔(Ꮡc, messageType, data, deadline);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error beginMessage(this ж<Conn> Ꮡc, ж<messageWriter> Ꮡmw, nint messageType) => websocket_package.beginMessage⁔(Ꮡc, Ꮡmw, messageType);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (io.WriteCloser, error) NextWriter(this ж<Conn> Ꮡc, nint messageType) => websocket_package.NextWriter⁔(Ꮡc, messageType);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error beginMessage(this ж<Conn> Ꮡc, ж<messageWriter> Ꮡmw, nint messageType) => websocket_package.beginMessage⁔(Ꮡc, Ꮡmw, messageType);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (io.WriteCloser, error) NextWriter(this ж<Conn> Ꮡc, nint messageType) => websocket_package.NextWriter⁔(Ꮡc, messageType);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error WritePreparedMessage(this ж<Conn> Ꮡc, ж<PreparedMessage> Ꮡpm) => websocket_package.WritePreparedMessage⁔(Ꮡc, Ꮡpm);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error WriteMessage(this ж<Conn> Ꮡc, nint messageType, slice<byte> data) => websocket_package.WriteMessage⁔(Ꮡc, messageType, data);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error WriteMessage(this ж<Conn> Ꮡc, nint messageType, slice<byte> data) => websocket_package.WriteMessage⁔(Ꮡc, messageType, data);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error SetWriteDeadline(this ref Conn c, time.Time t) => websocket_package.SetWriteDeadline⁔(ref c, t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) advanceFrame(this ж<Conn> Ꮡc) => websocket_package.advanceFrame⁔(Ꮡc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error handleProtocolError(this ж<Conn> Ꮡc, @string message) => websocket_package.handleProtocolError⁔(Ꮡc, message);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (nint messageType, io.Reader r, error err) NextReader(this ж<Conn> Ꮡc) => websocket_package.NextReader⁔(Ꮡc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (nint messageType, slice<byte> p, error err) ReadMessage(this ж<Conn> Ꮡc) => websocket_package.ReadMessage⁔(Ꮡc);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error SetReadDeadline(this ref Conn c, time.Time t) => websocket_package.SetReadDeadline⁔(ref c, t);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error SetReadDeadline(this ref Conn c, time.Time t) => websocket_package.SetReadDeadline⁔(ref c, t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void SetReadLimit(this ref Conn c, int64 limit) => websocket_package.SetReadLimit⁔(ref c, limit);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Func<nint, @string, error> CloseHandler(this ref Conn c) => websocket_package.CloseHandler⁔(ref c);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void SetCloseHandler(this ж<Conn> Ꮡc, Func<nint, @string, error> h) => websocket_package.SetCloseHandler⁔(Ꮡc, h);
@@ -250,13 +250,13 @@ partial class websocketᴛConn {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static net.Conn UnderlyingConn(this ref Conn c) => websocket_package.UnderlyingConn⁔(ref c);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void EnableWriteCompression(this ref Conn c, bool enable) => websocket_package.EnableWriteCompression⁔(ref c, enable);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error SetCompressionLevel(this ref Conn c, nint level) => websocket_package.SetCompressionLevel⁔(ref c, level);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error WriteJSON(this ж<Conn> Ꮡc, any v) => websocket_package.WriteJSON⁔(Ꮡc, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error WriteJSON(this ж<Conn> Ꮡc, any v) => websocket_package.WriteJSON⁔(Ꮡc, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error ReadJSON(this ж<Conn> Ꮡc, any v) => websocket_package.ReadJSON⁔(Ꮡc, v);
 }
 partial class websocketᴛDialer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<Conn>, ж<http.Response>, error) Dial(this ж<Dialer> Ꮡd, @string urlStr, http.Header requestHeader) => websocket_package.Dial⁔(Ꮡd, urlStr, requestHeader);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<Conn>, ж<http.Response>, error) DialContext(this ж<Dialer> Ꮡd, context.Context ctx, @string urlStr, http.Header requestHeader) => websocket_package.DialContext⁔(Ꮡd, ctx, urlStr, requestHeader);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (netDialerFunc, error) netDialFn(this ж<Dialer> Ꮡd, context.Context ctx, ж<url.URL> ᏑproxyURL, ж<url.URL> ᏑbackendURL) => websocket_package.netDialFn⁔(Ꮡd, ctx, ᏑproxyURL, ᏑbackendURL);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (netDialerFunc, error) netDialFn(this ж<Dialer> Ꮡd, context.Context ctx, ж<url.URL> ᏑproxyURL, ж<url.URL> ᏑbackendURL) => websocket_package.netDialFn⁔(Ꮡd, ctx, ᏑproxyURL, ᏑbackendURL);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static netDialerFunc netDialFromURL(this ж<Dialer> Ꮡd, ж<url.URL> Ꮡu) => websocket_package.netDialFromURL⁔(Ꮡd, Ꮡu);
 }
 partial class websocketᴛHandshakeError {
@@ -266,7 +266,7 @@ partial class websocketᴛPreparedMessage {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, slice<byte>, error) frame(this ж<PreparedMessage> Ꮡpm, prepareKey key) => websocket_package.frame⁔(Ꮡpm, key);
 }
 partial class websocketᴛUpgrader {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<Conn>, error) returnError(this ref Upgrader u, http.ResponseWriter w, ж<http.Request> Ꮡr, nint status, @string reason) => websocket_package.returnError⁔(ref u, w, Ꮡr, status, reason);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<Conn>, error) returnError(this ref Upgrader u, http.ResponseWriter w, ж<http.Request> Ꮡr, nint status, @string reason) => websocket_package.returnError⁔(ref u, w, Ꮡr, status, reason);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string selectSubprotocol(this ref Upgrader u, ж<http.Request> Ꮡr, http.Header responseHeader) => websocket_package.selectSubprotocol⁔(ref u, Ꮡr, responseHeader);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<Conn>, error) Upgrade(this ж<Upgrader> Ꮡu, http.ResponseWriter w, ж<http.Request> Ꮡr, http.Header responseHeader) => websocket_package.Upgrade⁔(Ꮡu, w, Ꮡr, responseHeader);
 }
@@ -278,29 +278,29 @@ partial class websocketᴛbrNetConn {
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error SetReadDeadline(this brNetConn recvᴛ, time.Time t) => websocket_package.SetReadDeadline⁔(recvᴛ, t);
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error SetWriteDeadline(this brNetConn recvᴛ, time.Time t) => websocket_package.SetWriteDeadline⁔(recvᴛ, t);
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Write(this brNetConn recvᴛ, slice<byte> b) => websocket_package.Write⁔(recvᴛ, b);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint n, error err) Read(this ref brNetConn b, slice<byte> p) => websocket_package.Read⁔(ref b, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint n, error err) Read(this ref brNetConn b, slice<byte> p) => websocket_package.Read⁔(ref b, p);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static net.Conn NetConn(this ref brNetConn b) => websocket_package.NetConn⁔(ref b);
 }
 partial class websocketᴛflateReadWrapper {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Read(this ref flateReadWrapper r, slice<byte> p) => websocket_package.Read⁔(ref r, p);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref flateReadWrapper r) => websocket_package.Close⁔(ref r);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Read(this ref flateReadWrapper r, slice<byte> p) => websocket_package.Read⁔(ref r, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref flateReadWrapper r) => websocket_package.Close⁔(ref r);
 }
 partial class websocketᴛflateWriteWrapper {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Write(this ref flateWriteWrapper w, slice<byte> p) => websocket_package.Write⁔(ref w, p);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref flateWriteWrapper w) => websocket_package.Close⁔(ref w);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref flateWriteWrapper w) => websocket_package.Close⁔(ref w);
 }
 partial class websocketᴛhttpProxyDialer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (net.Conn, error) DialContext(this ref httpProxyDialer hpd, context.Context ctx, @string network, @string addr) => websocket_package.DialContext⁔(ref hpd, ctx, network, addr);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (net.Conn, error) DialContext(this ref httpProxyDialer hpd, context.Context ctx, @string network, @string addr) => websocket_package.DialContext⁔(ref hpd, ctx, network, addr);
 }
 partial class websocketᴛjoinReader {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Read(this ref joinReader r, slice<byte> p) => websocket_package.Read⁔(ref r, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Read(this ref joinReader r, slice<byte> p) => websocket_package.Read⁔(ref r, p);
 }
 partial class websocketᴛmessageReader {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Read(this ж<messageReader> Ꮡr, slice<byte> b) => websocket_package.Read⁔(Ꮡr, b);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref messageReader r) => websocket_package.Close⁔(ref r);
 }
 partial class websocketᴛmessageWriter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error endMessage(this ref messageWriter w, error err) => websocket_package.endMessage⁔(ref w, err);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error endMessage(this ref messageWriter w, error err) => websocket_package.endMessage⁔(ref w, err);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error flushFrame(this ref messageWriter w, bool final, slice<byte> extra) => websocket_package.flushFrame⁔(ref w, final, extra);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) ncopy(this ref messageWriter w, nint max) => websocket_package.ncopy⁔(ref w, max);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Write(this ref messageWriter w, slice<byte> p) => websocket_package.Write⁔(ref w, p);
@@ -309,8 +309,8 @@ partial class websocketᴛmessageWriter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref messageWriter w) => websocket_package.Close⁔(ref w);
 }
 partial class websocketᴛnetDialerFunc {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (net.Conn, error) Dial(this netDialerFunc fn, @string network, @string addr) => websocket_package.Dial⁔(fn, network, addr);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (net.Conn, error) DialContext(this netDialerFunc fn, context.Context ctx, @string network, @string addr) => websocket_package.DialContext⁔(fn, ctx, network, addr);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (net.Conn, error) Dial(this netDialerFunc fn, @string network, @string addr) => websocket_package.Dial⁔(fn, network, addr);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (net.Conn, error) DialContext(this netDialerFunc fn, context.Context ctx, @string network, @string addr) => websocket_package.DialContext⁔(fn, ctx, network, addr);
 }
 partial class websocketᴛnetError {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string Error(this ref netError e) => websocket_package.Error⁔(ref e);
@@ -328,6 +328,6 @@ partial class websocketᴛprepareConn {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error SetWriteDeadline(this ref prepareConn pc, time.Time t) => websocket_package.SetWriteDeadline⁔(ref pc, t);
 }
 partial class websocketᴛtruncWriter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Write(this ref truncWriter w, slice<byte> p) => websocket_package.Write⁔(ref w, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Write(this ref truncWriter w, slice<byte> p) => websocket_package.Write⁔(ref w, p);
 }
 // </MethodForwarders>

@@ -79,7 +79,7 @@ using System.Runtime.CompilerServices;
 // or has none - golib, the BCL and hand-written conversions - and reports its own C# position.
 
 // <GoSourcePositionMaps>
-[assembly: GoPositionMap("k8s.io/client-go@v0.37.0/plugin/pkg/client/auth/exec/exec.go", "exec.cs", "AFCAAYKUgqyEzIL2gr4ABxCigoKCqqKCgoKClIIACyKigpSCgqqCgqqCgpSWgoKmooKCppKCpoK6gqaCgoK4ABk4gqqClKaCgqS0tIKUgoKElJS0pgAfbr6CppiClJSCgqqClKam7oKmpoKmgoKUgqaCgpSCgqamgoKUpoKCgpSmooKUgqaCpqqigpiEpqqigoKmyoKmgoKClJSCgoKCgoKmgoKCpoKCgqaCgpSCuIKUgpSCpoKUpqaCkoIAAhKCgpSmgoaEgqSmgoKUgq6ilIKUgoKCuKaC7gAEEKKkpKSkzKiCpoKChIKWhIK4gqiCqJaCptyCgoKChJSCgoKUgsqCpoKUpKTsiIKmgqaCgqaCgoK4", "215-215:1;324-326:1;555-560:1", "", "89=String/1/2/1,String/2/2/2;204=Clean/1/1/3;538=ExitCode/1/1/3")]
+[assembly: GoPositionMap("k8s.io/client-go@v0.37.0/plugin/pkg/client/auth/exec/exec.go", "exec.cs", "AE+AAYKUgqyEzIL2gr4ABxCigoKCqqKCgoKClIIACyKigpSCgqqCgqqCgpSWgoKmooKCppKCpoK6gqaCgoK4ABk4gqqClKaCgqS0tIKUgoKElJS0pgAfbr6CppiClJSCgqqClKam7oKmpoKmgoKUgqaCgpSCgqamgoKUpoKCgpSmooKUgqaCpqqigpiEpqqigoKmyoKmgoKClJSCgoKCgoKmgoKCpoKCgqaCgpSCuIKUgpSCpoKUpqaCkoIAAhKCgpSmgoaEgqSmgoKUgq6ilIKUgoKCuKaC7gAEEKKkpKSkzKiCpoKChIKWhIK4gqiCqJaCptyCgoKChJSCgoKUgsqCpoKUpKTsiIKmgqaCgqaCgoK4", "215-215:1;324-326:1;555-560:1", "", "88=String/1/2/1,String/2/2/2;203=Clean/1/1/3;537=ExitCode/1/1/3")]
 [assembly: GoPositionMap("k8s.io/client-go@v0.37.0/plugin/pkg/client/auth/exec/metrics.go", "metrics.cs", "ADCGAaa8ooKClIKCgpSCpoKUlNqCgoKClLbGtoLYgoKCpg==")]
 // </GoSourcePositionMaps>
 
@@ -182,11 +182,11 @@ public static partial class exec_package
 // <MethodForwarders>
 partial class execᴛAuthenticator {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error UpdateTransportConfig(this ж<Authenticator> Ꮡa, ж<transport.Config> Ꮡc) => exec_package.UpdateTransportConfig⁔(Ꮡa, Ꮡc);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool credsExpired(this ref Authenticator a) => exec_package.credsExpired⁔(ref a);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool credsExpired(this ref Authenticator a) => exec_package.credsExpired⁔(ref a);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<tls.Certificate>, error) cert(this ж<Authenticator> Ꮡa) => exec_package.cert⁔(Ꮡa);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<credentials>, error) getCreds(this ж<Authenticator> Ꮡa) => exec_package.getCreds⁔(Ꮡa);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error maybeRefreshCreds(this ж<Authenticator> Ꮡa, ж<credentials> Ꮡcreds) => exec_package.maybeRefreshCreds⁔(Ꮡa, Ꮡcreds);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error refreshCredsLocked(this ж<Authenticator> Ꮡa) => exec_package.refreshCredsLocked⁔(Ꮡa);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error refreshCredsLocked(this ж<Authenticator> Ꮡa) => exec_package.refreshCredsLocked⁔(Ꮡa);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error wrapCmdRunErrorLocked(this ж<Authenticator> Ꮡa, error err) => exec_package.wrapCmdRunErrorLocked⁔(Ꮡa, err);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error updateCommandAndCheckAllowlistLocked(this ref Authenticator a, ж<exec.Cmd> Ꮡcmd) => exec_package.updateCommandAndCheckAllowlistLocked⁔(ref a, Ꮡcmd);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error checkAllowlistLocked(this ref Authenticator a, ж<exec.Cmd> Ꮡcmd) => exec_package.checkAllowlistLocked⁔(ref a, Ꮡcmd);
@@ -201,7 +201,7 @@ partial class execᴛcertificateExpirationTracker {
 }
 partial class execᴛroundTripper {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.RoundTripper WrappedRoundTripper(this ref roundTripper r) => exec_package.WrappedRoundTripper⁔(ref r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Response>, error) RoundTrip(this ref roundTripper r, ж<http.Request> Ꮡreq) => exec_package.RoundTrip⁔(ref r, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<http.Response>, error) RoundTrip(this ref roundTripper r, ж<http.Request> Ꮡreq) => exec_package.RoundTrip⁔(ref r, Ꮡreq);
 }
 partial class execᴛsometimes {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Do(this ж<sometimes> Ꮡs, Action f) => exec_package.Do⁔(Ꮡs, f);

@@ -508,7 +508,7 @@ partial class v1ᴛFieldsV1 {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte> dAtA, error err) Marshal(this ж<FieldsV1> Ꮡf) => v1_package.Marshal⁔(Ꮡf);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (nint, error) MarshalTo(this ж<FieldsV1> Ꮡf, slice<byte> dAtA) => v1_package.MarshalTo⁔(Ꮡf, dAtA);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (nint, error) MarshalToSizedBuffer(this ж<FieldsV1> Ꮡf, slice<byte> dAtA) => v1_package.MarshalToSizedBuffer⁔(Ꮡf, dAtA);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static nint /*n*/ Size(this ж<FieldsV1> Ꮡf) => v1_package.Size⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static nint /*n*/ Size(this ж<FieldsV1> Ꮡf) => v1_package.Size⁔(Ꮡf);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Unmarshal(this ж<FieldsV1> Ꮡf, slice<byte> dAtA) => v1_package.Unmarshal⁔(Ꮡf, dAtA);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string String(this FieldsV1 f) => v1_package.String⁔(f);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Equal(this FieldsV1 f, FieldsV1 f2) => v1_package.Equal⁔(f, f2);
@@ -621,7 +621,7 @@ partial class v1ᴛGroupVersionResource {
 partial class v1ᴛInternalEvent {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static schema.ObjectKind GetObjectKind(this ref InternalEvent e) => v1_package.GetObjectKind⁔(ref e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static runtime.Object DeepCopyObject(this ж<InternalEvent> Ꮡe) => v1_package.DeepCopyObject⁔(Ꮡe);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void DeepCopyInto(this ref InternalEvent @in, ж<InternalEvent> Ꮡout) => v1_package.DeepCopyInto⁔(ref @in, Ꮡout);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void DeepCopyInto(this ref InternalEvent @in, ж<InternalEvent> Ꮡout) => v1_package.DeepCopyInto⁔(ref @in, Ꮡout);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<InternalEvent> DeepCopy(this ж<InternalEvent> Ꮡin) => v1_package.DeepCopy⁔(Ꮡin);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string OpenAPIModelName(this InternalEvent @in) => v1_package.OpenAPIModelName⁔(@in);
 }

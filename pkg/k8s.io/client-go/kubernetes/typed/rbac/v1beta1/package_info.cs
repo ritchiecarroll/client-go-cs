@@ -92,17 +92,17 @@ public static partial class v1beta1_package
     internal partial struct clusterRoles {}
     internal partial struct roleBindings {}
     internal partial struct roles {}
-    [GoLocalName("ClusterRoleBindingExpansion")] public partial interface ClusterRoleBindingExpansionᴅ {}
+    [GoLocalName("ClusterRoleBindingExpansion", Stored = typeof(object))] public partial interface ClusterRoleBindingExpansionᴅ {}
     public partial interface ClusterRoleBindingInterface {}
     public partial interface ClusterRoleBindingsGetter {}
-    [GoLocalName("ClusterRoleExpansion")] public partial interface ClusterRoleExpansionᴅ {}
+    [GoLocalName("ClusterRoleExpansion", Stored = typeof(object))] public partial interface ClusterRoleExpansionᴅ {}
     public partial interface ClusterRoleInterface {}
     public partial interface ClusterRolesGetter {}
     public partial interface RbacV1beta1Interface {}
-    [GoLocalName("RoleBindingExpansion")] public partial interface RoleBindingExpansionᴅ {}
+    [GoLocalName("RoleBindingExpansion", Stored = typeof(object))] public partial interface RoleBindingExpansionᴅ {}
     public partial interface RoleBindingInterface {}
     public partial interface RoleBindingsGetter {}
-    [GoLocalName("RoleExpansion")] public partial interface RoleExpansionᴅ {}
+    [GoLocalName("RoleExpansion", Stored = typeof(object))] public partial interface RoleExpansionᴅ {}
     public partial interface RoleInterface {}
     public partial interface RolesGetter {}
     public partial struct RbacV1beta1Client {}

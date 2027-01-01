@@ -292,7 +292,7 @@ internal static (ж<any> @out, ValidationErrors errs) mergeListItem⁔(/*this*/ 
     w2.lhs = lChild;
     w2.rhs = rChild;
     var peʗ1 = pe;
-    errs = appendꓸꓸꓸ(errs, w2.merge(() => peʗ1.String()));
+    errs = appendꓸꓸꓸ(errs, w2.merge([GoWrapper("PathElement.String-fm", "sigs.k8s.io/structured-merge-diff/v6/fieldpath")] () => peʗ1.String()));
     if (w2.@out != nil) {
         @out = w2.@out;
     }
@@ -352,7 +352,7 @@ internal static ValidationErrors /*errs*/ visitMapItem⁔(/*this*/ ref mergingWa
     w2.lhs = lhs;
     w2.rhs = rhs;
     var peʗ1 = pe;
-    errs = appendꓸꓸꓸ(errs, w2.merge(() => peʗ1.String()));
+    errs = appendꓸꓸꓸ(errs, w2.merge([GoWrapper("PathElement.String-fm", "sigs.k8s.io/structured-merge-diff/v6/fieldpath")] () => peʗ1.String()));
     if (w2.@out != nil) {
         @out[key] = w2.@out.ValueSlot;
     }
@@ -368,7 +368,7 @@ internal static ValidationErrors /*errs*/ visitMapItems⁔(/*this*/ ж<mergingWa
 
     var outʗ1 = @out;
     value.MapZipUsing(w.allocator, lhs, rhs, value.Unordered, [GoFunc("(*mergingWalker).visitMapItems.func1")] (@string key, value.Value lhsValue, value.Value rhsValue) => {
-        var evalᴛ1 = Ꮡw.Value.visitMapItem(t, outʗ1, key, lhsValue, rhsValue);
+        var evalᴛ1 = Ꮡw.visitMapItem(t, outʗ1, key, lhsValue, rhsValue);
         errs = appendꓸꓸꓸ(errs, evalᴛ1);
         return true;
     });

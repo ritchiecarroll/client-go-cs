@@ -83,10 +83,10 @@ public static partial class v1_package
     internal partial struct cronJobs {}
     internal partial struct jobs {}
     public partial interface BatchV1Interface {}
-    [GoLocalName("CronJobExpansion")] public partial interface CronJobExpansionᴅ {}
+    [GoLocalName("CronJobExpansion", Stored = typeof(object))] public partial interface CronJobExpansionᴅ {}
     public partial interface CronJobInterface {}
     public partial interface CronJobsGetter {}
-    [GoLocalName("JobExpansion")] public partial interface JobExpansionᴅ {}
+    [GoLocalName("JobExpansion", Stored = typeof(object))] public partial interface JobExpansionᴅ {}
     public partial interface JobInterface {}
     public partial interface JobsGetter {}
     public partial struct BatchV1Client {}

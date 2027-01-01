@@ -178,20 +178,20 @@ public static partial class v1_package
     internal partial struct secrets {}
     internal partial struct serviceAccounts {}
     internal partial struct services {}
-    [GoLocalName("ComponentStatusExpansion")] public partial interface ComponentStatusExpansionᴅ {}
+    [GoLocalName("ComponentStatusExpansion", Stored = typeof(object))] public partial interface ComponentStatusExpansionᴅ {}
     public partial interface ComponentStatusInterface {}
     public partial interface ComponentStatusesGetter {}
-    [GoLocalName("ConfigMapExpansion")] public partial interface ConfigMapExpansionᴅ {}
+    [GoLocalName("ConfigMapExpansion", Stored = typeof(object))] public partial interface ConfigMapExpansionᴅ {}
     public partial interface ConfigMapInterface {}
     public partial interface ConfigMapsGetter {}
     public partial interface CoreV1Interface {}
-    [GoLocalName("EndpointsExpansion")] public partial interface EndpointsExpansionᴅ {}
+    [GoLocalName("EndpointsExpansion", Stored = typeof(object))] public partial interface EndpointsExpansionᴅ {}
     public partial interface EndpointsGetter {}
     public partial interface EndpointsInterface {}
     public partial interface EventExpansion {}
     public partial interface EventInterface {}
     public partial interface EventsGetter {}
-    [GoLocalName("LimitRangeExpansion")] public partial interface LimitRangeExpansionᴅ {}
+    [GoLocalName("LimitRangeExpansion", Stored = typeof(object))] public partial interface LimitRangeExpansionᴅ {}
     public partial interface LimitRangeInterface {}
     public partial interface LimitRangesGetter {}
     public partial interface NamespaceExpansion {}
@@ -200,28 +200,28 @@ public static partial class v1_package
     public partial interface NodeExpansion {}
     public partial interface NodeInterface {}
     public partial interface NodesGetter {}
-    [GoLocalName("PersistentVolumeClaimExpansion")] public partial interface PersistentVolumeClaimExpansionᴅ {}
+    [GoLocalName("PersistentVolumeClaimExpansion", Stored = typeof(object))] public partial interface PersistentVolumeClaimExpansionᴅ {}
     public partial interface PersistentVolumeClaimInterface {}
     public partial interface PersistentVolumeClaimsGetter {}
-    [GoLocalName("PersistentVolumeExpansion")] public partial interface PersistentVolumeExpansionᴅ {}
+    [GoLocalName("PersistentVolumeExpansion", Stored = typeof(object))] public partial interface PersistentVolumeExpansionᴅ {}
     public partial interface PersistentVolumeInterface {}
     public partial interface PersistentVolumesGetter {}
     public partial interface PodExpansion {}
     public partial interface PodInterface {}
-    [GoLocalName("PodTemplateExpansion")] public partial interface PodTemplateExpansionᴅ {}
+    [GoLocalName("PodTemplateExpansion", Stored = typeof(object))] public partial interface PodTemplateExpansionᴅ {}
     public partial interface PodTemplateInterface {}
     public partial interface PodTemplatesGetter {}
     public partial interface PodsGetter {}
-    [GoLocalName("ReplicationControllerExpansion")] public partial interface ReplicationControllerExpansionᴅ {}
+    [GoLocalName("ReplicationControllerExpansion", Stored = typeof(object))] public partial interface ReplicationControllerExpansionᴅ {}
     public partial interface ReplicationControllerInterface {}
     public partial interface ReplicationControllersGetter {}
-    [GoLocalName("ResourceQuotaExpansion")] public partial interface ResourceQuotaExpansionᴅ {}
+    [GoLocalName("ResourceQuotaExpansion", Stored = typeof(object))] public partial interface ResourceQuotaExpansionᴅ {}
     public partial interface ResourceQuotaInterface {}
     public partial interface ResourceQuotasGetter {}
-    [GoLocalName("SecretExpansion")] public partial interface SecretExpansionᴅ {}
+    [GoLocalName("SecretExpansion", Stored = typeof(object))] public partial interface SecretExpansionᴅ {}
     public partial interface SecretInterface {}
     public partial interface SecretsGetter {}
-    [GoLocalName("ServiceAccountExpansion")] public partial interface ServiceAccountExpansionᴅ {}
+    [GoLocalName("ServiceAccountExpansion", Stored = typeof(object))] public partial interface ServiceAccountExpansionᴅ {}
     public partial interface ServiceAccountInterface {}
     public partial interface ServiceAccountsGetter {}
     public partial interface ServiceExpansion {}
@@ -302,43 +302,43 @@ partial class v1ᴛCoreV1Client {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static rest.Interface RESTClient(this ж<CoreV1Client> Ꮡc) => v1_package.RESTClient⁔(Ꮡc);
 }
 partial class v1ᴛEventSinkImpl {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<v1.Event>, error) Create(this ref EventSinkImpl e, ж<v1.Event> Ꮡevent) => v1_package.Create⁔(ref e, Ꮡevent);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<v1.Event>, error) Update(this ref EventSinkImpl e, ж<v1.Event> Ꮡevent) => v1_package.Update⁔(ref e, Ꮡevent);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<v1.Event>, error) Patch(this ref EventSinkImpl e, ж<v1.Event> Ꮡevent, slice<byte> data) => v1_package.Patch⁔(ref e, Ꮡevent, data);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<v1.Event>, error) Create(this ref EventSinkImpl e, ж<v1.Event> Ꮡevent) => v1_package.Create⁔(ref e, Ꮡevent);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<v1.Event>, error) Update(this ref EventSinkImpl e, ж<v1.Event> Ꮡevent) => v1_package.Update⁔(ref e, Ꮡevent);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<v1.Event>, error) Patch(this ref EventSinkImpl e, ж<v1.Event> Ꮡevent, slice<byte> data) => v1_package.Patch⁔(ref e, Ꮡevent, data);
 }
 partial class v1ᴛevents {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<v1.Event>, error) CreateWithEventNamespace(this ref events e, ж<v1.Event> Ꮡevent) => v1_package.CreateWithEventNamespace⁔(ref e, Ꮡevent);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<v1.Event>, error) CreateWithEventNamespaceWithContext(this ref events e, context.Context ctx, ж<v1.Event> Ꮡevent) => v1_package.CreateWithEventNamespaceWithContext⁔(ref e, ctx, Ꮡevent);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<v1.Event>, error) UpdateWithEventNamespace(this ref events e, ж<v1.Event> Ꮡevent) => v1_package.UpdateWithEventNamespace⁔(ref e, Ꮡevent);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<v1.Event>, error) UpdateWithEventNamespaceWithContext(this ref events e, context.Context ctx, ж<v1.Event> Ꮡevent) => v1_package.UpdateWithEventNamespaceWithContext⁔(ref e, ctx, Ꮡevent);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<v1.Event>, error) PatchWithEventNamespace(this ref events e, ж<v1.Event> ᏑincompleteEvent, slice<byte> data) => v1_package.PatchWithEventNamespace⁔(ref e, ᏑincompleteEvent, data);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<v1.Event>, error) PatchWithEventNamespaceWithContext(this ref events e, context.Context ctx, ж<v1.Event> ᏑincompleteEvent, slice<byte> data) => v1_package.PatchWithEventNamespaceWithContext⁔(ref e, ctx, ᏑincompleteEvent, data);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<v1.EventList>, error) Search(this ref events e, ж<runtime.Scheme> Ꮡscheme, runtime.Object objOrRef) => v1_package.Search⁔(ref e, Ꮡscheme, objOrRef);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<v1.EventList>, error) SearchWithContext(this ref events e, context.Context ctx, ж<runtime.Scheme> Ꮡscheme, runtime.Object objOrRef) => v1_package.SearchWithContext⁔(ref e, ctx, Ꮡscheme, objOrRef);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<v1.Event>, error) CreateWithEventNamespace(this ref events e, ж<v1.Event> Ꮡevent) => v1_package.CreateWithEventNamespace⁔(ref e, Ꮡevent);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<v1.Event>, error) CreateWithEventNamespaceWithContext(this ref events e, context.Context ctx, ж<v1.Event> Ꮡevent) => v1_package.CreateWithEventNamespaceWithContext⁔(ref e, ctx, Ꮡevent);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<v1.Event>, error) UpdateWithEventNamespace(this ref events e, ж<v1.Event> Ꮡevent) => v1_package.UpdateWithEventNamespace⁔(ref e, Ꮡevent);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<v1.Event>, error) UpdateWithEventNamespaceWithContext(this ref events e, context.Context ctx, ж<v1.Event> Ꮡevent) => v1_package.UpdateWithEventNamespaceWithContext⁔(ref e, ctx, Ꮡevent);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<v1.Event>, error) PatchWithEventNamespace(this ref events e, ж<v1.Event> ᏑincompleteEvent, slice<byte> data) => v1_package.PatchWithEventNamespace⁔(ref e, ᏑincompleteEvent, data);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<v1.Event>, error) PatchWithEventNamespaceWithContext(this ref events e, context.Context ctx, ж<v1.Event> ᏑincompleteEvent, slice<byte> data) => v1_package.PatchWithEventNamespaceWithContext⁔(ref e, ctx, ᏑincompleteEvent, data);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<v1.EventList>, error) Search(this ref events e, ж<runtime.Scheme> Ꮡscheme, runtime.Object objOrRef) => v1_package.Search⁔(ref e, Ꮡscheme, objOrRef);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<v1.EventList>, error) SearchWithContext(this ref events e, context.Context ctx, ж<runtime.Scheme> Ꮡscheme, runtime.Object objOrRef) => v1_package.SearchWithContext⁔(ref e, ctx, Ꮡscheme, objOrRef);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static fields.Selector GetFieldSelector(this ref events e, ж<@string> ᏑinvolvedObjectName, ж<@string> ᏑinvolvedObjectNamespace, ж<@string> ᏑinvolvedObjectKind, ж<@string> ᏑinvolvedObjectUID) => v1_package.GetFieldSelector⁔(ref e, ᏑinvolvedObjectName, ᏑinvolvedObjectNamespace, ᏑinvolvedObjectKind, ᏑinvolvedObjectUID);
 }
 partial class v1ᴛnamespaces {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<v1.Namespace> result, error err) ΔFinalize(this ref namespaces c, context.Context ctx, ж<v1.Namespace> Ꮡnamespace, metav1.UpdateOptions optsʗp) => v1_package.ΔFinalize⁔(ref c, ctx, Ꮡnamespace, optsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<v1.Namespace> result, error err) ΔFinalize(this ref namespaces c, context.Context ctx, ж<v1.Namespace> Ꮡnamespace, metav1.UpdateOptions optsʗp) => v1_package.ΔFinalize⁔(ref c, ctx, Ꮡnamespace, optsʗp);
 }
 partial class v1ᴛnodes {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<v1.Node>, error) PatchStatus(this ref nodes c, context.Context ctx, @string nodeName, slice<byte> data) => v1_package.PatchStatus⁔(ref c, ctx, nodeName, data);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<v1.Node>, error) PatchStatus(this ref nodes c, context.Context ctx, @string nodeName, slice<byte> data) => v1_package.PatchStatus⁔(ref c, ctx, nodeName, data);
 }
 partial class v1ᴛpods {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<corev1.Pod> result, error err) UpdateEphemeralContainers(this ref pods c, context.Context ctx, @string podName, ж<corev1.Pod> Ꮡpod, metav1.UpdateOptions optsʗp) => v1_package.UpdateEphemeralContainers⁔(ref c, ctx, podName, Ꮡpod, optsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<corev1.Pod> result, error err) UpdateResize(this ref pods c, context.Context ctx, @string podName, ж<corev1.Pod> Ꮡpod, metav1.UpdateOptions optsʗp) => v1_package.UpdateResize⁔(ref c, ctx, podName, Ꮡpod, optsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Bind(this ref pods c, context.Context ctx, ж<v1.Binding> Ꮡbinding, metav1.CreateOptions optsʗp) => v1_package.Bind⁔(ref c, ctx, Ꮡbinding, optsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Evict(this ref pods c, context.Context ctx, ж<policyv1beta1.Eviction> Ꮡeviction) => v1_package.Evict⁔(ref c, ctx, Ꮡeviction);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error EvictV1beta1(this ref pods c, context.Context ctx, ж<policyv1beta1.Eviction> Ꮡeviction) => v1_package.EvictV1beta1⁔(ref c, ctx, Ꮡeviction);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error EvictV1(this ref pods c, context.Context ctx, ж<policyv1.Eviction> Ꮡeviction) => v1_package.EvictV1⁔(ref c, ctx, Ꮡeviction);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<restclient.Request> GetLogs(this ref pods c, @string name, ж<v1.PodLogOptions> Ꮡopts) => v1_package.GetLogs⁔(ref c, name, Ꮡopts);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<corev1.Pod> result, error err) UpdateEphemeralContainers(this ref pods c, context.Context ctx, @string podName, ж<corev1.Pod> Ꮡpod, metav1.UpdateOptions optsʗp) => v1_package.UpdateEphemeralContainers⁔(ref c, ctx, podName, Ꮡpod, optsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<corev1.Pod> result, error err) UpdateResize(this ref pods c, context.Context ctx, @string podName, ж<corev1.Pod> Ꮡpod, metav1.UpdateOptions optsʗp) => v1_package.UpdateResize⁔(ref c, ctx, podName, Ꮡpod, optsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Bind(this ref pods c, context.Context ctx, ж<v1.Binding> Ꮡbinding, metav1.CreateOptions optsʗp) => v1_package.Bind⁔(ref c, ctx, Ꮡbinding, optsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Evict(this ref pods c, context.Context ctx, ж<policyv1beta1.Eviction> Ꮡeviction) => v1_package.Evict⁔(ref c, ctx, Ꮡeviction);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error EvictV1beta1(this ref pods c, context.Context ctx, ж<policyv1beta1.Eviction> Ꮡeviction) => v1_package.EvictV1beta1⁔(ref c, ctx, Ꮡeviction);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error EvictV1(this ref pods c, context.Context ctx, ж<policyv1.Eviction> Ꮡeviction) => v1_package.EvictV1⁔(ref c, ctx, Ꮡeviction);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ж<restclient.Request> GetLogs(this ref pods c, @string name, ж<v1.PodLogOptions> Ꮡopts) => v1_package.GetLogs⁔(ref c, name, Ꮡopts);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static restclient.ResponseWrapper ProxyGet(this ref pods c, @string scheme, @string name, @string port, @string path, map<@string, @string> @params) => v1_package.ProxyGet⁔(ref c, scheme, name, port, path, @params);
 }
 partial class v1ᴛreplicationControllers {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<autoscalingv1.Scale> result, error err) GetScale(this ref replicationControllers c, context.Context ctx, @string replicationControllerName, metav1.GetOptions optionsʗp) => v1_package.GetScale⁔(ref c, ctx, replicationControllerName, optionsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<autoscalingv1.Scale> result, error err) UpdateScale(this ref replicationControllers c, context.Context ctx, @string replicationControllerName, ж<autoscalingv1.Scale> Ꮡscale, metav1.UpdateOptions optsʗp) => v1_package.UpdateScale⁔(ref c, ctx, replicationControllerName, Ꮡscale, optsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<autoscalingv1.Scale> result, error err) GetScale(this ref replicationControllers c, context.Context ctx, @string replicationControllerName, metav1.GetOptions optionsʗp) => v1_package.GetScale⁔(ref c, ctx, replicationControllerName, optionsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<autoscalingv1.Scale> result, error err) UpdateScale(this ref replicationControllers c, context.Context ctx, @string replicationControllerName, ж<autoscalingv1.Scale> Ꮡscale, metav1.UpdateOptions optsʗp) => v1_package.UpdateScale⁔(ref c, ctx, replicationControllerName, Ꮡscale, optsʗp);
 }
 partial class v1ᴛserviceAccounts {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<authenticationv1.TokenRequest> result, error err) CreateToken(this ref serviceAccounts c, context.Context ctx, @string serviceAccountName, ж<authenticationv1.TokenRequest> ᏑtokenRequest, metav1.CreateOptions optsʗp) => v1_package.CreateToken⁔(ref c, ctx, serviceAccountName, ᏑtokenRequest, optsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<authenticationv1.TokenRequest> result, error err) CreateToken(this ref serviceAccounts c, context.Context ctx, @string serviceAccountName, ж<authenticationv1.TokenRequest> ᏑtokenRequest, metav1.CreateOptions optsʗp) => v1_package.CreateToken⁔(ref c, ctx, serviceAccountName, ᏑtokenRequest, optsʗp);
 }
 partial class v1ᴛservices {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static restclient.ResponseWrapper ProxyGet(this ref services c, @string scheme, @string name, @string port, @string path, map<@string, @string> @params) => v1_package.ProxyGet⁔(ref c, scheme, name, port, path, @params);

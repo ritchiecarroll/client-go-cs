@@ -14,7 +14,7 @@ See the License for the specific language governing permissions and
 limitations under the License.
 */
 
-namespace go.k8s.io.client_go.discovery.cached;
+namespace go.k8s.io.client_go.discovery.cachedΔ;
 
 using discovery = global::go.k8s.io.client_go.discovery_package;
 using memory = global::go.k8s.io.client_go.discovery.cached.memory_package;

@@ -104,7 +104,7 @@ public static partial class fileutils_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class fileutilsᴛFile {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (nint n, error err) Read(this ref File f, slice<byte> p) => fileutils_package.Read⁔(ref f, p);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Close(this ref File f) => fileutils_package.Close⁔(ref f);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (nint n, error err) Read(this ref File f, slice<byte> p) => fileutils_package.Read⁔(ref f, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Close(this ref File f) => fileutils_package.Close⁔(ref f);
 }
 // </MethodForwarders>

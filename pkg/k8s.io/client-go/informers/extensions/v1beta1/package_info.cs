@@ -144,16 +144,16 @@ public static partial class v1beta1_package
     internal partial struct replicaSetInformer {}
     internal partial struct replicaSetTypedInformerAdapter {}
     internal partial struct version {}
-    [GoLocalName("DaemonSetIndexInformer")] public partial interface DaemonSetIndexInformerᴅ {}
+    [GoLocalName("DaemonSetIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.extensions.v1beta1_package.DaemonSet>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.extensions.v1beta1_package.DaemonSet>>>))] public partial interface DaemonSetIndexInformerᴅ {}
     public partial interface DaemonSetInformer {}
-    [GoLocalName("DeploymentIndexInformer")] public partial interface DeploymentIndexInformerᴅ {}
+    [GoLocalName("DeploymentIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.extensions.v1beta1_package.Deployment>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.extensions.v1beta1_package.Deployment>>>))] public partial interface DeploymentIndexInformerᴅ {}
     public partial interface DeploymentInformer {}
-    [GoLocalName("IngressIndexInformer")] public partial interface IngressIndexInformerᴅ {}
+    [GoLocalName("IngressIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.extensions.v1beta1_package.Ingress>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.extensions.v1beta1_package.Ingress>>>))] public partial interface IngressIndexInformerᴅ {}
     public partial interface IngressInformer {}
     public partial interface Interface {}
-    [GoLocalName("NetworkPolicyIndexInformer")] public partial interface NetworkPolicyIndexInformerᴅ {}
+    [GoLocalName("NetworkPolicyIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.extensions.v1beta1_package.NetworkPolicy>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.extensions.v1beta1_package.NetworkPolicy>>>))] public partial interface NetworkPolicyIndexInformerᴅ {}
     public partial interface NetworkPolicyInformer {}
-    [GoLocalName("ReplicaSetIndexInformer")] public partial interface ReplicaSetIndexInformerᴅ {}
+    [GoLocalName("ReplicaSetIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.extensions.v1beta1_package.ReplicaSet>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.extensions.v1beta1_package.ReplicaSet>>>))] public partial interface ReplicaSetIndexInformerᴅ {}
     public partial interface ReplicaSetInformer {}
     public partial interface TypedDaemonSetInformer {}
     public partial interface TypedDeploymentInformer {}
@@ -209,46 +209,46 @@ public static partial class v1beta1_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1beta1ᴛdaemonSetInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref daemonSetInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<daemonSetInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static DaemonSetIndexInformer TypedInformer(this ж<daemonSetInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static extensionsv1beta1.DaemonSetLister Lister(this ж<daemonSetInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref daemonSetInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<daemonSetInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static DaemonSetIndexInformer TypedInformer(this ж<daemonSetInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static extensionsv1beta1.DaemonSetLister Lister(this ж<daemonSetInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
 }
 partial class v1beta1ᴛdaemonSetTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static DaemonSetIndexInformer TypedInformer(this ref daemonSetTypedInformerAdapter a) => v1beta1_package.TypedInformer⁔(ref a);
 }
 partial class v1beta1ᴛdeploymentInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref deploymentInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<deploymentInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static DeploymentIndexInformer TypedInformer(this ж<deploymentInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static extensionsv1beta1.DeploymentLister Lister(this ж<deploymentInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref deploymentInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<deploymentInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static DeploymentIndexInformer TypedInformer(this ж<deploymentInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static extensionsv1beta1.DeploymentLister Lister(this ж<deploymentInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
 }
 partial class v1beta1ᴛdeploymentTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static DeploymentIndexInformer TypedInformer(this ref deploymentTypedInformerAdapter a) => v1beta1_package.TypedInformer⁔(ref a);
 }
 partial class v1beta1ᴛingressInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref ingressInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<ingressInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static IngressIndexInformer TypedInformer(this ж<ingressInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static extensionsv1beta1.IngressLister Lister(this ж<ingressInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref ingressInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<ingressInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static IngressIndexInformer TypedInformer(this ж<ingressInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static extensionsv1beta1.IngressLister Lister(this ж<ingressInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
 }
 partial class v1beta1ᴛingressTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static IngressIndexInformer TypedInformer(this ref ingressTypedInformerAdapter a) => v1beta1_package.TypedInformer⁔(ref a);
 }
 partial class v1beta1ᴛnetworkPolicyInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref networkPolicyInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<networkPolicyInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static NetworkPolicyIndexInformer TypedInformer(this ж<networkPolicyInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static extensionsv1beta1.NetworkPolicyLister Lister(this ж<networkPolicyInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref networkPolicyInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<networkPolicyInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static NetworkPolicyIndexInformer TypedInformer(this ж<networkPolicyInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static extensionsv1beta1.NetworkPolicyLister Lister(this ж<networkPolicyInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
 }
 partial class v1beta1ᴛnetworkPolicyTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static NetworkPolicyIndexInformer TypedInformer(this ref networkPolicyTypedInformerAdapter a) => v1beta1_package.TypedInformer⁔(ref a);
 }
 partial class v1beta1ᴛreplicaSetInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref replicaSetInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<replicaSetInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ReplicaSetIndexInformer TypedInformer(this ж<replicaSetInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static extensionsv1beta1.ReplicaSetLister Lister(this ж<replicaSetInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref replicaSetInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<replicaSetInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ReplicaSetIndexInformer TypedInformer(this ж<replicaSetInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static extensionsv1beta1.ReplicaSetLister Lister(this ж<replicaSetInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
 }
 partial class v1beta1ᴛreplicaSetTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ReplicaSetIndexInformer TypedInformer(this ref replicaSetTypedInformerAdapter a) => v1beta1_package.TypedInformer⁔(ref a);

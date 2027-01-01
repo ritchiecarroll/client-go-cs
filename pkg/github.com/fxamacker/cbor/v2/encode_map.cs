@@ -102,7 +102,7 @@ internal static encodeFunc getEncodeMapFunc(reflect.Type t) {
     var recvʗ1 = new mapEncodeFunc(
         e: new encodeKeyValueFunc(mkv.encodeKeyValues)
     );
-    return (ж<bytes.Buffer> p1, ж<encMode> p2, reflect.Value p3) => recvʗ1.encode(p1, p2, p3);
+    return [GoWrapper("mapEncodeFunc.encode-fm")] (ж<bytes.Buffer> p1, ж<encMode> p2, reflect.Value p3) => recvʗ1.encode(p1, p2, p3);
 }
 
 } // end cbor_package

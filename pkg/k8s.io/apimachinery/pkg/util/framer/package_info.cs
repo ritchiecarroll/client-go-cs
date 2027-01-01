@@ -109,13 +109,13 @@ public static partial class framer_package
 // <MethodForwarders>
 partial class framerᴛjsonFrameReader {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Read(this ref jsonFrameReader r, slice<byte> data) => framer_package.Read⁔(ref r, data);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref jsonFrameReader r) => framer_package.Close⁔(ref r);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref jsonFrameReader r) => framer_package.Close⁔(ref r);
 }
 partial class framerᴛlengthDelimitedFrameReader {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Read(this ref lengthDelimitedFrameReader r, slice<byte> data) => framer_package.Read⁔(ref r, data);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref lengthDelimitedFrameReader r) => framer_package.Close⁔(ref r);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref lengthDelimitedFrameReader r) => framer_package.Close⁔(ref r);
 }
 partial class framerᴛlengthDelimitedFrameWriter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Write(this ref lengthDelimitedFrameWriter w, slice<byte> data) => framer_package.Write⁔(ref w, data);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Write(this ref lengthDelimitedFrameWriter w, slice<byte> data) => framer_package.Write⁔(ref w, data);
 }
 // </MethodForwarders>

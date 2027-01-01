@@ -133,7 +133,7 @@ partial class verbosityᴛVState {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Value V(this ж<VState> Ꮡvs) => verbosity_package.V⁔(Ꮡvs);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Value VModule(this ж<VState> Ꮡvs) => verbosity_package.VModule⁔(Ꮡvs);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void set(this ж<VState> Ꮡvs, Level l, slice<modulePat> filter, bool setFilter) => verbosity_package.set⁔(Ꮡvs, l, filter, setFilter);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Enabled(this ж<VState> Ꮡvs, Level level, nint depth) => verbosity_package.Enabled⁔(Ꮡvs, level, depth);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool Enabled(this ж<VState> Ꮡvs, Level level, nint depth) => verbosity_package.Enabled⁔(Ꮡvs, level, depth);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Level setV(this ref VState vs, uintptr pc) => verbosity_package.setV⁔(ref vs, pc);
 }
 partial class verbosityᴛlevelSpec {

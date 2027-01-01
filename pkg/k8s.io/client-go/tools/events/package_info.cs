@@ -19,7 +19,6 @@ using logr = go.github.com.go_logr.logr_package;
 using metav1 = go.k8s.io.apimachinery.pkg.apis.meta.v1_package;
 using runtime = go.k8s.io.apimachinery.pkg.runtime_package;
 using v1 = go.k8s.io.api.core.v1_package;
-using Δinternal = go.k8s.io.client_go.tools.@internal.events.internal_package;
 using Δrecord = go.k8s.io.client_go.tools.record_package;
 // </ImportedTypeAliases>
 
@@ -100,7 +99,6 @@ using logr = global::go.github.com.go_logr.logr_package;
 using metav1 = global::go.k8s.io.apimachinery.pkg.apis.meta.v1_package;
 using runtime = global::go.k8s.io.apimachinery.pkg.runtime_package;
 using v1 = global::go.k8s.io.api.core.v1_package;
-using Δinternal = global::go.k8s.io.client_go.tools.@internal.events.internal_package;
 using Δrecord = global::go.k8s.io.client_go.tools.record_package;
 using ꓸꓸꓸany = variadic<any>;
 
@@ -193,9 +191,9 @@ public static partial class events_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class eventsᴛEventSinkImpl {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<eventsv1.Event>, error) Create(this ref EventSinkImpl e, context.Context ctx, ж<eventsv1.Event> Ꮡevent) => events_package.Create⁔(ref e, ctx, Ꮡevent);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<eventsv1.Event>, error) Update(this ref EventSinkImpl e, context.Context ctx, ж<eventsv1.Event> Ꮡevent) => events_package.Update⁔(ref e, ctx, Ꮡevent);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<eventsv1.Event>, error) Patch(this ref EventSinkImpl e, context.Context ctx, ж<eventsv1.Event> Ꮡevent, slice<byte> data) => events_package.Patch⁔(ref e, ctx, Ꮡevent, data);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<eventsv1.Event>, error) Create(this ref EventSinkImpl e, context.Context ctx, ж<eventsv1.Event> Ꮡevent) => events_package.Create⁔(ref e, ctx, Ꮡevent);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<eventsv1.Event>, error) Update(this ref EventSinkImpl e, context.Context ctx, ж<eventsv1.Event> Ꮡevent) => events_package.Update⁔(ref e, ctx, Ꮡevent);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<eventsv1.Event>, error) Patch(this ref EventSinkImpl e, context.Context ctx, ж<eventsv1.Event> Ꮡevent, slice<byte> data) => events_package.Patch⁔(ref e, ctx, Ꮡevent, data);
 }
 partial class eventsᴛFakeRecorder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Eventf(this ref FakeRecorder f, runtime.Object regarding, runtime.Object related, @string eventtype, @string reason, @string action, @string note, params ꓸꓸꓸany argsʗp) => events_package.Eventf⁔(ref f, regarding, related, eventtype, reason, action, note, argsʗp);
@@ -204,31 +202,31 @@ partial class eventsᴛFakeRecorder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void writeEvent(this ref FakeRecorder f, runtime.Object regarding, runtime.Object related, map<@string, @string> annotations, @string eventtype, @string reason, @string action, @string note, params ꓸꓸꓸany argsʗp) => events_package.writeEvent⁔(ref f, regarding, related, annotations, eventtype, reason, action, note, argsʗp);
 }
 partial class eventsᴛeventBroadcasterAdapterImpl {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void StartRecordingToSink(this ref eventBroadcasterAdapterImpl e, /*<-*/channel<EmptyStruct> stopCh) => events_package.StartRecordingToSink⁔(ref e, stopCh);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static EventRecorderLogger NewRecorder(this ref eventBroadcasterAdapterImpl e, @string name) => events_package.NewRecorder⁔(ref e, name);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Δrecord.EventRecorderLogger DeprecatedNewLegacyRecorder(this ref eventBroadcasterAdapterImpl e, @string name) => events_package.DeprecatedNewLegacyRecorder⁔(ref e, name);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Shutdown(this ref eventBroadcasterAdapterImpl e) => events_package.Shutdown⁔(ref e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void StartRecordingToSink(this ref eventBroadcasterAdapterImpl e, /*<-*/channel<EmptyStruct> stopCh) => events_package.StartRecordingToSink⁔(ref e, stopCh);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static EventRecorderLogger NewRecorder(this ref eventBroadcasterAdapterImpl e, @string name) => events_package.NewRecorder⁔(ref e, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static Δrecord.EventRecorderLogger DeprecatedNewLegacyRecorder(this ref eventBroadcasterAdapterImpl e, @string name) => events_package.DeprecatedNewLegacyRecorder⁔(ref e, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Shutdown(this ref eventBroadcasterAdapterImpl e) => events_package.Shutdown⁔(ref e);
 }
 partial class eventsᴛeventBroadcasterImpl {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Shutdown(this ref eventBroadcasterImpl e) => events_package.Shutdown⁔(ref e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void refreshExistingEventSeries(this ж<eventBroadcasterImpl> Ꮡe, context.Context ctx) => events_package.refreshExistingEventSeries⁔(Ꮡe, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void finishSeries(this ж<eventBroadcasterImpl> Ꮡe, context.Context ctx) => events_package.finishSeries⁔(Ꮡe, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static EventRecorderLogger NewRecorder(this ref eventBroadcasterImpl e, ж<runtime.Scheme> Ꮡscheme, @string reportingController) => events_package.NewRecorder⁔(ref e, Ꮡscheme, reportingController);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void recordToSink(this ж<eventBroadcasterImpl> Ꮡe, context.Context ctx, ж<eventsv1.Event> Ꮡevent, clock.Clock clockΔ1) => events_package.recordToSink⁔(Ꮡe, ctx, Ꮡevent, clockΔ1);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void recordToSink(this ж<eventBroadcasterImpl> Ꮡe, context.Context ctx, ж<eventsv1.Event> Ꮡevent, clock.Clock clockΔ1) => events_package.recordToSink⁔(Ꮡe, ctx, Ꮡevent, clockΔ1);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void attemptRecording(this ref eventBroadcasterImpl e, context.Context ctx, ж<eventsv1.Event> Ꮡevent) => events_package.attemptRecording⁔(ref e, ctx, Ꮡevent);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Action StartStructuredLogging(this ж<eventBroadcasterImpl> Ꮡe, klog.Level verbosity) => events_package.StartStructuredLogging⁔(Ꮡe, verbosity);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Action, error) StartLogging(this ж<eventBroadcasterImpl> Ꮡe, logr.Logger logger) => events_package.StartLogging⁔(Ꮡe, logger);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Action, error) StartEventWatcher(this ж<eventBroadcasterImpl> Ꮡe, Action<runtime.Object> eventHandler) => events_package.StartEventWatcher⁔(Ꮡe, eventHandler);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Action, error) startEventWatcher(this ж<eventBroadcasterImpl> Ꮡe, logr.Logger logger, Action<runtime.Object> eventHandler) => events_package.startEventWatcher⁔(Ꮡe, logger, eventHandler);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error startRecordingEvents(this ж<eventBroadcasterImpl> Ꮡe, context.Context ctx) => events_package.startRecordingEvents⁔(Ꮡe, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (Action, error) startEventWatcher(this ж<eventBroadcasterImpl> Ꮡe, logr.Logger logger, Action<runtime.Object> eventHandler) => events_package.startEventWatcher⁔(Ꮡe, logger, eventHandler);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error startRecordingEvents(this ж<eventBroadcasterImpl> Ꮡe, context.Context ctx) => events_package.startRecordingEvents⁔(Ꮡe, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void StartRecordingToSink(this ж<eventBroadcasterImpl> Ꮡe, /*<-*/channel<EmptyStruct> stopCh) => events_package.StartRecordingToSink⁔(Ꮡe, stopCh);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error StartRecordingToSinkWithContext(this ж<eventBroadcasterImpl> Ꮡe, context.Context ctx) => events_package.StartRecordingToSinkWithContext⁔(Ꮡe, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error StartRecordingToSinkWithContext(this ж<eventBroadcasterImpl> Ꮡe, context.Context ctx) => events_package.StartRecordingToSinkWithContext⁔(Ꮡe, ctx);
 }
 partial class eventsᴛrecorderImpl {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Eventf(this ж<recorderImpl> Ꮡrecorder, runtime.Object regarding, runtime.Object related, @string eventtype, @string reason, @string action, @string note, params ꓸꓸꓸany argsʗp) => events_package.Eventf⁔(Ꮡrecorder, regarding, related, eventtype, reason, action, note, argsʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void AnnotatedEventf(this ж<recorderImpl> Ꮡrecorder, runtime.Object regarding, runtime.Object related, map<@string, @string> annotations, @string eventtype, @string reason, @string action, @string note, params ꓸꓸꓸany argsʗp) => events_package.AnnotatedEventf⁔(Ꮡrecorder, regarding, related, annotations, eventtype, reason, action, note, argsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void eventf(this ж<recorderImpl> Ꮡrecorder, logr.Logger logger, runtime.Object regarding, runtime.Object related, map<@string, @string> annotations, @string eventtype, @string reason, @string action, @string note, params ꓸꓸꓸany argsʗp) => events_package.eventf⁔(Ꮡrecorder, logger, regarding, related, annotations, eventtype, reason, action, note, argsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<eventsv1.Event> makeEvent(this ref recorderImpl recorder, ж<v1.ObjectReference> ᏑrefRegarding, ж<v1.ObjectReference> ᏑrefRelated, metav1.MicroTime timestamp, map<@string, @string> annotations, @string eventtype, @string reason, @string message, @string reportingController, @string reportingInstance, @string action) => events_package.makeEvent⁔(ref recorder, ᏑrefRegarding, ᏑrefRelated, timestamp, annotations, eventtype, reason, message, reportingController, reportingInstance, action);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void eventf(this ж<recorderImpl> Ꮡrecorder, logr.Logger logger, runtime.Object regarding, runtime.Object related, map<@string, @string> annotations, @string eventtype, @string reason, @string action, @string note, params ꓸꓸꓸany argsʗp) => events_package.eventf⁔(Ꮡrecorder, logger, regarding, related, annotations, eventtype, reason, action, note, argsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ж<eventsv1.Event> makeEvent(this ref recorderImpl recorder, ж<v1.ObjectReference> ᏑrefRegarding, ж<v1.ObjectReference> ᏑrefRelated, metav1.MicroTime timestamp, map<@string, @string> annotations, @string eventtype, @string reason, @string message, @string reportingController, @string reportingInstance, @string action) => events_package.makeEvent⁔(ref recorder, ᏑrefRegarding, ᏑrefRelated, timestamp, annotations, eventtype, reason, message, reportingController, reportingInstance, action);
 }
 partial class eventsᴛrecorderImplLogger {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Eventf(this ж<recorderImplLogger> Ꮡrecorder, runtime.Object regarding, runtime.Object related, @string eventtype, @string reason, @string action, @string note, params ꓸꓸꓸany argsʗp) => events_package.Eventf⁔(Ꮡrecorder, regarding, related, eventtype, reason, action, note, argsʗp);

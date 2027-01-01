@@ -163,7 +163,7 @@ internal static ValidationErrors /*errs*/ visitMapItems⁔(/*this*/ ж<toFieldSe
                 tr = sf.Type;
             }
         }
-        var v2 = Ꮡv.Value.prepareDescent(pe, tr);
+        var v2 = Ꮡv.prepareDescent(pe, tr);
         v2.value = val;
         var evalᴛ1 = v2.toFieldSet();
         errs = appendꓸꓸꓸ(errs, evalᴛ1);
@@ -172,7 +172,7 @@ internal static ValidationErrors /*errs*/ visitMapItems⁔(/*this*/ ж<toFieldSe
         } else if (t.FindField(key) is var (_, ok) && !ok) {
             v2.set.Insert(v2.path);
         }
-        Ꮡv.Value.finishDescent(v2);
+        Ꮡv.finishDescent(v2);
         return true;
     });
     return errs;

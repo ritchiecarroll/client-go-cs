@@ -169,9 +169,9 @@ public static (nint, error) GetScaledValueFromIntOrPercent(ж<IntOrString> intOr
     }
     if (isPercent) {
         if (roundUp) {
-            value = (nint)math.Ceil((float64)value * ((float64)total) / 100D);
+            value = trunc<nint>(math.Ceil((float64)value * ((float64)total) / 100D));
         } else {
-            value = (nint)math.Floor((float64)value * ((float64)total) / 100D);
+            value = trunc<nint>(math.Floor((float64)value * ((float64)total) / 100D));
         }
     }
     return (value, default);
@@ -187,9 +187,9 @@ public static (nint, error) GetValueFromIntOrPercent(ж<IntOrString> intOrPercen
     }
     if (isPercent) {
         if (roundUp) {
-            value = (nint)math.Ceil((float64)value * ((float64)total) / 100D);
+            value = trunc<nint>(math.Ceil((float64)value * ((float64)total) / 100D));
         } else {
-            value = (nint)math.Floor((float64)value * ((float64)total) / 100D);
+            value = trunc<nint>(math.Floor((float64)value * ((float64)total) / 100D));
         }
     }
     return (value, default);

@@ -171,14 +171,14 @@ public static partial class spdy_package
 // <MethodForwarders>
 partial class spdyᴛSpdyRoundTripper {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<tls.Config> TLSClientConfig(this ref SpdyRoundTripper s) => spdy_package.TLSClientConfig⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (net.Conn, error) Dial(this ref SpdyRoundTripper s, ж<http.Request> Ꮡreq) => spdy_package.Dial⁔(ref s, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (net.Conn, error) Dial(this ref SpdyRoundTripper s, ж<http.Request> Ꮡreq) => spdy_package.Dial⁔(ref s, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (net.Conn, error) dial(this ref SpdyRoundTripper s, ж<http.Request> Ꮡreq) => spdy_package.dial⁔(ref s, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (net.Conn, error) dialWithHttpProxy(this ref SpdyRoundTripper s, ж<http.Request> Ꮡreq, ж<url.URL> ᏑproxyURL) => spdy_package.dialWithHttpProxy⁔(ref s, Ꮡreq, ᏑproxyURL);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (net.Conn, error) dialWithSocks5Proxy(this ref SpdyRoundTripper s, ж<http.Request> Ꮡreq, ж<url.URL> ᏑproxyURL) => spdy_package.dialWithSocks5Proxy⁔(ref s, Ꮡreq, ᏑproxyURL);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (net.Conn, error) dialWithSocks5Proxy(this ref SpdyRoundTripper s, ж<http.Request> Ꮡreq, ж<url.URL> ᏑproxyURL) => spdy_package.dialWithSocks5Proxy⁔(ref s, Ꮡreq, ᏑproxyURL);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (net.Conn, error) tlsConn(this ref SpdyRoundTripper s, context.Context ctx, net.Conn rwc, @string targetHost) => spdy_package.tlsConn⁔(ref s, ctx, rwc, targetHost);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (net.Conn, error) dialWithoutProxy(this ref SpdyRoundTripper s, context.Context ctx, ж<url.URL> Ꮡurl) => spdy_package.dialWithoutProxy⁔(ref s, ctx, Ꮡurl);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string proxyAuth(this ref SpdyRoundTripper s, ж<url.URL> ᏑproxyURL) => spdy_package.proxyAuth⁔(ref s, ᏑproxyURL);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<http.Response>, error) RoundTrip(this ref SpdyRoundTripper s, ж<http.Request> Ꮡreq) => spdy_package.RoundTrip⁔(ref s, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<http.Response>, error) RoundTrip(this ref SpdyRoundTripper s, ж<http.Request> Ꮡreq) => spdy_package.RoundTrip⁔(ref s, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (httpstream.Connection, error) NewConnection(this ж<SpdyRoundTripper> Ꮡs, ж<http.Response> Ꮡresp) => spdy_package.NewConnection⁔(Ꮡs, Ꮡresp);
 }
 partial class spdyᴛconnWrapper {
@@ -189,19 +189,19 @@ partial class spdyᴛconnWrapper {
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error SetWriteDeadline(this connWrapper recvᴛ, time.Time t) => spdy_package.SetWriteDeadline⁔(recvᴛ, t);
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Write(this connWrapper recvᴛ, slice<byte> b) => spdy_package.Write⁔(recvᴛ, b);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint n, error err) Read(this ж<connWrapper> Ꮡw, slice<byte> b) => spdy_package.Read⁔(Ꮡw, b);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ж<connWrapper> Ꮡw) => spdy_package.Close⁔(Ꮡw);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ж<connWrapper> Ꮡw) => spdy_package.Close⁔(Ꮡw);
 }
 partial class spdyᴛconnection {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ж<connection> Ꮡc) => spdy_package.Close⁔(Ꮡc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void RemoveStreams(this ж<connection> Ꮡc, params ꓸꓸꓸhttpstreamꓸStream streamsʗp) => spdy_package.RemoveStreams⁔(Ꮡc, streamsʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (httpstream.Stream, error) CreateStream(this ж<connection> Ꮡc, http.Header headers) => spdy_package.CreateStream⁔(Ꮡc, headers);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void registerStream(this ж<connection> Ꮡc, httpstream.Stream s) => spdy_package.registerStream⁔(Ꮡc, s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void registerStream(this ж<connection> Ꮡc, httpstream.Stream s) => spdy_package.registerStream⁔(Ꮡc, s);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static /*<-*/channel<bool> CloseChan(this ref connection c) => spdy_package.CloseChan⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void newSpdyStream(this ж<connection> Ꮡc, ж<spdystream.Stream> Ꮡstream) => spdy_package.newSpdyStream⁔(Ꮡc, Ꮡstream);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void newSpdyStream(this ж<connection> Ꮡc, ж<spdystream.Stream> Ꮡstream) => spdy_package.newSpdyStream⁔(Ꮡc, Ꮡstream);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void SetIdleTimeout(this ref connection c, time.Duration timeout) => spdy_package.SetIdleTimeout⁔(ref c, timeout);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void sendPings(this ж<connection> Ꮡc, time.Duration period) => spdy_package.sendPings⁔(Ꮡc, period);
 }
 partial class spdyᴛresponseUpgrader {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static httpstream.Connection UpgradeResponse(this responseUpgrader u, http.ResponseWriter w, ж<http.Request> Ꮡreq, httpstream.NewStreamHandler newStreamHandler) => spdy_package.UpgradeResponse⁔(u, w, Ꮡreq, newStreamHandler);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static httpstream.Connection UpgradeResponse(this responseUpgrader u, http.ResponseWriter w, ж<http.Request> Ꮡreq, httpstream.NewStreamHandler newStreamHandler) => spdy_package.UpgradeResponse⁔(u, w, Ꮡreq, newStreamHandler);
 }
 // </MethodForwarders>

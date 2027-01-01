@@ -108,7 +108,7 @@ internal static time.Duration When⁔<T>(/*this*/ ж<TypedItemExponentialFailure
         return r.maxDelay;
     }
 
-    var calculated = (time.Duration)(int64)backoff;
+    var calculated = (time.Duration)trunc<int64>(backoff);
     if (calculated > r.maxDelay) {
         return r.maxDelay;
     }

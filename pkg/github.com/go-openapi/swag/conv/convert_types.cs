@@ -34,7 +34,7 @@ public static slice<T> ValueSlice<T>(slice<ж<T>> src) {
     var dst = new slice<T>(len(src));
     for (nint i = 0; i < len(src); i++) {
         if (src[i] != nil) {
-            dst[i] = (src[i]).ValueSlot.ΔCopy();
+            assign(ref dst[i], (src[i]).ValueSlot);
         }
     }
     return dst;

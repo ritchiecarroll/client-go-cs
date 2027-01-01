@@ -93,39 +93,39 @@ internal static Out /*out*/ Build⁔(/*this*/ Builder tb) {
             foreach (var i in range(len(fbOut.Messages))) {
                 var exprᴛ1 = fbOut.Messages[i].Base.Name();
                 switch (ᐧ) {
-                case {} when exprᴛ1 == (protoreflect.Name)("FileOptions"u8): {
+                case {} when exprᴛ1 == "FileOptions"u8: {
                     descopts.File = messageGoTypes[i]._<protoreflect.ProtoMessage>();
                     break;
                 }
-                case {} when exprᴛ1 == (protoreflect.Name)("EnumOptions"u8): {
+                case {} when exprᴛ1 == "EnumOptions"u8: {
                     descopts.Enum = messageGoTypes[i]._<protoreflect.ProtoMessage>();
                     break;
                 }
-                case {} when exprᴛ1 == (protoreflect.Name)("EnumValueOptions"u8): {
+                case {} when exprᴛ1 == "EnumValueOptions"u8: {
                     descopts.EnumValue = messageGoTypes[i]._<protoreflect.ProtoMessage>();
                     break;
                 }
-                case {} when exprᴛ1 == (protoreflect.Name)("MessageOptions"u8): {
+                case {} when exprᴛ1 == "MessageOptions"u8: {
                     descopts.Message = messageGoTypes[i]._<protoreflect.ProtoMessage>();
                     break;
                 }
-                case {} when exprᴛ1 == (protoreflect.Name)("FieldOptions"u8): {
+                case {} when exprᴛ1 == "FieldOptions"u8: {
                     descopts.Field = messageGoTypes[i]._<protoreflect.ProtoMessage>();
                     break;
                 }
-                case {} when exprᴛ1 == (protoreflect.Name)("OneofOptions"u8): {
+                case {} when exprᴛ1 == "OneofOptions"u8: {
                     descopts.Oneof = messageGoTypes[i]._<protoreflect.ProtoMessage>();
                     break;
                 }
-                case {} when exprᴛ1 == (protoreflect.Name)("ExtensionRangeOptions"u8): {
+                case {} when exprᴛ1 == "ExtensionRangeOptions"u8: {
                     descopts.ExtensionRange = messageGoTypes[i]._<protoreflect.ProtoMessage>();
                     break;
                 }
-                case {} when exprᴛ1 == (protoreflect.Name)("ServiceOptions"u8): {
+                case {} when exprᴛ1 == "ServiceOptions"u8: {
                     descopts.Service = messageGoTypes[i]._<protoreflect.ProtoMessage>();
                     break;
                 }
-                case {} when exprᴛ1 == (protoreflect.Name)("MethodOptions"u8): {
+                case {} when exprᴛ1 == "MethodOptions"u8: {
                     descopts.Method = messageGoTypes[i]._<protoreflect.ProtoMessage>();
                     break;
                 }}

@@ -110,14 +110,14 @@ internal static void insertAt⁔<T>(/*this*/ ref items<T> s, nint index, T item)
     if (index < len(s)) {
         copy((s).slice(index + 1), (s).slice(index));
     }
-    (s)[index] = item.ΔCopy();
+    assign(ref (s)[index], item);
 }
 
 internal static T removeAt⁔<T>(/*this*/ ref items<T> s, nint index) {
     var item = (s)[index].ΔCopy();
     copy((s).slice(index), (s).slice(index + 1));
     T zero = builtin.GoZero<T>();
-    (s)[len(s) - 1] = zero.ΔCopy();
+    assign(ref (s)[len(s) - 1], zero);
     s = (s).slice(0, len(s) - 1);
     return item;
 }
@@ -128,7 +128,7 @@ internal static T /*out*/ pop⁔<T>(/*this*/ ref items<T> s) {
     nint index = len(s) - 1;
     @out = (s)[index].ΔCopy();
     T zero = builtin.GoZero<T>();
-    (s)[index] = zero.ΔCopy();
+    assign(ref (s)[index], zero);
     s = (s).slice(0, index);
     return @out;
 }
@@ -138,7 +138,7 @@ internal static void truncate⁔<T>(/*this*/ ref items<T> s, nint index) {
     (s, toClear) = ((s).slice(0, index), (s).slice(index));
     T zero = builtin.GoZero<T>();
     for (nint i = 0; i < len(toClear); i++) {
-        toClear[i] = zero.ΔCopy();
+        assign(ref toClear[i], zero);
     }
 }
 
@@ -217,7 +217,7 @@ internal static (T, bool) insert⁔<T>(/*this*/ ref node<T> n, T item, nint maxI
     var (i, found) = n.items.find(item, (n.cow.less is {} fnᴛ1 ? new Func<T, T, bool>(fnᴛ1) : null));
     if (found) {
         var @out = n.items[i].ΔCopy();
-        n.items[i] = item.ΔCopy();
+        assign(ref n.items[i], item);
         return (@out, true);
     }
     if (len(n.children) == 0) {
@@ -236,7 +236,7 @@ internal static (T, bool) insert⁔<T>(/*this*/ ref node<T> n, T item, nint maxI
         }
         default: {
             var @out = n.items[i].ΔCopy();
-            n.items[i] = item.ΔCopy();
+            assign(ref n.items[i], item);
             return (@out, true);
         }}
 
@@ -336,7 +336,10 @@ internal static (T, bool) remove⁔<T>(/*this*/ ref node<T> n, T item, nint minI
     if (found) {
         var @out = n.items[i].ΔCopy();
         T zero = builtin.GoZero<T>();
-        (n.items[i], _) = child.remove(zero, minItems, removeMax);
+        var (ᴛ1, ᴛ2) = child.remove(zero, minItems, removeMax);
+        ref var nᴛ1 = ref n.items[i];
+        (var nᴛ2, _) = (ᴛ1, ᴛ2);
+        assign(ref nᴛ1, nᴛ2);
         return (@out, true);
     }
     return child.remove(item, minItems, typ);
@@ -350,7 +353,7 @@ internal static (T, bool) growChildAndRemove⁔<T>(/*this*/ ref node<T> n, nint 
         var stealFrom = n.mutableChild(i - 1);
         var stolenItem = stealFrom.Ꮡitems.pop();
         child.Ꮡitems.insertAt(0, n.items[i - 1]);
-        n.items[i - 1] = stolenItem.ΔCopy();
+        assign(ref n.items[i - 1], stolenItem);
         if (len(stealFrom.children) > 0) {
             child.Ꮡchildren.insertAt(0, stealFrom.Ꮡchildren.pop());
         }
@@ -359,7 +362,7 @@ internal static (T, bool) growChildAndRemove⁔<T>(/*this*/ ref node<T> n, nint 
         var stealFrom = n.mutableChild(i + 1);
         var stolenItem = stealFrom.Ꮡitems.removeAt(0);
         child.items = append(child.items, n.items[i].ΔCopy());
-        n.items[i] = stolenItem.ΔCopy();
+        assign(ref n.items[i], stolenItem);
         if (len(stealFrom.children) > 0) {
             var evalᴛ1 = stealFrom.Ꮡchildren.removeAt(0);
             child.children = append(child.children, evalᴛ1);

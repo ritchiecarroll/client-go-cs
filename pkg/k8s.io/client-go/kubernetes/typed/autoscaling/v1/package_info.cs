@@ -78,7 +78,7 @@ public static partial class v1_package
     // <TypeAccessibility>
     internal partial struct horizontalPodAutoscalers {}
     public partial interface AutoscalingV1Interface {}
-    [GoLocalName("HorizontalPodAutoscalerExpansion")] public partial interface HorizontalPodAutoscalerExpansionᴅ {}
+    [GoLocalName("HorizontalPodAutoscalerExpansion", Stored = typeof(object))] public partial interface HorizontalPodAutoscalerExpansionᴅ {}
     public partial interface HorizontalPodAutoscalerInterface {}
     public partial interface HorizontalPodAutoscalersGetter {}
     public partial struct AutoscalingV1Client {}

@@ -59,7 +59,7 @@ using System.Runtime.CompilerServices;
 // or has none - golib, the BCL and hand-written conversions - and reports its own C# position.
 
 // <GoSourcePositionMaps>
-[assembly: GoPositionMap("k8s.io/client-go@v0.37.0/tools/cache/synctrack/lazy.go", "lazy.cs", "ACNMooCCgoKUtoKCgpSSgpSmgqqgAAIQooKIgpQ=", "39-43:1", "", "40=Invoke/1/1/4")]
+[assembly: GoPositionMap("k8s.io/client-go@v0.37.0/tools/cache/synctrack/lazy.go", "lazy.cs", "ACNMooCCgoKUtoKCgpSSgpSmgqqgAAMQooKIgpQ=", "39-43:1", "", "40=Invoke/1/1/4")]
 [assembly: GoPositionMap("k8s.io/client-go@v0.37.0/tools/cache/synctrack/synctrack.go", "synctrack.cs", "ACRmgqaSqrKCgoKUlJ6ygoKCqISUnqSCgoKElJyCroKmggAKNoKmkqqCAAIQooKCqIQAAxKkgoQAAxCCroKmgg==")]
 // </GoSourcePositionMaps>
 
@@ -78,7 +78,7 @@ public static partial class synctrack_package
 
     // <TypeAccessibility>
     [GoBoxViews] internal partial struct cacheEntry<T> {}
-    [GoBoxViews] public partial struct AsyncTracker<T> {}
+    public partial struct AsyncTracker<T> {}
     [GoBoxViews] public partial struct Lazy<T> {}
     [GoBoxViews] public partial struct SingleFileTracker {}
     // </TypeAccessibility>
@@ -119,8 +119,8 @@ partial class synctrackᴛAsyncTracker {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Start<T>(this ж<AsyncTracker<T>> Ꮡt, T key) => synctrack_package.Start⁔<T>(Ꮡt, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Finished<T>(this ж<AsyncTracker<T>> Ꮡt, T key) => synctrack_package.Finished⁔<T>(Ꮡt, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void UpstreamHasSynced<T>(this ж<AsyncTracker<T>> Ꮡt) => synctrack_package.UpstreamHasSynced⁔<T>(Ꮡt);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool HasSynced<T>(this ref AsyncTracker<T> t) => synctrack_package.HasSynced⁔<T>(ref t);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static /*<-*/channel<EmptyStruct> Done<T>(this ref AsyncTracker<T> t) => synctrack_package.Done⁔<T>(ref t);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool HasSynced<T>(this ref AsyncTracker<T> t) => synctrack_package.HasSynced⁔<T>(ref t);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static /*<-*/channel<EmptyStruct> Done<T>(this ref AsyncTracker<T> t) => synctrack_package.Done⁔<T>(ref t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Name<T>(this ref AsyncTracker<T> t) => synctrack_package.Name⁔<T>(ref t);
 }
 partial class synctrackᴛLazy {
@@ -130,10 +130,10 @@ partial class synctrackᴛLazy {
 }
 partial class synctrackᴛSingleFileTracker {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Start(this ж<SingleFileTracker> Ꮡt) => synctrack_package.Start⁔(Ꮡt);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Finished(this ж<SingleFileTracker> Ꮡt) => synctrack_package.Finished⁔(Ꮡt);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void UpstreamHasSynced(this ж<SingleFileTracker> Ꮡt) => synctrack_package.UpstreamHasSynced⁔(Ꮡt);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool HasSynced(this ref SingleFileTracker t) => synctrack_package.HasSynced⁔(ref t);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static /*<-*/channel<EmptyStruct> Done(this ref SingleFileTracker t) => synctrack_package.Done⁔(ref t);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Finished(this ж<SingleFileTracker> Ꮡt) => synctrack_package.Finished⁔(Ꮡt);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void UpstreamHasSynced(this ж<SingleFileTracker> Ꮡt) => synctrack_package.UpstreamHasSynced⁔(Ꮡt);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool HasSynced(this ref SingleFileTracker t) => synctrack_package.HasSynced⁔(ref t);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static /*<-*/channel<EmptyStruct> Done(this ref SingleFileTracker t) => synctrack_package.Done⁔(ref t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Name(this ref SingleFileTracker t) => synctrack_package.Name⁔(ref t);
 }
 partial class synctrackᴛcacheEntry {

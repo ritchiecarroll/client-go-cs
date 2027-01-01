@@ -104,7 +104,7 @@ internal static bool yaml_parser_update_buffer(ж<yaml_parser_t> Ꮡparser, nint
         throw panic("read handler must be set");
     }
 
-    if (parser.eof && parser.raw_buffer_pos == len(parser.raw_buffer)) {
+    if (builtin.nonnil(ref parser).eof && parser.raw_buffer_pos == len(parser.raw_buffer)) {
     }
 
     if (parser.unread >= length) {

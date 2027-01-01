@@ -88,13 +88,13 @@ public static partial class v1alpha1_package
     internal partial struct volumeAttachments {}
     internal partial struct volumeAttributesClasses {}
     public partial interface CSIStorageCapacitiesGetter {}
-    [GoLocalName("CSIStorageCapacityExpansion")] public partial interface CSIStorageCapacityExpansionᴅ {}
+    [GoLocalName("CSIStorageCapacityExpansion", Stored = typeof(object))] public partial interface CSIStorageCapacityExpansionᴅ {}
     public partial interface CSIStorageCapacityInterface {}
     public partial interface StorageV1alpha1Interface {}
-    [GoLocalName("VolumeAttachmentExpansion")] public partial interface VolumeAttachmentExpansionᴅ {}
+    [GoLocalName("VolumeAttachmentExpansion", Stored = typeof(object))] public partial interface VolumeAttachmentExpansionᴅ {}
     public partial interface VolumeAttachmentInterface {}
     public partial interface VolumeAttachmentsGetter {}
-    [GoLocalName("VolumeAttributesClassExpansion")] public partial interface VolumeAttributesClassExpansionᴅ {}
+    [GoLocalName("VolumeAttributesClassExpansion", Stored = typeof(object))] public partial interface VolumeAttributesClassExpansionᴅ {}
     public partial interface VolumeAttributesClassInterface {}
     public partial interface VolumeAttributesClassesGetter {}
     public partial struct StorageV1alpha1Client {}

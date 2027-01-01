@@ -96,7 +96,7 @@ internal static partial void Stop⁔(/*this*/ ref fixedTimer t) {
 
 public static readonly ж<Func<time.Duration, clock.Timer>> ᏑRealTimer = new StaticBox<Func<time.Duration, clock.Timer>>(default(Func<time.Duration, clock.Timer>));
 public static ref Func<time.Duration, clock.Timer> RealTimer => ref ((StaticBox<Func<time.Duration, clock.Timer>>)ᏑRealTimer).ValueSlot;
-internal static void initᴛRealTimer() { RealTimer = (time.Duration p1) => new clock.RealClock().NewTimer(p1); }
+internal static void initᴛRealTimer() { RealTimer = [GoWrapper("RealClock.NewTimer-fm", "k8s.io/utils/clock")] (time.Duration p1) => new clock.RealClock().NewTimer(p1); }
 
 internal static clock.RealClock internalClock = new clock.RealClock();
 

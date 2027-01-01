@@ -374,7 +374,7 @@ internal static ж<yaml.Node> nodeValue⁔(/*this*/ ref Schema schema) {
     if (schema.Definitions != nil) {
         content = appendPair(content, "definitions", nodeForNamedSchemaArray(ref (schema.Definitions).DerefOrNull()));
     }
-    if (schema.Default != nil) {
+    if (builtin.nonnil(ref schema).Default != nil) {
     }
     if (schema.Format != nil) {
         content = appendPair(content, "format", nodeForString(schema.Format.Value));

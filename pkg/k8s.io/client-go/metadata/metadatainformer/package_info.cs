@@ -129,12 +129,12 @@ public static partial class metadatainformer_package
 // <MethodForwarders>
 partial class metadatainformerᴛmetadataInformer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ref metadataInformer d) => metadatainformer_package.Informer⁔(ref d);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.GenericLister Lister(this ref metadataInformer d) => metadatainformer_package.Lister⁔(ref d);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.GenericLister Lister(this ref metadataInformer d) => metadatainformer_package.Lister⁔(ref d);
 }
 partial class metadatainformerᴛmetadataSharedInformerFactory {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static informers.GenericInformer ForResource(this ж<metadataSharedInformerFactory> Ꮡf, schema.GroupVersionResource gvr) => metadatainformer_package.ForResource⁔(Ꮡf, gvr);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Start(this ж<metadataSharedInformerFactory> Ꮡf, /*<-*/channel<EmptyStruct> stopCh) => metadatainformer_package.Start⁔(Ꮡf, stopCh);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void StartWithContext(this ж<metadataSharedInformerFactory> Ꮡf, context.Context ctx) => metadatainformer_package.StartWithContext⁔(Ꮡf, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void StartWithContext(this ж<metadataSharedInformerFactory> Ꮡf, context.Context ctx) => metadatainformer_package.StartWithContext⁔(Ꮡf, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static map<schema.GroupVersionResource, bool> WaitForCacheSync(this ж<metadataSharedInformerFactory> Ꮡf, /*<-*/channel<EmptyStruct> stopCh) => metadatainformer_package.WaitForCacheSync⁔(Ꮡf, stopCh);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Shutdown(this ж<metadataSharedInformerFactory> Ꮡf) => metadatainformer_package.Shutdown⁔(Ꮡf);
 }

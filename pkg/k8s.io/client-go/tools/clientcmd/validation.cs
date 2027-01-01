@@ -320,7 +320,7 @@ internal static slice<error> validateAuthInfo(@string authInfoName, clientcmdapi
         }
         var exprᴛ1 = authInfo.Exec.InteractiveMode;
         switch (ᐧ) {
-        case {} when exprᴛ1 == (clientcmdapi.ExecInteractiveMode)(""u8): {
+        case {} when exprᴛ1 == ""u8: {
             validationErrors = append(validationErrors, fmt.Errorf("interactiveMode must be specified for %v to use exec authentication plugin"u8, authInfoName));
             break;
         }

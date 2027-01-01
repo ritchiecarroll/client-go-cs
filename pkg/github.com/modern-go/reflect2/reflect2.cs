@@ -292,8 +292,7 @@ internal static partial bool likePtrType(reflect.Type typ) {
 }
 
 public static @unsafe.Pointer NoEscape(@unsafe.Pointer p) {
-    var x = (uintptr)p;
-    return (@unsafe.Pointer)((uintptr)(x ^ 0));
+    return p;
 }
 
 public static slice<byte> UnsafeCastString(@string strʗp) {

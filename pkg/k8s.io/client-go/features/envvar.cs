@@ -46,7 +46,7 @@ internal static ж<envVarFeatureGates> newEnvVarFeatureGates(map<Feature, Featur
         callSiteName: naming.GetNameFromCallsite(internalPackages.ꓸꓸꓸ),
         known: known
     ));
-    fg.ᏑenabledViaEnvVar.Store(new map<Feature, bool>{});
+    fg.enabledViaEnvVar.Store(new map<Feature, bool>{});
     fg.enabledViaSetMethod = new map<Feature, bool>{};
 
     return fg;
@@ -148,8 +148,8 @@ internal static map<Feature, bool> getEnabledMapFromEnvVar⁔(/*this*/ ж<envVar
             }}
 
         }
-        Ꮡf.ᏑenabledViaEnvVar.Store(featureGatesState);
-        Ꮡf.ᏑreadEnvVars.Store(true);
+        Ꮡf.enabledViaEnvVar.Store(featureGatesState);
+        Ꮡf.readEnvVars.Store(true);
 
         foreach (var (feature, featureSpec) in Ꮡf.Value.known) {
             var (featureState, ok) = featureGatesState[feature, ꟷ]; if (ok) {
@@ -159,7 +159,7 @@ internal static map<Feature, bool> getEnabledMapFromEnvVar⁔(/*this*/ ж<envVar
             logger.V(1).Info("Feature gate default state", featureˢ, feature, enabledˢ, featureSpec.Default);
         }
     });
-    return Ꮡf.ᏑenabledViaEnvVar.Load()._<map<Feature, bool>>();
+    return Ꮡf.enabledViaEnvVar.Load()._<map<Feature, bool>>();
 }
 
 internal static (bool, bool) wasFeatureEnabledViaSetMethod⁔(/*this*/ ж<envVarFeatureGates> Ꮡf, Feature key) { GoFrame ᒐ = default; bool ᒐd1 = false; try {
@@ -173,7 +173,7 @@ internal static (bool, bool) wasFeatureEnabledViaSetMethod⁔(/*this*/ ж<envVar
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); return default; } finally { if (ᒐd1) Ꮡf.ᏑlockEnabledViaSetMethod.RUnlock(); ᒐ.Run(); } }
 
 internal static bool hasAlreadyReadEnvVar⁔(/*this*/ ж<envVarFeatureGates> Ꮡf) {
-    return Ꮡf.ᏑreadEnvVars.Load();
+    return Ꮡf.readEnvVars.Load();
 }
 
 } // end features_package

@@ -106,19 +106,19 @@ public static partial class v1beta2_package
     internal partial struct replicaSets {}
     internal partial struct statefulSets {}
     public partial interface AppsV1beta2Interface {}
-    [GoLocalName("ControllerRevisionExpansion")] public partial interface ControllerRevisionExpansionᴅ {}
+    [GoLocalName("ControllerRevisionExpansion", Stored = typeof(object))] public partial interface ControllerRevisionExpansionᴅ {}
     public partial interface ControllerRevisionInterface {}
     public partial interface ControllerRevisionsGetter {}
-    [GoLocalName("DaemonSetExpansion")] public partial interface DaemonSetExpansionᴅ {}
+    [GoLocalName("DaemonSetExpansion", Stored = typeof(object))] public partial interface DaemonSetExpansionᴅ {}
     public partial interface DaemonSetInterface {}
     public partial interface DaemonSetsGetter {}
-    [GoLocalName("DeploymentExpansion")] public partial interface DeploymentExpansionᴅ {}
+    [GoLocalName("DeploymentExpansion", Stored = typeof(object))] public partial interface DeploymentExpansionᴅ {}
     public partial interface DeploymentInterface {}
     public partial interface DeploymentsGetter {}
-    [GoLocalName("ReplicaSetExpansion")] public partial interface ReplicaSetExpansionᴅ {}
+    [GoLocalName("ReplicaSetExpansion", Stored = typeof(object))] public partial interface ReplicaSetExpansionᴅ {}
     public partial interface ReplicaSetInterface {}
     public partial interface ReplicaSetsGetter {}
-    [GoLocalName("StatefulSetExpansion")] public partial interface StatefulSetExpansionᴅ {}
+    [GoLocalName("StatefulSetExpansion", Stored = typeof(object))] public partial interface StatefulSetExpansionᴅ {}
     public partial interface StatefulSetInterface {}
     public partial interface StatefulSetsGetter {}
     public partial struct AppsV1beta2Client {}
@@ -170,8 +170,8 @@ partial class v1beta2ᴛAppsV1beta2Client {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static rest.Interface RESTClient(this ж<AppsV1beta2Client> Ꮡc) => v1beta2_package.RESTClient⁔(Ꮡc);
 }
 partial class v1beta2ᴛstatefulSets {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<appsv1beta2.Scale> result, error err) GetScale(this ref statefulSets c, context.Context ctx, @string statefulSetName, v1.GetOptions optionsʗp) => v1beta2_package.GetScale⁔(ref c, ctx, statefulSetName, optionsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<appsv1beta2.Scale> result, error err) UpdateScale(this ref statefulSets c, context.Context ctx, @string statefulSetName, ж<appsv1beta2.Scale> Ꮡscale, v1.UpdateOptions optsʗp) => v1beta2_package.UpdateScale⁔(ref c, ctx, statefulSetName, Ꮡscale, optsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<appsv1beta2.Scale> result, error err) GetScale(this ref statefulSets c, context.Context ctx, @string statefulSetName, v1.GetOptions optionsʗp) => v1beta2_package.GetScale⁔(ref c, ctx, statefulSetName, optionsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<appsv1beta2.Scale> result, error err) UpdateScale(this ref statefulSets c, context.Context ctx, @string statefulSetName, ж<appsv1beta2.Scale> Ꮡscale, v1.UpdateOptions optsʗp) => v1beta2_package.UpdateScale⁔(ref c, ctx, statefulSetName, Ꮡscale, optsʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<appsv1beta2.Scale> result, error err) ApplyScale(this ref statefulSets c, context.Context ctx, @string statefulSetName, ж<applyconfigurationsappsv1beta2.ScaleApplyConfiguration> Ꮡscale, v1.ApplyOptions opts) => v1beta2_package.ApplyScale⁔(ref c, ctx, statefulSetName, Ꮡscale, opts);
 }
 // </MethodForwarders>

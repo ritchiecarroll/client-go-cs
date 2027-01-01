@@ -25,14 +25,16 @@ internal static partial (ж<Conn> conn, error err) newServerConn(io.ReadWriteClo
         fmt.Fprintf(new bufio_ReadWriterжWriter(Ꮡbuf), "HTTP/1.1 %03d %s\r\n"u8, code, http.StatusText(code));
         fmt.Fprintf(new bufio_ReadWriterжWriter(Ꮡbuf), "Sec-WebSocket-Version: %s\r\n"u8, SupportedProtocolVersion);
         buf.Writer.WriteString("\r\n");
-        buf.Writer.WriteString(err.Error());
+        var evalᴛ1 = err.Error();
+        buf.Writer.WriteString(evalᴛ1);
         buf.Writer.Flush();
         return (conn, err);
     }
     if (err != nil) {
         fmt.Fprintf(new bufio_ReadWriterжWriter(Ꮡbuf), "HTTP/1.1 %03d %s\r\n"u8, code, http.StatusText(code));
         buf.Writer.WriteString("\r\n");
-        buf.Writer.WriteString(err.Error());
+        var evalᴛ2 = err.Error();
+        buf.Writer.WriteString(evalᴛ2);
         buf.Writer.Flush();
         return (conn, err);
     }

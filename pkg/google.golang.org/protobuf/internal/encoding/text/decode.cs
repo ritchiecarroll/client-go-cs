@@ -460,7 +460,7 @@ internal static (Token tok, error err) parseFieldName⁔(/*this*/ ж<Decoder> �
     ref var d = ref Ꮡd.DerefOrNull();
 
     defer([GoFunc("(*Decoder).parseFieldName.func1")] () => {
-        if (err == nil && Ꮡd.Value.tryConsumeChar((byte)':')) {
+        if (err == nil && Ꮡd.tryConsumeChar((byte)':')) {
             tok.attrs |= (uint8)(hasSeparator);
         }
     }, ref ᒐ);

@@ -89,7 +89,7 @@ internal static error emitContentsV1⁔(/*this*/ ref Set s, bool includeSelf, ж
             first = false;
             return;
         }
-        Ꮡstream.Value.WriteMore();
+        Ꮡstream.WriteMore();
     }
 
     if (includeSelf && !(len(s.Members.members) == 0 && len(s.Children.members) == 0)) {

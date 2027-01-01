@@ -102,19 +102,19 @@ public static partial class v1_package
     internal partial struct volumeAttachmentLister {}
     internal partial struct volumeAttributesClassLister {}
     public partial interface CSIDriverLister {}
-    [GoLocalName("CSIDriverListerExpansion")] public partial interface CSIDriverListerExpansionᴅ {}
+    [GoLocalName("CSIDriverListerExpansion", Stored = typeof(object))] public partial interface CSIDriverListerExpansionᴅ {}
     public partial interface CSINodeLister {}
-    [GoLocalName("CSINodeListerExpansion")] public partial interface CSINodeListerExpansionᴅ {}
+    [GoLocalName("CSINodeListerExpansion", Stored = typeof(object))] public partial interface CSINodeListerExpansionᴅ {}
     public partial interface CSIStorageCapacityLister {}
-    [GoLocalName("CSIStorageCapacityListerExpansion")] public partial interface CSIStorageCapacityListerExpansionᴅ {}
+    [GoLocalName("CSIStorageCapacityListerExpansion", Stored = typeof(object))] public partial interface CSIStorageCapacityListerExpansionᴅ {}
     public partial interface CSIStorageCapacityNamespaceLister {}
-    [GoLocalName("CSIStorageCapacityNamespaceListerExpansion")] public partial interface CSIStorageCapacityNamespaceListerExpansionᴅ {}
+    [GoLocalName("CSIStorageCapacityNamespaceListerExpansion", Stored = typeof(object))] public partial interface CSIStorageCapacityNamespaceListerExpansionᴅ {}
     public partial interface StorageClassLister {}
-    [GoLocalName("StorageClassListerExpansion")] public partial interface StorageClassListerExpansionᴅ {}
+    [GoLocalName("StorageClassListerExpansion", Stored = typeof(object))] public partial interface StorageClassListerExpansionᴅ {}
     public partial interface VolumeAttachmentLister {}
-    [GoLocalName("VolumeAttachmentListerExpansion")] public partial interface VolumeAttachmentListerExpansionᴅ {}
+    [GoLocalName("VolumeAttachmentListerExpansion", Stored = typeof(object))] public partial interface VolumeAttachmentListerExpansionᴅ {}
     public partial interface VolumeAttributesClassLister {}
-    [GoLocalName("VolumeAttributesClassListerExpansion")] public partial interface VolumeAttributesClassListerExpansionᴅ {}
+    [GoLocalName("VolumeAttributesClassListerExpansion", Stored = typeof(object))] public partial interface VolumeAttributesClassListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

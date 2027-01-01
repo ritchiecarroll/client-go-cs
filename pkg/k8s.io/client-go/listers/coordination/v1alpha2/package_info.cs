@@ -77,9 +77,9 @@ public static partial class v1alpha2_package
     internal partial struct leaseCandidateLister {}
     internal partial struct leaseCandidateNamespaceLister {}
     public partial interface LeaseCandidateLister {}
-    [GoLocalName("LeaseCandidateListerExpansion")] public partial interface LeaseCandidateListerExpansionᴅ {}
+    [GoLocalName("LeaseCandidateListerExpansion", Stored = typeof(object))] public partial interface LeaseCandidateListerExpansionᴅ {}
     public partial interface LeaseCandidateNamespaceLister {}
-    [GoLocalName("LeaseCandidateNamespaceListerExpansion")] public partial interface LeaseCandidateNamespaceListerExpansionᴅ {}
+    [GoLocalName("LeaseCandidateNamespaceListerExpansion", Stored = typeof(object))] public partial interface LeaseCandidateNamespaceListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

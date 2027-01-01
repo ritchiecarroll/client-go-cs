@@ -82,9 +82,9 @@ public static partial class v1alpha1_package
     // <TypeAccessibility>
     internal partial struct evictionRequests {}
     internal partial struct evictions {}
-    [GoLocalName("EvictionExpansion")] public partial interface EvictionExpansionᴅ {}
+    [GoLocalName("EvictionExpansion", Stored = typeof(object))] public partial interface EvictionExpansionᴅ {}
     public partial interface EvictionInterface {}
-    [GoLocalName("EvictionRequestExpansion")] public partial interface EvictionRequestExpansionᴅ {}
+    [GoLocalName("EvictionRequestExpansion", Stored = typeof(object))] public partial interface EvictionRequestExpansionᴅ {}
     public partial interface EvictionRequestInterface {}
     public partial interface EvictionRequestsGetter {}
     public partial interface EvictionsGetter {}

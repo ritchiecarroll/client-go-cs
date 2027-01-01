@@ -194,7 +194,7 @@ internal static (slice<T>, error) TypedIndex⁔<T>(/*this*/ typedIndexer<T> i, @
     }
     var typed = new slice<T>(len(untyped));
     foreach (var (iΔ1, objΔ1) in range(untyped)) {
-        typed[iΔ1] = objΔ1._<T>();
+        assign(ref typed[iΔ1], objΔ1._<T>([]));
     }
     return (typed, default);
 }
@@ -206,7 +206,7 @@ internal static (slice<T>, error) ByTypedIndex⁔<T>(/*this*/ typedIndexer<T> i,
     }
     var typed = new slice<T>(len(untyped));
     foreach (var (iΔ1, obj) in range(untyped)) {
-        typed[iΔ1] = obj._<T>();
+        assign(ref typed[iΔ1], obj._<T>([]));
     }
     return (typed, default);
 }
@@ -215,7 +215,7 @@ internal static error AddTypedIndexers⁔<T>(/*this*/ typedIndexer<T> i, TypedIn
     var untyped = new Indexers(len(newIndexers));
     foreach (var (iΔ1, indexer) in newIndexers) {
         var indexerʗ1 = indexer;
-        untyped[iΔ1] = [GoFunc("typedIndexer[...].AddTypedIndexers.func1")] (any obj) => indexerʗ1(obj._<T>());
+        untyped[iΔ1] = [GoFunc("typedIndexer[...].AddTypedIndexers.func1")] (any obj) => indexerʗ1(obj._<T>([]));
     }
     return i.Indexer.AddIndexers(untyped);
 }
@@ -1072,7 +1072,7 @@ internal static void pop⁔(/*this*/ ж<processorListener> Ꮡp) { GoFrame ᒐ =
             bool ok = default;
             (notification, ok) = p.pendingNotifications.ReadOne();
             if (ok) {
-                Ꮡp.ᏑpendingNotificationsLength.Add(-1);
+                Ꮡp.pendingNotificationsLength.Add(-1);
             } else {
                 nextCh = default;
             }
@@ -1087,7 +1087,7 @@ internal static void pop⁔(/*this*/ ж<processorListener> Ꮡp) { GoFrame ᒐ =
                 nextCh = p.nextCh.AsSendOnly();
             } else {
                 p.pendingNotifications.WriteOne(notificationToAdd);
-                Ꮡp.ᏑpendingNotificationsLength.Add(1);
+                Ꮡp.pendingNotificationsLength.Add(1);
             }
             break;
         }}
@@ -1107,7 +1107,7 @@ internal static void run⁔(/*this*/ ж<processorListener> Ꮡp) { GoFrame ᒐ =
         func([GoFunc("(*processorListener).run.func1")] () => { GoFrame ᒐ = default; try {
             sleepAfterCrash = true;
             defer(ᴛ1 => utilruntime.HandleCrashWithLogger(ᴛ1), Ꮡp.Value.logger, ref ᒐ);
-            var pendingNotifications = Ꮡp.ᏑpendingNotificationsLength.Load();
+            var pendingNotifications = Ꮡp.pendingNotificationsLength.Load();
             if (pendingNotifications > initialBufferSize) {
                 var trace = utiltrace.New("processorListener handler",
                     new utiltrace.Field(Key: "handler", Value: Ꮡp.Value.handlerName),

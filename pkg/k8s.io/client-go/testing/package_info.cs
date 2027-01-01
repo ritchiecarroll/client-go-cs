@@ -11,7 +11,6 @@
 
 // <ImportedTypeAliases>
 global using managedfieldsꓸTypeConverter = go.k8s.io.apimachinery.pkg.util.managedfields.internal_package.TypeConverter;
-using @internal = go.k8s.io.apimachinery.pkg.util.managedfields.internal_package;
 using metav1 = go.k8s.io.apimachinery.pkg.apis.meta.v1_package;
 using restclient = go.k8s.io.client_go.rest_package;
 using runtime = go.k8s.io.apimachinery.pkg.runtime_package;
@@ -110,7 +109,6 @@ using System.Runtime.CompilerServices;
 namespace go.k8s.io.client_go;
 
 using static global::go.k8s.io.client_go.testing_package;
-using @internal = global::go.k8s.io.apimachinery.pkg.util.managedfields.internal_package;
 using metav1 = global::go.k8s.io.apimachinery.pkg.apis.meta.v1_package;
 using restclient = global::go.k8s.io.client_go.rest_package;
 using runtime = global::go.k8s.io.apimachinery.pkg.runtime_package;
@@ -252,7 +250,7 @@ partial class testingᴛActionImpl {
 partial class testingᴛCreateActionImpl {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static runtime.Object GetObject(this CreateActionImpl a) => testing_package.GetObject⁔(a);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static metav1.CreateOptions GetCreateOptions(this CreateActionImpl a) => testing_package.GetCreateOptions⁔(a);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Action DeepCopy(this CreateActionImpl aʗp) => testing_package.DeepCopy⁔(aʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static Action DeepCopy(this CreateActionImpl aʗp) => testing_package.DeepCopy⁔(aʗp);
 }
 partial class testingᴛDeleteActionImpl {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetName(this DeleteActionImpl a) => testing_package.GetName⁔(a);
@@ -263,7 +261,7 @@ partial class testingᴛDeleteCollectionActionImpl {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ListRestrictions GetListRestrictions(this DeleteCollectionActionImpl a) => testing_package.GetListRestrictions⁔(a);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static metav1.DeleteOptions GetDeleteOptions(this DeleteCollectionActionImpl a) => testing_package.GetDeleteOptions⁔(a);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static metav1.ListOptions GetListOptions(this DeleteCollectionActionImpl a) => testing_package.GetListOptions⁔(a);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Action DeepCopy(this DeleteCollectionActionImpl aʗp) => testing_package.DeepCopy⁔(aʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static Action DeepCopy(this DeleteCollectionActionImpl aʗp) => testing_package.DeepCopy⁔(aʗp);
 }
 partial class testingᴛFake {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void AddReactor(this ref Fake c, @string verb, @string resource, ReactionFunc reaction) => testing_package.AddReactor⁔(ref c, verb, resource, reaction);
@@ -291,7 +289,7 @@ partial class testingᴛListActionImpl {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static schema.GroupVersionKind GetKind(this ListActionImpl a) => testing_package.GetKind⁔(a);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ListRestrictions GetListRestrictions(this ListActionImpl a) => testing_package.GetListRestrictions⁔(a);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static metav1.ListOptions GetListOptions(this ListActionImpl a) => testing_package.GetListOptions⁔(a);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Action DeepCopy(this ListActionImpl aʗp) => testing_package.DeepCopy⁔(aʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static Action DeepCopy(this ListActionImpl aʗp) => testing_package.DeepCopy⁔(aʗp);
 }
 partial class testingᴛPatchActionImpl {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetName(this PatchActionImpl a) => testing_package.GetName⁔(a);
@@ -309,26 +307,26 @@ partial class testingᴛProxyGetActionImpl {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Action DeepCopy(this ProxyGetActionImpl a) => testing_package.DeepCopy⁔(a);
 }
 partial class testingᴛSimpleProxyReactor {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Handles(this ref SimpleProxyReactor r, Action action) => testing_package.Handles⁔(ref r, action);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (bool, restclient.ResponseWrapper, error) React(this ref SimpleProxyReactor r, Action action) => testing_package.React⁔(ref r, action);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool Handles(this ref SimpleProxyReactor r, Action action) => testing_package.Handles⁔(ref r, action);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (bool, restclient.ResponseWrapper, error) React(this ref SimpleProxyReactor r, Action action) => testing_package.React⁔(ref r, action);
 }
 partial class testingᴛSimpleReactor {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Handles(this ref SimpleReactor r, Action action) => testing_package.Handles⁔(ref r, action);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (bool, runtime.Object, error) React(this ref SimpleReactor r, Action action) => testing_package.React⁔(ref r, action);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool Handles(this ref SimpleReactor r, Action action) => testing_package.Handles⁔(ref r, action);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (bool, runtime.Object, error) React(this ref SimpleReactor r, Action action) => testing_package.React⁔(ref r, action);
 }
 partial class testingᴛSimpleWatchReactor {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Handles(this ref SimpleWatchReactor r, Action action) => testing_package.Handles⁔(ref r, action);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (bool, watch.Interface, error) React(this ref SimpleWatchReactor r, Action action) => testing_package.React⁔(ref r, action);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool Handles(this ref SimpleWatchReactor r, Action action) => testing_package.Handles⁔(ref r, action);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (bool, watch.Interface, error) React(this ref SimpleWatchReactor r, Action action) => testing_package.React⁔(ref r, action);
 }
 partial class testingᴛUpdateActionImpl {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static runtime.Object GetObject(this UpdateActionImpl a) => testing_package.GetObject⁔(a);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static metav1.UpdateOptions GetUpdateOptions(this UpdateActionImpl a) => testing_package.GetUpdateOptions⁔(a);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Action DeepCopy(this UpdateActionImpl aʗp) => testing_package.DeepCopy⁔(aʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static Action DeepCopy(this UpdateActionImpl aʗp) => testing_package.DeepCopy⁔(aʗp);
 }
 partial class testingᴛWatchActionImpl {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static WatchRestrictions GetWatchRestrictions(this WatchActionImpl a) => testing_package.GetWatchRestrictions⁔(a);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static metav1.ListOptions GetListOptions(this WatchActionImpl a) => testing_package.GetListOptions⁔(a);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Action DeepCopy(this WatchActionImpl aʗp) => testing_package.DeepCopy⁔(aʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static Action DeepCopy(this WatchActionImpl aʗp) => testing_package.DeepCopy⁔(aʗp);
 }
 partial class testingᴛmanagedFieldObjectTracker {
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Add(this managedFieldObjectTracker recvᴛ, runtime.Object obj) => testing_package.Add⁔(recvᴛ, obj);
@@ -336,22 +334,22 @@ partial class testingᴛmanagedFieldObjectTracker {
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, error) Get(this managedFieldObjectTracker recvᴛ, schema.GroupVersionResource gvr, @string ns, @string name, params ꓸꓸꓸv1ꓸGetOptions optsʗp) => testing_package.Get⁔(recvᴛ, gvr, ns, name, optsʗp);
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, error) List(this managedFieldObjectTracker recvᴛ, schema.GroupVersionResource gvr, schema.GroupVersionKind gvk, @string ns, params ꓸꓸꓸv1ꓸListOptions optsʗp) => testing_package.List⁔(recvᴛ, gvr, gvk, ns, optsʗp);
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (watch.Interface, error) Watch(this managedFieldObjectTracker recvᴛ, schema.GroupVersionResource gvr, @string ns, params ꓸꓸꓸv1ꓸListOptions optsʗp) => testing_package.Watch⁔(recvᴛ, gvr, ns, optsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Create(this ref managedFieldObjectTracker t, schema.GroupVersionResource gvr, runtime.Object obj, @string ns, params ꓸꓸꓸv1ꓸCreateOptions voptsʗp) => testing_package.Create⁔(ref t, gvr, obj, ns, voptsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Update(this ref managedFieldObjectTracker t, schema.GroupVersionResource gvr, runtime.Object obj, @string ns, params ꓸꓸꓸv1ꓸUpdateOptions voptsʗp) => testing_package.Update⁔(ref t, gvr, obj, ns, voptsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Patch(this ref managedFieldObjectTracker t, schema.GroupVersionResource gvr, runtime.Object patchedObject, @string ns, params ꓸꓸꓸv1ꓸPatchOptions voptsʗp) => testing_package.Patch⁔(ref t, gvr, patchedObject, ns, voptsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Apply(this ref managedFieldObjectTracker t, schema.GroupVersionResource gvr, runtime.Object applyConfiguration, @string ns, params ꓸꓸꓸv1ꓸPatchOptions voptsʗp) => testing_package.Apply⁔(ref t, gvr, applyConfiguration, ns, voptsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<@internal.FieldManager>, error) fieldManagerFor(this ref managedFieldObjectTracker t, schema.GroupVersionKind gvk) => testing_package.fieldManagerFor⁔(ref t, gvk);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Create(this ref managedFieldObjectTracker t, schema.GroupVersionResource gvr, runtime.Object obj, @string ns, params ꓸꓸꓸv1ꓸCreateOptions voptsʗp) => testing_package.Create⁔(ref t, gvr, obj, ns, voptsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Update(this ref managedFieldObjectTracker t, schema.GroupVersionResource gvr, runtime.Object obj, @string ns, params ꓸꓸꓸv1ꓸUpdateOptions voptsʗp) => testing_package.Update⁔(ref t, gvr, obj, ns, voptsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Patch(this ref managedFieldObjectTracker t, schema.GroupVersionResource gvr, runtime.Object patchedObject, @string ns, params ꓸꓸꓸv1ꓸPatchOptions voptsʗp) => testing_package.Patch⁔(ref t, gvr, patchedObject, ns, voptsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Apply(this ref managedFieldObjectTracker t, schema.GroupVersionResource gvr, runtime.Object applyConfiguration, @string ns, params ꓸꓸꓸv1ꓸPatchOptions voptsʗp) => testing_package.Apply⁔(ref t, gvr, applyConfiguration, ns, voptsʗp);
+    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<global::go.k8s.io.apimachinery.pkg.util.managedfields.internal_package.FieldManager>, error) fieldManagerFor(this ref managedFieldObjectTracker t, schema.GroupVersionKind gvk) => testing_package.fieldManagerFor⁔(ref t, gvk);
 }
 partial class testingᴛobjectDefaulter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Default(this ref objectDefaulter d, runtime.Object _) => testing_package.Default⁔(ref d, _);
 }
 partial class testingᴛobjectTrackerReact {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, error) List(this objectTrackerReact o, ListActionImpl action) => testing_package.List⁔(o, action);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, error) Get(this objectTrackerReact o, GetActionImpl action) => testing_package.Get⁔(o, action);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, error) Create(this objectTrackerReact o, CreateActionImpl action) => testing_package.Create⁔(o, action);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, error) Update(this objectTrackerReact o, UpdateActionImpl action) => testing_package.Update⁔(o, action);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, error) Delete(this objectTrackerReact o, DeleteActionImpl action) => testing_package.Delete⁔(o, action);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, error) Apply(this objectTrackerReact o, PatchActionImpl action) => testing_package.Apply⁔(o, action);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Object, error) List(this objectTrackerReact o, ListActionImpl action) => testing_package.List⁔(o, action);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Object, error) Get(this objectTrackerReact o, GetActionImpl action) => testing_package.Get⁔(o, action);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Object, error) Create(this objectTrackerReact o, CreateActionImpl action) => testing_package.Create⁔(o, action);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Object, error) Update(this objectTrackerReact o, UpdateActionImpl action) => testing_package.Update⁔(o, action);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Object, error) Delete(this objectTrackerReact o, DeleteActionImpl action) => testing_package.Delete⁔(o, action);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Object, error) Apply(this objectTrackerReact o, PatchActionImpl action) => testing_package.Apply⁔(o, action);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, error) Patch(this objectTrackerReact o, PatchActionImpl action) => testing_package.Patch⁔(o, action);
 }
 partial class testingᴛtracker {
@@ -362,7 +360,7 @@ partial class testingᴛtracker {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Create(this ж<tracker> Ꮡt, schema.GroupVersionResource gvr, runtime.Object obj, @string ns, params ꓸꓸꓸv1ꓸCreateOptions optsʗp) => testing_package.Create⁔(Ꮡt, gvr, obj, ns, optsʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Update(this ж<tracker> Ꮡt, schema.GroupVersionResource gvr, runtime.Object obj, @string ns, params ꓸꓸꓸv1ꓸUpdateOptions optsʗp) => testing_package.Update⁔(Ꮡt, gvr, obj, ns, optsʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Patch(this ж<tracker> Ꮡt, schema.GroupVersionResource gvr, runtime.Object patchedObject, @string ns, params ꓸꓸꓸv1ꓸPatchOptions optsʗp) => testing_package.Patch⁔(Ꮡt, gvr, patchedObject, ns, optsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Apply(this ж<tracker> Ꮡt, schema.GroupVersionResource gvr, runtime.Object applyConfiguration, @string ns, params ꓸꓸꓸv1ꓸPatchOptions optsʗp) => testing_package.Apply⁔(Ꮡt, gvr, applyConfiguration, ns, optsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Apply(this ж<tracker> Ꮡt, schema.GroupVersionResource gvr, runtime.Object applyConfiguration, @string ns, params ꓸꓸꓸv1ꓸPatchOptions optsʗp) => testing_package.Apply⁔(Ꮡt, gvr, applyConfiguration, ns, optsʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsWatchListSemanticsUnSupported(this ref tracker t) => testing_package.IsWatchListSemanticsUnSupported⁔(ref t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<ж<watch.RaceFreeFakeWatcher>> getWatches(this ref tracker t, schema.GroupVersionResource gvr, @string ns) => testing_package.getWatches⁔(ref t, gvr, ns);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error add(this ж<tracker> Ꮡt, schema.GroupVersionResource gvr, runtime.Object obj, @string ns, bool replaceExisting) => testing_package.add⁔(Ꮡt, gvr, obj, ns, replaceExisting);

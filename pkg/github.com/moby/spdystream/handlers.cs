@@ -34,7 +34,7 @@ public static partial void MirrorStreamHandler(ж<Stream> stream) {
     });
     goǃ([GoFunc("MirrorStreamHandler.func2")] () => {
         for (;;) {
-            var (header, receiveErr) = stream.Value.ReceiveHeader();
+            var (header, receiveErr) = stream.ReceiveHeader();
             if (receiveErr != nil) {
                 return;
             }

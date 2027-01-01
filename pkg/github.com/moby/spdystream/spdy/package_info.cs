@@ -180,7 +180,7 @@ public static partial class spdy_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class spdyᴛDataFrame {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error write(this ж<DataFrame> Ꮡframe, ж<Framer> Ꮡf) => spdy_package.write⁔(Ꮡframe, Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error write(this ж<DataFrame> Ꮡframe, ж<Framer> Ꮡf) => spdy_package.write⁔(Ꮡframe, Ꮡf);
 }
 partial class spdyᴛError {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this ref Error e) => spdy_package.Error⁔(ref e);
@@ -188,17 +188,17 @@ partial class spdyᴛError {
 partial class spdyᴛFramer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error uncorkHeaderDecompressor(this ж<Framer> Ꮡf, int64 payloadSize) => spdy_package.uncorkHeaderDecompressor⁔(Ꮡf, payloadSize);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (Frame, error) ReadFrame(this ж<Framer> Ꮡf) => spdy_package.ReadFrame⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Frame, error) parseControlFrame(this ж<Framer> Ꮡf, uint16 version, ControlFrameType frameType) => spdy_package.parseControlFrame⁔(Ꮡf, version, frameType);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (Frame, error) parseControlFrame(this ж<Framer> Ꮡf, uint16 version, ControlFrameType frameType) => spdy_package.parseControlFrame⁔(Ꮡf, version, frameType);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (http.Header, error) parseHeaderValueBlock(this ref Framer f, io.Reader r, StreamId streamId) => spdy_package.parseHeaderValueBlock⁔(ref f, r, streamId);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error readSynStreamFrame(this ж<Framer> Ꮡf, ControlFrameHeader h, ж<SynStreamFrame> Ꮡframe) => spdy_package.readSynStreamFrame⁔(Ꮡf, h, Ꮡframe);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error readSynReplyFrame(this ж<Framer> Ꮡf, ControlFrameHeader h, ж<SynReplyFrame> Ꮡframe) => spdy_package.readSynReplyFrame⁔(Ꮡf, h, Ꮡframe);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error readHeadersFrame(this ж<Framer> Ꮡf, ControlFrameHeader h, ж<HeadersFrame> Ꮡframe) => spdy_package.readHeadersFrame⁔(Ꮡf, h, Ꮡframe);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<DataFrame>, error) parseDataFrame(this ref Framer f, StreamId streamId) => spdy_package.parseDataFrame⁔(ref f, streamId);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error WriteFrame(this ж<Framer> Ꮡf, Frame frame) => spdy_package.WriteFrame⁔(Ꮡf, frame);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error /*err*/ writeSynStreamFrame(this ref Framer f, ж<SynStreamFrame> Ꮡframe) => spdy_package.writeSynStreamFrame⁔(ref f, Ꮡframe);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error /*err*/ writeSynReplyFrame(this ref Framer f, ж<SynReplyFrame> Ꮡframe) => spdy_package.writeSynReplyFrame⁔(ref f, Ꮡframe);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error /*err*/ writeHeadersFrame(this ref Framer f, ж<HeadersFrame> Ꮡframe) => spdy_package.writeHeadersFrame⁔(ref f, Ꮡframe);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error /*err*/ writeDataFrame(this ref Framer f, ж<DataFrame> Ꮡframe) => spdy_package.writeDataFrame⁔(ref f, Ꮡframe);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error WriteFrame(this ж<Framer> Ꮡf, Frame frame) => spdy_package.WriteFrame⁔(Ꮡf, frame);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error /*err*/ writeSynStreamFrame(this ref Framer f, ж<SynStreamFrame> Ꮡframe) => spdy_package.writeSynStreamFrame⁔(ref f, Ꮡframe);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error /*err*/ writeSynReplyFrame(this ref Framer f, ж<SynReplyFrame> Ꮡframe) => spdy_package.writeSynReplyFrame⁔(ref f, Ꮡframe);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error /*err*/ writeHeadersFrame(this ref Framer f, ж<HeadersFrame> Ꮡframe) => spdy_package.writeHeadersFrame⁔(ref f, Ꮡframe);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error /*err*/ writeDataFrame(this ref Framer f, ж<DataFrame> Ꮡframe) => spdy_package.writeDataFrame⁔(ref f, Ꮡframe);
 }
 partial class spdyᴛGoAwayFrame {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error read(this ж<GoAwayFrame> Ꮡframe, ControlFrameHeader h, ж<Framer> Ꮡf) => spdy_package.read⁔(Ꮡframe, h, Ꮡf);
@@ -206,7 +206,7 @@ partial class spdyᴛGoAwayFrame {
 }
 partial class spdyᴛHeadersFrame {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error read(this ж<HeadersFrame> Ꮡframe, ControlFrameHeader h, ж<Framer> Ꮡf) => spdy_package.read⁔(Ꮡframe, h, Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error write(this ж<HeadersFrame> Ꮡframe, ж<Framer> Ꮡf) => spdy_package.write⁔(Ꮡframe, Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error write(this ж<HeadersFrame> Ꮡframe, ж<Framer> Ꮡf) => spdy_package.write⁔(Ꮡframe, Ꮡf);
 }
 partial class spdyᴛPingFrame {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error read(this ж<PingFrame> Ꮡframe, ControlFrameHeader h, ж<Framer> Ꮡf) => spdy_package.read⁔(Ꮡframe, h, Ꮡf);
@@ -222,11 +222,11 @@ partial class spdyᴛSettingsFrame {
 }
 partial class spdyᴛSynReplyFrame {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error read(this ж<SynReplyFrame> Ꮡframe, ControlFrameHeader h, ж<Framer> Ꮡf) => spdy_package.read⁔(Ꮡframe, h, Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error write(this ж<SynReplyFrame> Ꮡframe, ж<Framer> Ꮡf) => spdy_package.write⁔(Ꮡframe, Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error write(this ж<SynReplyFrame> Ꮡframe, ж<Framer> Ꮡf) => spdy_package.write⁔(Ꮡframe, Ꮡf);
 }
 partial class spdyᴛSynStreamFrame {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error read(this ж<SynStreamFrame> Ꮡframe, ControlFrameHeader h, ж<Framer> Ꮡf) => spdy_package.read⁔(Ꮡframe, h, Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error write(this ж<SynStreamFrame> Ꮡframe, ж<Framer> Ꮡf) => spdy_package.write⁔(Ꮡframe, Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error write(this ж<SynStreamFrame> Ꮡframe, ж<Framer> Ꮡf) => spdy_package.write⁔(Ꮡframe, Ꮡf);
 }
 partial class spdyᴛWindowUpdateFrame {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error read(this ж<WindowUpdateFrame> Ꮡframe, ControlFrameHeader h, ж<Framer> Ꮡf) => spdy_package.read⁔(Ꮡframe, h, Ꮡf);

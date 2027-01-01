@@ -144,16 +144,16 @@ public static partial class v1beta2_package
     internal partial struct resourceSliceInformer {}
     internal partial struct resourceSliceTypedInformerAdapter {}
     internal partial struct version {}
-    [GoLocalName("DeviceClassIndexInformer")] public partial interface DeviceClassIndexInformerᴅ {}
+    [GoLocalName("DeviceClassIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.resource.v1beta2_package.DeviceClass>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.resource.v1beta2_package.DeviceClass>>>))] public partial interface DeviceClassIndexInformerᴅ {}
     public partial interface DeviceClassInformer {}
-    [GoLocalName("DeviceTaintRuleIndexInformer")] public partial interface DeviceTaintRuleIndexInformerᴅ {}
+    [GoLocalName("DeviceTaintRuleIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.resource.v1beta2_package.DeviceTaintRule>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.resource.v1beta2_package.DeviceTaintRule>>>))] public partial interface DeviceTaintRuleIndexInformerᴅ {}
     public partial interface DeviceTaintRuleInformer {}
     public partial interface Interface {}
-    [GoLocalName("ResourceClaimIndexInformer")] public partial interface ResourceClaimIndexInformerᴅ {}
+    [GoLocalName("ResourceClaimIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.resource.v1beta2_package.ResourceClaim>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.resource.v1beta2_package.ResourceClaim>>>))] public partial interface ResourceClaimIndexInformerᴅ {}
     public partial interface ResourceClaimInformer {}
-    [GoLocalName("ResourceClaimTemplateIndexInformer")] public partial interface ResourceClaimTemplateIndexInformerᴅ {}
+    [GoLocalName("ResourceClaimTemplateIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.resource.v1beta2_package.ResourceClaimTemplate>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.resource.v1beta2_package.ResourceClaimTemplate>>>))] public partial interface ResourceClaimTemplateIndexInformerᴅ {}
     public partial interface ResourceClaimTemplateInformer {}
-    [GoLocalName("ResourceSliceIndexInformer")] public partial interface ResourceSliceIndexInformerᴅ {}
+    [GoLocalName("ResourceSliceIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.resource.v1beta2_package.ResourceSlice>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.resource.v1beta2_package.ResourceSlice>>>))] public partial interface ResourceSliceIndexInformerᴅ {}
     public partial interface ResourceSliceInformer {}
     public partial interface TypedDeviceClassInformer {}
     public partial interface TypedDeviceTaintRuleInformer {}
@@ -209,34 +209,34 @@ public static partial class v1beta2_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1beta2ᴛdeviceClassInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref deviceClassInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta2_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<deviceClassInformer> Ꮡf) => v1beta2_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static DeviceClassIndexInformer TypedInformer(this ж<deviceClassInformer> Ꮡf) => v1beta2_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static resourcev1beta2.DeviceClassLister Lister(this ж<deviceClassInformer> Ꮡf) => v1beta2_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref deviceClassInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta2_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<deviceClassInformer> Ꮡf) => v1beta2_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static DeviceClassIndexInformer TypedInformer(this ж<deviceClassInformer> Ꮡf) => v1beta2_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static resourcev1beta2.DeviceClassLister Lister(this ж<deviceClassInformer> Ꮡf) => v1beta2_package.Lister⁔(Ꮡf);
 }
 partial class v1beta2ᴛdeviceClassTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static DeviceClassIndexInformer TypedInformer(this ref deviceClassTypedInformerAdapter a) => v1beta2_package.TypedInformer⁔(ref a);
 }
 partial class v1beta2ᴛdeviceTaintRuleInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref deviceTaintRuleInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta2_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<deviceTaintRuleInformer> Ꮡf) => v1beta2_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static DeviceTaintRuleIndexInformer TypedInformer(this ж<deviceTaintRuleInformer> Ꮡf) => v1beta2_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static resourcev1beta2.DeviceTaintRuleLister Lister(this ж<deviceTaintRuleInformer> Ꮡf) => v1beta2_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref deviceTaintRuleInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta2_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<deviceTaintRuleInformer> Ꮡf) => v1beta2_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static DeviceTaintRuleIndexInformer TypedInformer(this ж<deviceTaintRuleInformer> Ꮡf) => v1beta2_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static resourcev1beta2.DeviceTaintRuleLister Lister(this ж<deviceTaintRuleInformer> Ꮡf) => v1beta2_package.Lister⁔(Ꮡf);
 }
 partial class v1beta2ᴛdeviceTaintRuleTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static DeviceTaintRuleIndexInformer TypedInformer(this ref deviceTaintRuleTypedInformerAdapter a) => v1beta2_package.TypedInformer⁔(ref a);
 }
 partial class v1beta2ᴛresourceClaimInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref resourceClaimInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta2_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<resourceClaimInformer> Ꮡf) => v1beta2_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ResourceClaimIndexInformer TypedInformer(this ж<resourceClaimInformer> Ꮡf) => v1beta2_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static resourcev1beta2.ResourceClaimLister Lister(this ж<resourceClaimInformer> Ꮡf) => v1beta2_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref resourceClaimInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta2_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<resourceClaimInformer> Ꮡf) => v1beta2_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ResourceClaimIndexInformer TypedInformer(this ж<resourceClaimInformer> Ꮡf) => v1beta2_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static resourcev1beta2.ResourceClaimLister Lister(this ж<resourceClaimInformer> Ꮡf) => v1beta2_package.Lister⁔(Ꮡf);
 }
 partial class v1beta2ᴛresourceClaimTemplateInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref resourceClaimTemplateInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta2_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<resourceClaimTemplateInformer> Ꮡf) => v1beta2_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ResourceClaimTemplateIndexInformer TypedInformer(this ж<resourceClaimTemplateInformer> Ꮡf) => v1beta2_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static resourcev1beta2.ResourceClaimTemplateLister Lister(this ж<resourceClaimTemplateInformer> Ꮡf) => v1beta2_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref resourceClaimTemplateInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta2_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<resourceClaimTemplateInformer> Ꮡf) => v1beta2_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ResourceClaimTemplateIndexInformer TypedInformer(this ж<resourceClaimTemplateInformer> Ꮡf) => v1beta2_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static resourcev1beta2.ResourceClaimTemplateLister Lister(this ж<resourceClaimTemplateInformer> Ꮡf) => v1beta2_package.Lister⁔(Ꮡf);
 }
 partial class v1beta2ᴛresourceClaimTemplateTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ResourceClaimTemplateIndexInformer TypedInformer(this ref resourceClaimTemplateTypedInformerAdapter a) => v1beta2_package.TypedInformer⁔(ref a);
@@ -245,10 +245,10 @@ partial class v1beta2ᴛresourceClaimTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ResourceClaimIndexInformer TypedInformer(this ref resourceClaimTypedInformerAdapter a) => v1beta2_package.TypedInformer⁔(ref a);
 }
 partial class v1beta2ᴛresourceSliceInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref resourceSliceInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta2_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<resourceSliceInformer> Ꮡf) => v1beta2_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ResourceSliceIndexInformer TypedInformer(this ж<resourceSliceInformer> Ꮡf) => v1beta2_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static resourcev1beta2.ResourceSliceLister Lister(this ж<resourceSliceInformer> Ꮡf) => v1beta2_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref resourceSliceInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta2_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<resourceSliceInformer> Ꮡf) => v1beta2_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ResourceSliceIndexInformer TypedInformer(this ж<resourceSliceInformer> Ꮡf) => v1beta2_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static resourcev1beta2.ResourceSliceLister Lister(this ж<resourceSliceInformer> Ꮡf) => v1beta2_package.Lister⁔(Ꮡf);
 }
 partial class v1beta2ᴛresourceSliceTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ResourceSliceIndexInformer TypedInformer(this ref resourceSliceTypedInformerAdapter a) => v1beta2_package.TypedInformer⁔(ref a);

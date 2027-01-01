@@ -108,7 +108,7 @@ public static partial class reflect_package
 // <MethodForwarders>
 partial class reflectᴛEqualities {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error AddFuncs(this Equalities e, params ꓸꓸꓸany funcsʗp) => reflect_package.AddFuncs⁔(e, funcsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error AddFunc(this Equalities e, any eqFunc) => reflect_package.AddFunc⁔(e, eqFunc);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error AddFunc(this Equalities e, any eqFunc) => reflect_package.AddFunc⁔(e, eqFunc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool deepValueEqual(this Equalities e, reflect.Value v1, reflect.Value v2, map<visit, bool> visited, bool equateNilAndEmpty, nint depth) => reflect_package.deepValueEqual⁔(e, v1, v2, visited, equateNilAndEmpty, depth);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool DeepEqual(this Equalities e, any a1, any a2) => reflect_package.DeepEqual⁔(e, a1, a2);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool DeepEqualWithNilDifferentFromEmpty(this Equalities e, any a1, any a2) => reflect_package.DeepEqualWithNilDifferentFromEmpty⁔(e, a1, a2);

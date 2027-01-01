@@ -438,7 +438,7 @@ public static (slice<byte> v, nint n) ConsumeBytes(slice<byte> b) {
     if (m > (uint64)len(b.slice(n))) {
         return (default, errCodeTruncated);
     }
-    return (b.slice(n).slice(0, (nint)(m)), n + (nint)m);
+    return (b.slice(n).slice(0, m), n + (nint)m);
 }
 
 public static nint SizeBytes(nint n) {

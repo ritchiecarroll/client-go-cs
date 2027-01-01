@@ -121,11 +121,11 @@ internal static void orderedMarshal⁔(/*this*/ ж<Adapter> Ꮡa, ж<jwriter> �
         if (first) {
             first = false;
         } else {
-            Ꮡw.Value.RawByte((byte)',');
+            Ꮡw.RawByte((byte)',');
         }
 
-        Ꮡw.Value.String(k);
-        Ꮡw.Value.RawByte((byte)':');
+        Ꮡw.String(k);
+        Ꮡw.RawByte((byte)':');
 
         switch (v.type()) {
         case {} Δval when Δval._<ifaces.Ordered>(out var val): {
@@ -135,7 +135,7 @@ internal static void orderedMarshal⁔(/*this*/ ж<Adapter> Ꮡa, ж<jwriter> �
         default: {
             var val = v;
             var (ᴛ2, ᴛ3) = stdjson.Marshal(v);
-            Ꮡw.Value.Raw(ᴛ2, ᴛ3);
+            Ꮡw.Raw(ᴛ2, ᴛ3);
             break;
         }}
         return rangeᴛ1.Continue();

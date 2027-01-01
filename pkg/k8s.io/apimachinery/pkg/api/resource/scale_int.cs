@@ -41,12 +41,12 @@ internal static int64 scaledValue(ж<big.Int> Ꮡunscaled, nint scale, nint newS
     }
 
     if (dif < 0) {
-        return unscaled.Int64() * (int64)math.Pow10(-dif);
+        return unscaled.Int64() * trunc<int64>(math.Pow10(-dif));
     }
 
     const nint log10MaxInt64 = 19;
     if (Ꮡunscaled.Cmp(maxInt64) < 0 && dif < log10MaxInt64) {
-        var divide = (int64)math.Pow10(dif);
+        var divide = trunc<int64>(math.Pow10(dif));
         var resultΔ1 = quo(unscaled.Int64(), divide);
         var mod = rem(unscaled.Int64(), divide);
         if (mod != 0) {

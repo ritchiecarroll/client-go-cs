@@ -101,17 +101,17 @@ public static partial class v1beta1_package
     internal partial struct statefulSetLister {}
     internal partial struct statefulSetNamespaceLister {}
     public partial interface ControllerRevisionLister {}
-    [GoLocalName("ControllerRevisionListerExpansion")] public partial interface ControllerRevisionListerExpansionᴅ {}
+    [GoLocalName("ControllerRevisionListerExpansion", Stored = typeof(object))] public partial interface ControllerRevisionListerExpansionᴅ {}
     public partial interface ControllerRevisionNamespaceLister {}
-    [GoLocalName("ControllerRevisionNamespaceListerExpansion")] public partial interface ControllerRevisionNamespaceListerExpansionᴅ {}
+    [GoLocalName("ControllerRevisionNamespaceListerExpansion", Stored = typeof(object))] public partial interface ControllerRevisionNamespaceListerExpansionᴅ {}
     public partial interface DeploymentLister {}
-    [GoLocalName("DeploymentListerExpansion")] public partial interface DeploymentListerExpansionᴅ {}
+    [GoLocalName("DeploymentListerExpansion", Stored = typeof(object))] public partial interface DeploymentListerExpansionᴅ {}
     public partial interface DeploymentNamespaceLister {}
-    [GoLocalName("DeploymentNamespaceListerExpansion")] public partial interface DeploymentNamespaceListerExpansionᴅ {}
+    [GoLocalName("DeploymentNamespaceListerExpansion", Stored = typeof(object))] public partial interface DeploymentNamespaceListerExpansionᴅ {}
     public partial interface StatefulSetLister {}
     public partial interface StatefulSetListerExpansion {}
     public partial interface StatefulSetNamespaceLister {}
-    [GoLocalName("StatefulSetNamespaceListerExpansion")] public partial interface StatefulSetNamespaceListerExpansionᴅ {}
+    [GoLocalName("StatefulSetNamespaceListerExpansion", Stored = typeof(object))] public partial interface StatefulSetNamespaceListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

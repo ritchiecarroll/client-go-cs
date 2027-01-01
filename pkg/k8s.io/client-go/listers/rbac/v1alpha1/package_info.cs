@@ -95,17 +95,17 @@ public static partial class v1alpha1_package
     internal partial struct roleLister {}
     internal partial struct roleNamespaceLister {}
     public partial interface ClusterRoleBindingLister {}
-    [GoLocalName("ClusterRoleBindingListerExpansion")] public partial interface ClusterRoleBindingListerExpansionᴅ {}
+    [GoLocalName("ClusterRoleBindingListerExpansion", Stored = typeof(object))] public partial interface ClusterRoleBindingListerExpansionᴅ {}
     public partial interface ClusterRoleLister {}
-    [GoLocalName("ClusterRoleListerExpansion")] public partial interface ClusterRoleListerExpansionᴅ {}
+    [GoLocalName("ClusterRoleListerExpansion", Stored = typeof(object))] public partial interface ClusterRoleListerExpansionᴅ {}
     public partial interface RoleBindingLister {}
-    [GoLocalName("RoleBindingListerExpansion")] public partial interface RoleBindingListerExpansionᴅ {}
+    [GoLocalName("RoleBindingListerExpansion", Stored = typeof(object))] public partial interface RoleBindingListerExpansionᴅ {}
     public partial interface RoleBindingNamespaceLister {}
-    [GoLocalName("RoleBindingNamespaceListerExpansion")] public partial interface RoleBindingNamespaceListerExpansionᴅ {}
+    [GoLocalName("RoleBindingNamespaceListerExpansion", Stored = typeof(object))] public partial interface RoleBindingNamespaceListerExpansionᴅ {}
     public partial interface RoleLister {}
-    [GoLocalName("RoleListerExpansion")] public partial interface RoleListerExpansionᴅ {}
+    [GoLocalName("RoleListerExpansion", Stored = typeof(object))] public partial interface RoleListerExpansionᴅ {}
     public partial interface RoleNamespaceLister {}
-    [GoLocalName("RoleNamespaceListerExpansion")] public partial interface RoleNamespaceListerExpansionᴅ {}
+    [GoLocalName("RoleNamespaceListerExpansion", Stored = typeof(object))] public partial interface RoleNamespaceListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

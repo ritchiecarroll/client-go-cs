@@ -38,8 +38,8 @@ public static ж<AsyncTracker<T>> NewAsyncTracker<T>(@string name) {
     var t = Ꮡ(new AsyncTracker<T>(
         name: name
     ));
-    (t.synced, var tᴛ1) = context.WithCancel(context.Background());
-    t.cancel = (tᴛ1 is {} fnᴛ1 ? new Action(fnᴛ1) : null);
+    var (ᴛ1, ᴛ2) = context.WithCancel(context.Background());
+    (t.synced, t.cancel) = (ᴛ1, (ᴛ2 is {} fnᴛ1 ? new Action(fnᴛ1) : null));
     return t;
 }
 
@@ -66,7 +66,7 @@ internal static void Finished⁔<T>(/*this*/ ж<AsyncTracker<T>> Ꮡt, T key) { 
         t.waiting.Delete(key);
     }
 
-    if (Ꮡt.ᏑupstreamHasSynced.Load() && len(t.waiting) == 0) {
+    if (Ꮡt.upstreamHasSynced.Load() && len(t.waiting) == 0) {
         t.cancel();
     }
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); } finally { if (ᒐd1) Ꮡt.DerefOrNull().@lock.Unlock(); ᒐ.Run(); } }
@@ -74,7 +74,7 @@ internal static void Finished⁔<T>(/*this*/ ж<AsyncTracker<T>> Ꮡt, T key) { 
 internal static void UpstreamHasSynced⁔<T>(/*this*/ ж<AsyncTracker<T>> Ꮡt) { GoFrame ᒐ = default; bool ᒐd1 = false; try {
     ref var t = ref Ꮡt.DerefOrNull();
 
-    Ꮡt.ᏑupstreamHasSynced.Store(true);
+    Ꮡt.upstreamHasSynced.Store(true);
     t.@lock.Lock();
     /* defer t.lock.Unlock() */ ᒐd1 = true;
     if (len(t.waiting) == 0) {
@@ -106,8 +106,8 @@ public static ж<SingleFileTracker> NewSingleFileTracker(@string name) {
     var t = Ꮡ(new SingleFileTracker(
         name: name
     ));
-    (t.synced, var tᴛ1) = context.WithCancel(context.Background());
-    t.cancel = (tᴛ1 is {} fnᴛ1 ? new Action(fnᴛ1) : null);
+    var (ᴛ3, ᴛ4) = context.WithCancel(context.Background());
+    (t.synced, t.cancel) = (ᴛ3, (ᴛ4 is {} fnᴛ1 ? new Action(fnᴛ1) : null));
     return t;
 }
 
@@ -123,7 +123,7 @@ internal static partial void Finished⁔(/*this*/ ж<SingleFileTracker> Ꮡt) {
         throw panic("synctrack: negative counter; this logic error means HasSynced may return incorrect value");
     }
 
-    if (result == 0 && Ꮡt.ᏑupstreamHasSynced.Load()) {
+    if (result == 0 && Ꮡt.upstreamHasSynced.Load()) {
         t.cancel();
     }
 }
@@ -131,7 +131,7 @@ internal static partial void Finished⁔(/*this*/ ж<SingleFileTracker> Ꮡt) {
 internal static partial void UpstreamHasSynced⁔(/*this*/ ж<SingleFileTracker> Ꮡt) {
     ref var t = ref Ꮡt.DerefOrNull();
 
-    Ꮡt.ᏑupstreamHasSynced.Store(true);
+    Ꮡt.upstreamHasSynced.Store(true);
     if (atomic.LoadInt64(Ꮡt.Ꮡcount) == 0) {
         t.cancel();
     }

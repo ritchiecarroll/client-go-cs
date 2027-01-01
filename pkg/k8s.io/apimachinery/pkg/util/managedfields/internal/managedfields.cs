@@ -123,7 +123,8 @@ public static (ManagedInterface, error) DecodeManagedFields(slice<metav1.Managed
         if (err != nil) {
             return (default, fmt.Errorf("error decoding manager from %v: %v"u8, encodedVersionedSet, err));
         }
-        (managed.fields[manager], err) = decodeVersionedSet(ref encodedVersionedSet);
+        var (ᴛ1, ᴛ2) = decodeVersionedSet(ref encodedVersionedSet);
+        (managed.fields[manager], err) = (ᴛ1, ᴛ2);
         if (err != nil) {
             return (default, fmt.Errorf("error decoding versioned set from %v: %v"u8, encodedVersionedSet, err));
         }

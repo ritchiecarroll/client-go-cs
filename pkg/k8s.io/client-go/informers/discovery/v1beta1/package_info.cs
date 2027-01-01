@@ -92,7 +92,7 @@ public static partial class v1beta1_package
     internal partial struct endpointSliceInformer {}
     internal partial struct endpointSliceTypedInformerAdapter {}
     internal partial struct version {}
-    [GoLocalName("EndpointSliceIndexInformer")] public partial interface EndpointSliceIndexInformerᴅ {}
+    [GoLocalName("EndpointSliceIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.discovery.v1beta1_package.EndpointSlice>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.discovery.v1beta1_package.EndpointSlice>>>))] public partial interface EndpointSliceIndexInformerᴅ {}
     public partial interface EndpointSliceInformer {}
     public partial interface Interface {}
     public partial interface TypedEndpointSliceInformer {}
@@ -137,10 +137,10 @@ public static partial class v1beta1_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1beta1ᴛendpointSliceInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref endpointSliceInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<endpointSliceInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static EndpointSliceIndexInformer TypedInformer(this ж<endpointSliceInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static discoveryv1beta1.EndpointSliceLister Lister(this ж<endpointSliceInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref endpointSliceInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<endpointSliceInformer> Ꮡf) => v1beta1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static EndpointSliceIndexInformer TypedInformer(this ж<endpointSliceInformer> Ꮡf) => v1beta1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static discoveryv1beta1.EndpointSliceLister Lister(this ж<endpointSliceInformer> Ꮡf) => v1beta1_package.Lister⁔(Ꮡf);
 }
 partial class v1beta1ᴛendpointSliceTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static EndpointSliceIndexInformer TypedInformer(this ref endpointSliceTypedInformerAdapter a) => v1beta1_package.TypedInformer⁔(ref a);

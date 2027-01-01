@@ -295,13 +295,13 @@ internal static schema.Atom /*a*/ convertPrimitive(@string typ, @string format) 
 internal static (schema.ElementRelationship, slice<@string>, error) getListElementRelationship(map<@string, any> ext) {
     var (val, ok) = ext["x-kubernetes-list-type", ꟷ]; if (ok) {
         switch (val) {
-        case var ᴛ when AreEqual(ᴛ, (@string)("atomic"u8)): {
+        case var ᴛ when AreEqual(ᴛ, "atomic"u8): {
             return (schema.Atomic, default, default);
         }
-        case var ᴛ when AreEqual(ᴛ, (@string)("set"u8)): {
+        case var ᴛ when AreEqual(ᴛ, "set"u8): {
             return (schema.Associative, default, default);
         }
-        case var ᴛ when AreEqual(ᴛ, (@string)("map"u8)): {
+        case var ᴛ when AreEqual(ᴛ, "map"u8): {
             var (keys, okΔ2) = ext["x-kubernetes-list-map-keys", ꟷ];
 
             if (!okΔ2) {
@@ -321,7 +321,7 @@ internal static (schema.ElementRelationship, slice<@string>, error) getListEleme
 
     } else if (ext["x-kubernetes-patch-strategy", ꟷ] is (var valΔ1, true)) {
         switch (valΔ1) {
-        case var ᴛ when AreEqual(ᴛ, (@string)("merge"u8)) || AreEqual(ᴛ, (@string)("merge,retainKeys"u8)): {
+        case var ᴛ when AreEqual(ᴛ, "merge"u8) || AreEqual(ᴛ, "merge,retainKeys"u8): {
             var (key, okΔ6) = ext["x-kubernetes-patch-merge-key", ꟷ]; if (okΔ6) {
                 var (keyName, okΔ7) = key._<@string>(ᐧ);
 
@@ -333,7 +333,7 @@ internal static (schema.ElementRelationship, slice<@string>, error) getListEleme
             }
             return (schema.Associative, default, default);
         }
-        case var ᴛ when AreEqual(ᴛ, (@string)("retainKeys"u8)): {
+        case var ᴛ when AreEqual(ᴛ, "retainKeys"u8): {
             return (schema.Atomic, default, default);
         }
         default: {
@@ -352,10 +352,10 @@ internal static (schema.ElementRelationship, error) getMapElementRelationship(ma
     }
 
     switch (val) {
-    case var ᴛ when AreEqual(ᴛ, (@string)("atomic"u8)): {
+    case var ᴛ when AreEqual(ᴛ, "atomic"u8): {
         return (schema.Atomic, default);
     }
-    case var ᴛ when AreEqual(ᴛ, (@string)("granular"u8)): {
+    case var ᴛ when AreEqual(ᴛ, "granular"u8): {
         return (schema.Separable, default);
     }
     default: {

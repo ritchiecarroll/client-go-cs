@@ -185,7 +185,7 @@ internal static ж<schema.Map> parseObject⁔(/*this*/ ж<convert> Ꮡc, ж<spec
 
             return new schema.TypeRef();
         } else if (Ꮡs.Value.AdditionalProperties.Schema != nil) {
-            return Ꮡc.Value.makeOpenAPIRef(Ꮡs.Value.AdditionalProperties.Schema);
+            return Ꮡc.makeOpenAPIRef(Ꮡs.Value.AdditionalProperties.Schema);
         } else if (Ꮡs.Value.AdditionalProperties.Allows) {
             return new schema.TypeRef(
                 NamedType: ᏑdeducedName
@@ -220,7 +220,7 @@ internal static ж<schema.List> parseList⁔(/*this*/ ж<convert> Ꮡc, ж<spec.
     ref var elementType = ref heap<schema.TypeRef>(func([GoFunc("(*convert).parseList.func1")] schema.TypeRef () => {
         if (Ꮡs.Value.Items != nil) {
             if (Ꮡs.Value.Items.Schema == nil || Ꮡs.Value.Items.Len() != 1) {
-                Ꮡc.Value.reportError("structural schema arrays must have exactly one member subtype");
+                Ꮡc.reportError("structural schema arrays must have exactly one member subtype");
                 return new schema.TypeRef(
                     NamedType: ᏑdeducedName
                 );
@@ -230,9 +230,9 @@ internal static ж<schema.List> parseList⁔(/*this*/ ж<convert> Ꮡc, ж<spec.
             if (subSchema == nil) {
                 subSchema = Ꮡ(Ꮡs.Value.Items.Schemas, 0);
             }
-            return Ꮡc.Value.makeOpenAPIRef(subSchema);
+            return Ꮡc.makeOpenAPIRef(subSchema);
         } else if (len(Ꮡs.Value.Type) > 0 && len(Ꮡs.Value.Type[0]) > 0) {
-            Ꮡc.Value.reportError("`items` must be specified on arrays");
+            Ꮡc.reportError("`items` must be specified on arrays");
         }
 
         return new schema.TypeRef(

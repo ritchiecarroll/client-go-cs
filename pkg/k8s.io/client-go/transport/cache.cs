@@ -96,7 +96,7 @@ internal static partial (http.RoundTripper, error) get⁔(/*this*/ ж<tlsTranspo
         c.mu.Lock();
         defer(Ꮡc.Ꮡmu.Unlock, ref ᒐ);
         defer([GoFunc("(*tlsTransportCache).get.func1")] () => {
-            var evalᴛ1 = Ꮡc.Value.lenLocked();
+            var evalᴛ1 = Ꮡc.lenLocked();
             metrics.TransportCacheEntries.Observe(evalᴛ1);
         }, ref ᒐ);
 
@@ -206,7 +206,7 @@ internal static partial (http.RoundTripper, error) get⁔(/*this*/ ж<tlsTranspo
             }
             delete(Ꮡc.Value.transports, keyΔ1);
             transportCacheGCCallsʗ1.Increment("deleted");
-            transportCacheEntriesʗ1.Observe(Ꮡc.Value.lenLocked());
+            transportCacheEntriesʗ1.Observe(Ꮡc.lenLocked());
         } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); } finally { ᒐ.Run(); } }, key, new object?[] { Ꮡc, transportCacheGCCalls, transportCacheEntries }, new object?[] { wp });
     }
 

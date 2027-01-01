@@ -78,7 +78,7 @@ public static partial class v1beta1_package
     // <TypeAccessibility>
     internal partial struct runtimeClasses {}
     public partial interface NodeV1beta1Interface {}
-    [GoLocalName("RuntimeClassExpansion")] public partial interface RuntimeClassExpansionᴅ {}
+    [GoLocalName("RuntimeClassExpansion", Stored = typeof(object))] public partial interface RuntimeClassExpansionᴅ {}
     public partial interface RuntimeClassInterface {}
     public partial interface RuntimeClassesGetter {}
     public partial struct NodeV1beta1Client {}

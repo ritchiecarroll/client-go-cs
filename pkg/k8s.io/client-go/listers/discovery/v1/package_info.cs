@@ -77,9 +77,9 @@ public static partial class v1_package
     internal partial struct endpointSliceLister {}
     internal partial struct endpointSliceNamespaceLister {}
     public partial interface EndpointSliceLister {}
-    [GoLocalName("EndpointSliceListerExpansion")] public partial interface EndpointSliceListerExpansionᴅ {}
+    [GoLocalName("EndpointSliceListerExpansion", Stored = typeof(object))] public partial interface EndpointSliceListerExpansionᴅ {}
     public partial interface EndpointSliceNamespaceLister {}
-    [GoLocalName("EndpointSliceNamespaceListerExpansion")] public partial interface EndpointSliceNamespaceListerExpansionᴅ {}
+    [GoLocalName("EndpointSliceNamespaceListerExpansion", Stored = typeof(object))] public partial interface EndpointSliceNamespaceListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

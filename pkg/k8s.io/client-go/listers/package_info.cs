@@ -119,6 +119,6 @@ public static partial class listers_package
 // <MethodForwarders>
 partial class listersᴛResourceIndexer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<T> ret, error err) List<T>(this ResourceIndexer<T> l, labels.Selector selector) => listers_package.List⁔<T>(l, selector);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (T, error) Get<T>(this ResourceIndexer<T> l, @string name) => listers_package.Get⁔<T>(l, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (T, error) Get<T>(this ResourceIndexer<T> l, @string name) => listers_package.Get⁔<T>(l, name);
 }
 // </MethodForwarders>

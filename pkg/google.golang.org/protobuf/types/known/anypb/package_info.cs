@@ -124,11 +124,11 @@ public static partial class anypb_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class anypbᴛAny {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool MessageIs(this ж<Any> Ꮡx, protoreflect.ProtoMessage m) => anypb_package.MessageIs⁔(Ꮡx, m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool MessageIs(this ж<Any> Ꮡx, protoreflect.ProtoMessage m) => anypb_package.MessageIs⁔(Ꮡx, m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.FullName MessageName(this ж<Any> Ꮡx) => anypb_package.MessageName⁔(Ꮡx);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error MarshalFrom(this ж<Any> Ꮡx, protoreflect.ProtoMessage m) => anypb_package.MarshalFrom⁔(Ꮡx, m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error UnmarshalTo(this ж<Any> Ꮡx, protoreflect.ProtoMessage m) => anypb_package.UnmarshalTo⁔(Ꮡx, m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (protoreflect.ProtoMessage, error) UnmarshalNew(this ж<Any> Ꮡx) => anypb_package.UnmarshalNew⁔(Ꮡx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error MarshalFrom(this ж<Any> Ꮡx, protoreflect.ProtoMessage m) => anypb_package.MarshalFrom⁔(Ꮡx, m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error UnmarshalTo(this ж<Any> Ꮡx, protoreflect.ProtoMessage m) => anypb_package.UnmarshalTo⁔(Ꮡx, m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (protoreflect.ProtoMessage, error) UnmarshalNew(this ж<Any> Ꮡx) => anypb_package.UnmarshalNew⁔(Ꮡx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Reset(this ж<Any> Ꮡx) => anypb_package.Reset⁔(Ꮡx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string String(this ж<Any> Ꮡx) => anypb_package.String⁔(Ꮡx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void ProtoMessage(this ref Any _) => anypb_package.ProtoMessage⁔(ref _);

@@ -154,10 +154,10 @@ public static partial class json_package
 // <MethodForwarders>
 partial class jsonᴛSerializer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (runtime.Object, ж<schema.GroupVersionKind>, error) Decode(this ref Serializer s, slice<byte> originalData, ж<schema.GroupVersionKind> Ꮡgvk, runtime.Object into) => json_package.Decode⁔(ref s, originalData, Ꮡgvk, into);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Encode(this ж<Serializer> Ꮡs, runtime.Object obj, io.Writer w) => json_package.Encode⁔(Ꮡs, obj, w);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error doEncode(this ref Serializer s, runtime.Object obj, io.Writer w) => json_package.doEncode⁔(ref s, obj, w);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Encode(this ж<Serializer> Ꮡs, runtime.Object obj, io.Writer w) => json_package.Encode⁔(Ꮡs, obj, w);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error doEncode(this ref Serializer s, runtime.Object obj, io.Writer w) => json_package.doEncode⁔(ref s, obj, w);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsStrict(this ref Serializer s) => json_package.IsStrict⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<error> strictErrs, error err) unmarshal(this ref Serializer s, runtime.Object into, slice<byte> data, slice<byte> originalData) => json_package.unmarshal⁔(ref s, into, data, originalData);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (slice<error> strictErrs, error err) unmarshal(this ref Serializer s, runtime.Object into, slice<byte> data, slice<byte> originalData) => json_package.unmarshal⁔(ref s, into, data, originalData);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static runtime.Identifier Identifier(this ref Serializer s) => json_package.Identifier⁔(ref s);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (bool ok, bool unknown, error err) RecognizesData(this ref Serializer s, slice<byte> data) => json_package.RecognizesData⁔(ref s, data);
 }
@@ -169,15 +169,15 @@ partial class jsonᴛjsonFramer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static io.ReadCloser NewFrameReader(this jsonFramer _, io.ReadCloser r) => json_package.NewFrameReader⁔(_, r);
 }
 partial class jsonᴛstreamEncoder {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error encodeList(this ref streamEncoder e, metav1.TypeMeta typeMeta, metav1.ListMeta listMeta, slice<runtime.Object> items) => json_package.encodeList⁔(ref e, typeMeta, listMeta, items);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error encodeList(this ref streamEncoder e, metav1.TypeMeta typeMeta, metav1.ListMeta listMeta, slice<runtime.Object> items) => json_package.encodeList⁔(ref e, typeMeta, listMeta, items);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error /*err*/ encodeItemsObjectSlice(this ref streamEncoder e, slice<runtime.Object> items) => json_package.encodeItemsObjectSlice⁔(ref e, items);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error encodeUnstructuredList(this ref streamEncoder e, ж<unstructured.UnstructuredList> Ꮡlist) => json_package.encodeUnstructuredList⁔(ref e, Ꮡlist);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error /*err*/ encodeItemsUnstructuredSlice(this ref streamEncoder e, slice<unstructured.Unstructured> items, slice<byte> suffix) => json_package.encodeItemsUnstructuredSlice⁔(ref e, items, suffix);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error /*err*/ encodeKeyValuePair(this ref streamEncoder e, @string key, any value, slice<byte> suffix) => json_package.encodeKeyValuePair⁔(ref e, key, value, suffix);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error encodeValue(this ref streamEncoder e, any value, slice<byte> suffix) => json_package.encodeValue⁔(ref e, value, suffix);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error encodeValue(this ref streamEncoder e, any value, slice<byte> suffix) => json_package.encodeValue⁔(ref e, value, suffix);
 }
 partial class jsonᴛyamlFrameWriter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint n, error err) Write(this yamlFrameWriter w, slice<byte> data) => json_package.Write⁔(w, data);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint n, error err) Write(this yamlFrameWriter w, slice<byte> data) => json_package.Write⁔(w, data);
 }
 partial class jsonᴛyamlFramer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static io.Writer NewFrameWriter(this yamlFramer _, io.Writer w) => json_package.NewFrameWriter⁔(_, w);

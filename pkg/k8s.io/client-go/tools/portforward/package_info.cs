@@ -175,50 +175,50 @@ public static partial class portforward_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class portforwardᴛFallbackDialer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (httpstream.Connection, @string, error) Dial(this ref FallbackDialer f, params ꓸꓸꓸstring protocolsʗp) => portforward_package.Dial⁔(ref f, protocolsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (httpstream.Connection, @string, error) Dial(this ref FallbackDialer f, params ꓸꓸꓸstring protocolsʗp) => portforward_package.Dial⁔(ref f, protocolsʗp);
 }
 partial class portforwardᴛPortForwarder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error ForwardPorts(this ж<PortForwarder> Ꮡpf) => portforward_package.ForwardPorts⁔(Ꮡpf);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error forward(this ж<PortForwarder> Ꮡpf) => portforward_package.forward⁔(Ꮡpf);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error listenOnPort(this ж<PortForwarder> Ꮡpf, ж<ForwardedPort> Ꮡport) => portforward_package.listenOnPort⁔(Ꮡpf, Ꮡport);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error listenOnPortAndAddress(this ж<PortForwarder> Ꮡpf, ж<ForwardedPort> Ꮡport, @string protocol, @string address) => portforward_package.listenOnPortAndAddress⁔(Ꮡpf, Ꮡport, protocol, address);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (net.Listener, error) getListener(this ref PortForwarder pf, @string protocol, @string hostname, ж<ForwardedPort> Ꮡport) => portforward_package.getListener⁔(ref pf, protocol, hostname, Ꮡport);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void waitForConnection(this ж<PortForwarder> Ꮡpf, net.Listener listener, ForwardedPort port) => portforward_package.waitForConnection⁔(Ꮡpf, listener, port);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error listenOnPortAndAddress(this ж<PortForwarder> Ꮡpf, ж<ForwardedPort> Ꮡport, @string protocol, @string address) => portforward_package.listenOnPortAndAddress⁔(Ꮡpf, Ꮡport, protocol, address);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (net.Listener, error) getListener(this ref PortForwarder pf, @string protocol, @string hostname, ж<ForwardedPort> Ꮡport) => portforward_package.getListener⁔(ref pf, protocol, hostname, Ꮡport);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void waitForConnection(this ж<PortForwarder> Ꮡpf, net.Listener listener, ForwardedPort port) => portforward_package.waitForConnection⁔(Ꮡpf, listener, port);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint nextRequestID(this ж<PortForwarder> Ꮡpf) => portforward_package.nextRequestID⁔(Ꮡpf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void handleConnection(this ж<PortForwarder> Ꮡpf, net.Conn conn, ForwardedPort port) => portforward_package.handleConnection⁔(Ꮡpf, conn, port);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void handleConnection(this ж<PortForwarder> Ꮡpf, net.Conn conn, ForwardedPort port) => portforward_package.handleConnection⁔(Ꮡpf, conn, port);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Close(this ref PortForwarder pf) => portforward_package.Close⁔(ref pf);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<ForwardedPort>, error) GetPorts(this ref PortForwarder pf) => portforward_package.GetPorts⁔(ref pf);
 }
 partial class portforwardᴛStreamingFallbackDialer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (streamhttp.Connection, @string, error) Dial(this ref StreamingFallbackDialer f, params ꓸꓸꓸstring protocolsʗp) => portforward_package.Dial⁔(ref f, protocolsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (streamhttp.Connection, @string, error) Dial(this ref StreamingFallbackDialer f, params ꓸꓸꓸstring protocolsʗp) => portforward_package.Dial⁔(ref f, protocolsʗp);
 }
 partial class portforwardᴛTunnelingConnection {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (nint len, error err) Read(this ж<TunnelingConnection> Ꮡc, slice<byte> p) => portforward_package.Read⁔(Ꮡc, p);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (nint n, error err) Write(this ж<TunnelingConnection> Ꮡc, slice<byte> p) => portforward_package.Write⁔(Ꮡc, p);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Close(this ж<TunnelingConnection> Ꮡc) => portforward_package.Close⁔(Ꮡc);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static net.Addr LocalAddr(this ref TunnelingConnection c) => portforward_package.LocalAddr⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static net.Addr RemoteAddr(this ref TunnelingConnection c) => portforward_package.RemoteAddr⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static net.Addr LocalAddr(this ref TunnelingConnection c) => portforward_package.LocalAddr⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static net.Addr RemoteAddr(this ref TunnelingConnection c) => portforward_package.RemoteAddr⁔(ref c);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error SetDeadline(this ref TunnelingConnection c, time.Time t) => portforward_package.SetDeadline⁔(ref c, t);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error SetReadDeadline(this ref TunnelingConnection c, time.Time t) => portforward_package.SetReadDeadline⁔(ref c, t);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error SetReadDeadline(this ref TunnelingConnection c, time.Time t) => portforward_package.SetReadDeadline⁔(ref c, t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error SetWriteDeadline(this ref TunnelingConnection c, time.Time t) => portforward_package.SetWriteDeadline⁔(ref c, t);
 }
 partial class portforwardᴛcompatConnectionAdapter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (httpstream.Stream, error) CreateStream(this ref compatConnectionAdapter c, http.Header headers) => portforward_package.CreateStream⁔(ref c, headers);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref compatConnectionAdapter c) => portforward_package.Close⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static /*<-*/channel<bool> CloseChan(this ref compatConnectionAdapter c) => portforward_package.CloseChan⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void SetIdleTimeout(this ref compatConnectionAdapter c, time.Duration timeout) => portforward_package.SetIdleTimeout⁔(ref c, timeout);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (httpstream.Stream, error) CreateStream(this ref compatConnectionAdapter c, http.Header headers) => portforward_package.CreateStream⁔(ref c, headers);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref compatConnectionAdapter c) => portforward_package.Close⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static /*<-*/channel<bool> CloseChan(this ref compatConnectionAdapter c) => portforward_package.CloseChan⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void SetIdleTimeout(this ref compatConnectionAdapter c, time.Duration timeout) => portforward_package.SetIdleTimeout⁔(ref c, timeout);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void RemoveStreams(this ref compatConnectionAdapter c, params ꓸꓸꓸhttpstreamꓸStream streamsʗp) => portforward_package.RemoveStreams⁔(ref c, streamsʗp);
 }
 partial class portforwardᴛcompatDialerAdapter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (httpstream.Connection, @string, error) Dial(this ref compatDialerAdapter d, params ꓸꓸꓸstring protocolsʗp) => portforward_package.Dial⁔(ref d, protocolsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (httpstream.Connection, @string, error) Dial(this ref compatDialerAdapter d, params ꓸꓸꓸstring protocolsʗp) => portforward_package.Dial⁔(ref d, protocolsʗp);
 }
 partial class portforwardᴛcompatStreamAdapter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Read(this ref compatStreamAdapter s, slice<byte> p) => portforward_package.Read⁔(ref s, p);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Write(this ref compatStreamAdapter s, slice<byte> p) => portforward_package.Write⁔(ref s, p);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref compatStreamAdapter s) => portforward_package.Close⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Reset(this ref compatStreamAdapter s) => portforward_package.Reset⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.Header Headers(this ref compatStreamAdapter s) => portforward_package.Headers⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static uint32 Identifier(this ref compatStreamAdapter s) => portforward_package.Identifier⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Read(this ref compatStreamAdapter s, slice<byte> p) => portforward_package.Read⁔(ref s, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Write(this ref compatStreamAdapter s, slice<byte> p) => portforward_package.Write⁔(ref s, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref compatStreamAdapter s) => portforward_package.Close⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Reset(this ref compatStreamAdapter s) => portforward_package.Reset⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static http.Header Headers(this ref compatStreamAdapter s) => portforward_package.Headers⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static uint32 Identifier(this ref compatStreamAdapter s) => portforward_package.Identifier⁔(ref s);
 }
 partial class portforwardᴛstreamingTunnelingDialer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (streamhttp.Connection, @string, error) Dial(this ref streamingTunnelingDialer d, params ꓸꓸꓸstring protocolsʗp) => portforward_package.Dial⁔(ref d, protocolsʗp);

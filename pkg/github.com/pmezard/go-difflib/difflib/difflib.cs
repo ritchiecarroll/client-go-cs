@@ -193,7 +193,7 @@ internal static slice<Match> GetMatchingBlocks⁔(/*this*/ ж<SequenceMatcher> �
 
     ref var matchBlocks = ref heap<Func<nint, nint, nint, nint, slice<Match>, slice<Match>>>(out var ᏑmatchBlocks);
     matchBlocks = [GoFunc("(*SequenceMatcher).GetMatchingBlocks.func1")] (nint alo, nint ahi, nint blo, nint bhi, slice<Match> matchedΔ1) => {
-        var match = Ꮡm.Value.findLongestMatch(alo, ahi, blo, bhi);
+        var match = Ꮡm.findLongestMatch(alo, ahi, blo, bhi);
         nint i = match.A;
         nint j = match.B;
         nint k = match.Size;

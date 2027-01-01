@@ -105,10 +105,10 @@ public static partial class v1alpha3_package
     internal partial struct resourcePoolStatusRequestInformer {}
     internal partial struct resourcePoolStatusRequestTypedInformerAdapter {}
     internal partial struct version {}
-    [GoLocalName("DeviceTaintRuleIndexInformer")] public partial interface DeviceTaintRuleIndexInformerᴅ {}
+    [GoLocalName("DeviceTaintRuleIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.resource.v1alpha3_package.DeviceTaintRule>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.resource.v1alpha3_package.DeviceTaintRule>>>))] public partial interface DeviceTaintRuleIndexInformerᴅ {}
     public partial interface DeviceTaintRuleInformer {}
     public partial interface Interface {}
-    [GoLocalName("ResourcePoolStatusRequestIndexInformer")] public partial interface ResourcePoolStatusRequestIndexInformerᴅ {}
+    [GoLocalName("ResourcePoolStatusRequestIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.resource.v1alpha3_package.ResourcePoolStatusRequest>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.resource.v1alpha3_package.ResourcePoolStatusRequest>>>))] public partial interface ResourcePoolStatusRequestIndexInformerᴅ {}
     public partial interface ResourcePoolStatusRequestInformer {}
     public partial interface TypedDeviceTaintRuleInformer {}
     public partial interface TypedResourcePoolStatusRequestInformer {}
@@ -155,19 +155,19 @@ public static partial class v1alpha3_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1alpha3ᴛdeviceTaintRuleInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref deviceTaintRuleInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha3_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<deviceTaintRuleInformer> Ꮡf) => v1alpha3_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static DeviceTaintRuleIndexInformer TypedInformer(this ж<deviceTaintRuleInformer> Ꮡf) => v1alpha3_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static resourcev1alpha3.DeviceTaintRuleLister Lister(this ж<deviceTaintRuleInformer> Ꮡf) => v1alpha3_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref deviceTaintRuleInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha3_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<deviceTaintRuleInformer> Ꮡf) => v1alpha3_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static DeviceTaintRuleIndexInformer TypedInformer(this ж<deviceTaintRuleInformer> Ꮡf) => v1alpha3_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static resourcev1alpha3.DeviceTaintRuleLister Lister(this ж<deviceTaintRuleInformer> Ꮡf) => v1alpha3_package.Lister⁔(Ꮡf);
 }
 partial class v1alpha3ᴛdeviceTaintRuleTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static DeviceTaintRuleIndexInformer TypedInformer(this ref deviceTaintRuleTypedInformerAdapter a) => v1alpha3_package.TypedInformer⁔(ref a);
 }
 partial class v1alpha3ᴛresourcePoolStatusRequestInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref resourcePoolStatusRequestInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha3_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<resourcePoolStatusRequestInformer> Ꮡf) => v1alpha3_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ResourcePoolStatusRequestIndexInformer TypedInformer(this ж<resourcePoolStatusRequestInformer> Ꮡf) => v1alpha3_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static resourcev1alpha3.ResourcePoolStatusRequestLister Lister(this ж<resourcePoolStatusRequestInformer> Ꮡf) => v1alpha3_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref resourcePoolStatusRequestInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha3_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<resourcePoolStatusRequestInformer> Ꮡf) => v1alpha3_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ResourcePoolStatusRequestIndexInformer TypedInformer(this ж<resourcePoolStatusRequestInformer> Ꮡf) => v1alpha3_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static resourcev1alpha3.ResourcePoolStatusRequestLister Lister(this ж<resourcePoolStatusRequestInformer> Ꮡf) => v1alpha3_package.Lister⁔(Ꮡf);
 }
 partial class v1alpha3ᴛresourcePoolStatusRequestTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ResourcePoolStatusRequestIndexInformer TypedInformer(this ref resourcePoolStatusRequestTypedInformerAdapter a) => v1alpha3_package.TypedInformer⁔(ref a);

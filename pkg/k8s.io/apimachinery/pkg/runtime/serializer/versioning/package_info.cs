@@ -116,7 +116,7 @@ public static partial class versioning_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class versioningᴛcodec {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, ж<schema.GroupVersionKind>, error) Decode(this ref codec c, slice<byte> data, ж<schema.GroupVersionKind> ᏑdefaultGVK, runtime.Object into) => versioning_package.Decode⁔(ref c, data, ᏑdefaultGVK, into);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Object, ж<schema.GroupVersionKind>, error) Decode(this ref codec c, slice<byte> data, ж<schema.GroupVersionKind> ᏑdefaultGVK, runtime.Object into) => versioning_package.Decode⁔(ref c, data, ᏑdefaultGVK, into);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error EncodeWithAllocator(this ж<codec> Ꮡc, runtime.Object obj, io.Writer w, runtime.MemoryAllocator memAlloc) => versioning_package.EncodeWithAllocator⁔(Ꮡc, obj, w, memAlloc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Encode(this ж<codec> Ꮡc, runtime.Object obj, io.Writer w) => versioning_package.Encode⁔(Ꮡc, obj, w);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error encode(this ж<codec> Ꮡc, runtime.Object obj, io.Writer w, runtime.MemoryAllocator memAlloc) => versioning_package.encode⁔(Ꮡc, obj, w, memAlloc);

@@ -528,7 +528,7 @@ internal static partial bool checkStreamFrame⁔(/*this*/ ж<Connection> Ꮡs, �
     var validationErr = s.validateStreamId(frame.StreamId);
     if (validationErr != nil) {
         goǃ([GoFunc("(*Connection).checkStreamFrame.func1")] () => {
-            var resetErr = Ꮡs.Value.sendResetFrame(spdy.ProtocolError, Ꮡframe.Value.StreamId);
+            var resetErr = Ꮡs.sendResetFrame(spdy.ProtocolError, Ꮡframe.Value.StreamId);
             if (resetErr != nil) {
                 debugMessage("reset error: %s", resetErr);
             }

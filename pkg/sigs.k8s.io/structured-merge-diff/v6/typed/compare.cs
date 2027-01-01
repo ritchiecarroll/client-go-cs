@@ -338,7 +338,7 @@ internal static ValidationErrors compareListItem⁔(/*this*/ ref compareWalker w
     w2.lhs = lChild;
     w2.rhs = rChild;
     var peʗ1 = pe;
-    var errs = w2.compare(() => peʗ1.String());
+    var errs = w2.compare([GoWrapper("PathElement.String-fm", "sigs.k8s.io/structured-merge-diff/v6/fieldpath")] () => peʗ1.String());
     w.finishDescent(w2);
     return errs;
 }
@@ -395,7 +395,7 @@ internal static ValidationErrors /*errs*/ visitMapItem⁔(/*this*/ ref compareWa
     w2.lhs = lhs;
     w2.rhs = rhs;
     var peʗ1 = pe;
-    errs = appendꓸꓸꓸ(errs, w2.compare(() => peʗ1.String()));
+    errs = appendꓸꓸꓸ(errs, w2.compare([GoWrapper("PathElement.String-fm", "sigs.k8s.io/structured-merge-diff/v6/fieldpath")] () => peʗ1.String()));
     w.finishDescent(w2);
     return errs;
 }
@@ -408,7 +408,7 @@ internal static ValidationErrors /*errs*/ visitMapItems⁔(/*this*/ ж<compareWa
 
     var outʗ1 = @out;
     value.MapZipUsing(w.allocator, lhs, rhs, value.Unordered, [GoFunc("(*compareWalker).visitMapItems.func1")] (@string key, value.Value lhsValue, value.Value rhsValue) => {
-        var evalᴛ1 = Ꮡw.Value.visitMapItem(t, outʗ1, key, lhsValue, rhsValue);
+        var evalᴛ1 = Ꮡw.visitMapItem(t, outʗ1, key, lhsValue, rhsValue);
         errs = appendꓸꓸꓸ(errs, evalᴛ1);
         return true;
     });

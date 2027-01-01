@@ -66,7 +66,8 @@ internal static ж<cacheEntry<T>> newCacheEntry⁔<T>(/*this*/ ref Lazy<T> z) {
 internal static void Notify⁔<T>(/*this*/ ж<Lazy<T>> Ꮡz) {
     ref var z = ref Ꮡz.DerefOrNull();
 
-    Ꮡz.Ꮡcache.Swap(z.newCacheEntry());
+    var evalᴛ1 = z.newCacheEntry();
+    Ꮡz.Ꮡcache.Swap(evalᴛ1);
 }
 
 internal static (T, error) Get⁔<T>(/*this*/ ж<Lazy<T>> Ꮡz) {

@@ -176,9 +176,9 @@ partial class strategicpatchᴛPatchMeta {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void SetPatchMergeKey(this ref PatchMeta pm, @string pmk) => strategicpatch_package.SetPatchMergeKey⁔(ref pm, pmk);
 }
 partial class strategicpatchᴛPatchMetaFromOpenAPI {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (LookupPatchMeta, PatchMeta, error) LookupPatchMetadataForStruct(this PatchMetaFromOpenAPI s, @string key) => strategicpatch_package.LookupPatchMetadataForStruct⁔(s, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (LookupPatchMeta, PatchMeta, error) LookupPatchMetadataForSlice(this PatchMetaFromOpenAPI s, @string key) => strategicpatch_package.LookupPatchMetadataForSlice⁔(s, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Name(this PatchMetaFromOpenAPI s) => strategicpatch_package.Name⁔(s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (LookupPatchMeta, PatchMeta, error) LookupPatchMetadataForStruct(this PatchMetaFromOpenAPI s, @string key) => strategicpatch_package.LookupPatchMetadataForStruct⁔(s, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (LookupPatchMeta, PatchMeta, error) LookupPatchMetadataForSlice(this PatchMetaFromOpenAPI s, @string key) => strategicpatch_package.LookupPatchMetadataForSlice⁔(s, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Name(this PatchMetaFromOpenAPI s) => strategicpatch_package.Name⁔(s);
 }
 partial class strategicpatchᴛPatchMetaFromOpenAPIV3 {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (PatchMetaFromOpenAPIV3, error) traverse(this PatchMetaFromOpenAPIV3 s, @string key) => strategicpatch_package.traverse⁔(s, key);
@@ -189,7 +189,7 @@ partial class strategicpatchᴛPatchMetaFromOpenAPIV3 {
 partial class strategicpatchᴛPatchMetaFromStruct {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (LookupPatchMeta, PatchMeta, error) LookupPatchMetadataForStruct(this PatchMetaFromStruct s, @string key) => strategicpatch_package.LookupPatchMetadataForStruct⁔(s, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (LookupPatchMeta, PatchMeta, error) LookupPatchMetadataForSlice(this PatchMetaFromStruct s, @string key) => strategicpatch_package.LookupPatchMetadataForSlice⁔(s, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Name(this PatchMetaFromStruct s) => strategicpatch_package.Name⁔(s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Name(this PatchMetaFromStruct s) => strategicpatch_package.Name⁔(s);
 }
 partial class strategicpatchᴛSortableSliceOfMaps {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static nint Len(this SortableSliceOfMaps ss) => strategicpatch_package.Len⁔(ss);
@@ -207,8 +207,8 @@ partial class strategicpatchᴛkindItem {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void VisitPrimitive(this ref kindItem item, ж<openapi.Primitive> Ꮡschema) => strategicpatch_package.VisitPrimitive⁔(ref item, Ꮡschema);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void VisitArray(this ref kindItem item, ж<openapi.Array> Ꮡschema) => strategicpatch_package.VisitArray⁔(ref item, Ꮡschema);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void VisitMap(this ref kindItem item, ж<openapi.Map> Ꮡschema) => strategicpatch_package.VisitMap⁔(ref item, Ꮡschema);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void VisitReference(this ж<kindItem> Ꮡitem, openapi.Reference schema) => strategicpatch_package.VisitReference⁔(Ꮡitem, schema);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void VisitKind(this ref kindItem item, ж<openapi.Kind> Ꮡschema) => strategicpatch_package.VisitKind⁔(ref item, Ꮡschema);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void VisitReference(this ж<kindItem> Ꮡitem, openapi.Reference schema) => strategicpatch_package.VisitReference⁔(Ꮡitem, schema);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void VisitKind(this ref kindItem item, ж<openapi.Kind> Ꮡschema) => strategicpatch_package.VisitKind⁔(ref item, Ꮡschema);
 }
 partial class strategicpatchᴛsliceItem {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Error(this ref sliceItem item) => strategicpatch_package.Error⁔(ref item);
@@ -216,7 +216,7 @@ partial class strategicpatchᴛsliceItem {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void VisitPrimitive(this ref sliceItem item, ж<openapi.Primitive> Ꮡschema) => strategicpatch_package.VisitPrimitive⁔(ref item, Ꮡschema);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void VisitArray(this ref sliceItem item, ж<openapi.Array> Ꮡschema) => strategicpatch_package.VisitArray⁔(ref item, Ꮡschema);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void VisitMap(this ref sliceItem item, ж<openapi.Map> Ꮡschema) => strategicpatch_package.VisitMap⁔(ref item, Ꮡschema);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void VisitReference(this ж<sliceItem> Ꮡitem, openapi.Reference schema) => strategicpatch_package.VisitReference⁔(Ꮡitem, schema);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void VisitKind(this ж<sliceItem> Ꮡitem, ж<openapi.Kind> Ꮡschema) => strategicpatch_package.VisitKind⁔(Ꮡitem, Ꮡschema);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void VisitReference(this ж<sliceItem> Ꮡitem, openapi.Reference schema) => strategicpatch_package.VisitReference⁔(Ꮡitem, schema);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void VisitKind(this ж<sliceItem> Ꮡitem, ж<openapi.Kind> Ꮡschema) => strategicpatch_package.VisitKind⁔(Ꮡitem, Ꮡschema);
 }
 // </MethodForwarders>

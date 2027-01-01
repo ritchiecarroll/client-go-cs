@@ -119,7 +119,7 @@ public static partial class nettesting_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class nettestingᴛHTTPProxyHandler {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void ServeHTTP(this ж<HTTPProxyHandler> Ꮡh, http.ResponseWriter rw, ж<http.Request> Ꮡreq) => nettesting_package.ServeHTTP⁔(Ꮡh, rw, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void ServeHTTP(this ж<HTTPProxyHandler> Ꮡh, http.ResponseWriter rw, ж<http.Request> Ꮡreq) => nettesting_package.ServeHTTP⁔(Ꮡh, rw, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Wait(this ж<HTTPProxyHandler> Ꮡh) => nettesting_package.Wait⁔(Ꮡh);
 }
 // </MethodForwarders>

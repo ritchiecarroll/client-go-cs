@@ -170,7 +170,7 @@ partial class netᴛlistenPortOpener {
 partial class netᴛmultiListener {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (net.Conn, error) Accept(this ref multiListener ml) => net_package.Accept⁔(ref ml);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ж<multiListener> Ꮡml) => net_package.Close⁔(Ꮡml);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static net.Addr Addr(this ref multiListener ml) => net_package.Addr⁔(ref ml);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static net.Addr Addr(this ref multiListener ml) => net_package.Addr⁔(ref ml);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<net.Addr> Addrs(this ref multiListener ml) => net_package.Addrs⁔(ref ml);
 }
 // </MethodForwarders>

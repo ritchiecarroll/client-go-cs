@@ -174,7 +174,7 @@ internal static time.Duration jitter⁔(/*this*/ ref Backoff p, time.Duration de
         return 0;
     }
 
-    return (time.Duration)(int64)(p.rand.Float64() * p.maxJitterFactor * (float64)delay);
+    return (time.Duration)trunc<int64>(p.rand.Float64() * p.maxJitterFactor * (float64)delay);
 }
 
 internal static partial bool hasExpired⁔(/*this*/ ref Backoff p, time.Time eventTime, time.Time lastUpdate, time.Duration maxDuration) {

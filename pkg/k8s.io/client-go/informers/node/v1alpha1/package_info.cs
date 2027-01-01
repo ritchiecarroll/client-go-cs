@@ -93,7 +93,7 @@ public static partial class v1alpha1_package
     internal partial struct runtimeClassTypedInformerAdapter {}
     internal partial struct version {}
     public partial interface Interface {}
-    [GoLocalName("RuntimeClassIndexInformer")] public partial interface RuntimeClassIndexInformerᴅ {}
+    [GoLocalName("RuntimeClassIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.node.v1alpha1_package.RuntimeClass>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.node.v1alpha1_package.RuntimeClass>>>))] public partial interface RuntimeClassIndexInformerᴅ {}
     public partial interface RuntimeClassInformer {}
     public partial interface TypedRuntimeClassInformer {}
     // </TypeAccessibility>
@@ -137,10 +137,10 @@ public static partial class v1alpha1_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1alpha1ᴛruntimeClassInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref runtimeClassInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<runtimeClassInformer> Ꮡf) => v1alpha1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static RuntimeClassIndexInformer TypedInformer(this ж<runtimeClassInformer> Ꮡf) => v1alpha1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nodev1alpha1.RuntimeClassLister Lister(this ж<runtimeClassInformer> Ꮡf) => v1alpha1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref runtimeClassInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<runtimeClassInformer> Ꮡf) => v1alpha1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static RuntimeClassIndexInformer TypedInformer(this ж<runtimeClassInformer> Ꮡf) => v1alpha1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static nodev1alpha1.RuntimeClassLister Lister(this ж<runtimeClassInformer> Ꮡf) => v1alpha1_package.Lister⁔(Ꮡf);
 }
 partial class v1alpha1ᴛruntimeClassTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static RuntimeClassIndexInformer TypedInformer(this ref runtimeClassTypedInformerAdapter a) => v1alpha1_package.TypedInformer⁔(ref a);

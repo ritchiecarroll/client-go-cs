@@ -137,7 +137,7 @@ partial class unstructuredschemeᴛunstructuredNegotiatedSerializer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static runtime.Decoder DecoderToVersion(this unstructuredNegotiatedSerializer s, runtime.Decoder decoder, runtime.GroupVersioner gv) => unstructuredscheme_package.DecoderToVersion⁔(s, decoder, gv);
 }
 partial class unstructuredschemeᴛunstructuredObjectTyper {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<schema.GroupVersionKind>, bool, error) ObjectKinds(this unstructuredObjectTyper t, runtime.Object obj) => unstructuredscheme_package.ObjectKinds⁔(t, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (slice<schema.GroupVersionKind>, bool, error) ObjectKinds(this unstructuredObjectTyper t, runtime.Object obj) => unstructuredscheme_package.ObjectKinds⁔(t, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Recognizes(this unstructuredObjectTyper t, schema.GroupVersionKind gvk) => unstructuredscheme_package.Recognizes⁔(t, gvk);
 }
 // </MethodForwarders>

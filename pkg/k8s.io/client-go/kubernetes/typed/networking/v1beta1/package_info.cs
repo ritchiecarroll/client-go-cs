@@ -92,17 +92,17 @@ public static partial class v1beta1_package
     internal partial struct ingressClasses {}
     internal partial struct ingresses {}
     internal partial struct serviceCIDRs {}
-    [GoLocalName("IPAddressExpansion")] public partial interface IPAddressExpansionᴅ {}
+    [GoLocalName("IPAddressExpansion", Stored = typeof(object))] public partial interface IPAddressExpansionᴅ {}
     public partial interface IPAddressInterface {}
     public partial interface IPAddressesGetter {}
-    [GoLocalName("IngressClassExpansion")] public partial interface IngressClassExpansionᴅ {}
+    [GoLocalName("IngressClassExpansion", Stored = typeof(object))] public partial interface IngressClassExpansionᴅ {}
     public partial interface IngressClassInterface {}
     public partial interface IngressClassesGetter {}
-    [GoLocalName("IngressExpansion")] public partial interface IngressExpansionᴅ {}
+    [GoLocalName("IngressExpansion", Stored = typeof(object))] public partial interface IngressExpansionᴅ {}
     public partial interface IngressInterface {}
     public partial interface IngressesGetter {}
     public partial interface NetworkingV1beta1Interface {}
-    [GoLocalName("ServiceCIDRExpansion")] public partial interface ServiceCIDRExpansionᴅ {}
+    [GoLocalName("ServiceCIDRExpansion", Stored = typeof(object))] public partial interface ServiceCIDRExpansionᴅ {}
     public partial interface ServiceCIDRInterface {}
     public partial interface ServiceCIDRsGetter {}
     public partial struct NetworkingV1beta1Client {}

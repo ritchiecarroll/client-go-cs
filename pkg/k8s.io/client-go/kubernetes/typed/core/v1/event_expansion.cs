@@ -49,9 +49,9 @@ internal static partial (ж<v1.Event>, error) CreateWithEventNamespace⁔(/*this
 internal static partial (ж<v1.Event>, error) CreateWithEventNamespaceWithContext⁔(/*this*/ ref events e, context.Context ctx, ж<v1.Event> Ꮡevent) {
     ref var @event = ref Ꮡevent.DerefOrNull();
 
-    if (e.GetNamespace() != ""u8 && @event.Namespace != e.GetNamespace()) {
-        var evalᴛ1 = e.GetNamespace();
-        return (default, fmt.Errorf("can't create an event with namespace '%v' in namespace '%v'"u8, @event.Namespace, evalᴛ1));
+    if (e.GetNamespace() != ""u8 && ((e.GetNamespace()) is var evalᴛ1 && @event.Namespace != evalᴛ1)) {
+        var evalᴛ2 = e.GetNamespace();
+        return (default, fmt.Errorf("can't create an event with namespace '%v' in namespace '%v'"u8, @event.Namespace, evalᴛ2));
     }
     var result = Ꮡ(new v1.Event());
     var err = e.GetClient().Post().NamespaceIfScoped(@event.Namespace, len(@event.Namespace) > 0).Resource("events").Body(Ꮡevent.OrTypedNil()).Do(ctx).Into(new v1.EventжObject(result));
@@ -65,9 +65,9 @@ internal static partial (ж<v1.Event>, error) UpdateWithEventNamespace⁔(/*this
 internal static partial (ж<v1.Event>, error) UpdateWithEventNamespaceWithContext⁔(/*this*/ ref events e, context.Context ctx, ж<v1.Event> Ꮡevent) {
     ref var @event = ref Ꮡevent.DerefOrNull();
 
-    if (e.GetNamespace() != ""u8 && @event.Namespace != e.GetNamespace()) {
-        var evalᴛ1 = e.GetNamespace();
-        return (default, fmt.Errorf("can't update an event with namespace '%v' in namespace '%v'"u8, @event.Namespace, evalᴛ1));
+    if (e.GetNamespace() != ""u8 && ((e.GetNamespace()) is var evalᴛ1 && @event.Namespace != evalᴛ1)) {
+        var evalᴛ2 = e.GetNamespace();
+        return (default, fmt.Errorf("can't update an event with namespace '%v' in namespace '%v'"u8, @event.Namespace, evalᴛ2));
     }
     var result = Ꮡ(new v1.Event());
     var err = e.GetClient().Put().NamespaceIfScoped(@event.Namespace, len(@event.Namespace) > 0).Resource("events").Name(@event.Name).Body(Ꮡevent.OrTypedNil()).Do(ctx).Into(new v1.EventжObject(result));
@@ -81,9 +81,9 @@ internal static partial (ж<v1.Event>, error) PatchWithEventNamespace⁔(/*this*
 internal static partial (ж<v1.Event>, error) PatchWithEventNamespaceWithContext⁔(/*this*/ ref events e, context.Context ctx, ж<v1.Event> ᏑincompleteEvent, slice<byte> data) {
     ref var incompleteEvent = ref ᏑincompleteEvent.DerefOrNull();
 
-    if (e.GetNamespace() != ""u8 && incompleteEvent.Namespace != e.GetNamespace()) {
-        var evalᴛ1 = e.GetNamespace();
-        return (default, fmt.Errorf("can't patch an event with namespace '%v' in namespace '%v'"u8, incompleteEvent.Namespace, evalᴛ1));
+    if (e.GetNamespace() != ""u8 && ((e.GetNamespace()) is var evalᴛ1 && incompleteEvent.Namespace != evalᴛ1)) {
+        var evalᴛ2 = e.GetNamespace();
+        return (default, fmt.Errorf("can't patch an event with namespace '%v' in namespace '%v'"u8, incompleteEvent.Namespace, evalᴛ2));
     }
     var result = Ꮡ(new v1.Event());
     var err = e.GetClient().Patch(types.StrategicMergePatchType).NamespaceIfScoped(incompleteEvent.Namespace, len(incompleteEvent.Namespace) > 0).Resource("events").Name(incompleteEvent.Name).Body(data).Do(ctx).Into(new v1.EventжObject(result));
@@ -99,9 +99,9 @@ internal static partial (ж<v1.EventList>, error) SearchWithContext⁔(/*this*/ 
     if (err != nil) {
         return (default, err);
     }
-    if (len(e.GetNamespace()) > 0 && refΔ1.Namespace != e.GetNamespace()) {
-        var evalᴛ1 = e.GetNamespace();
-        return (default, fmt.Errorf("won't be able to find any events of namespace '%v' in namespace '%v'"u8, refΔ1.Namespace, evalᴛ1));
+    if (len(e.GetNamespace()) > 0 && ((e.GetNamespace()) is var evalᴛ1 && refΔ1.Namespace != evalᴛ1)) {
+        var evalᴛ2 = e.GetNamespace();
+        return (default, fmt.Errorf("won't be able to find any events of namespace '%v' in namespace '%v'"u8, refΔ1.Namespace, evalᴛ2));
     }
     ref var stringRefKind = ref heap<@string>((@string)refΔ1.Kind, out var ᏑstringRefKind);
     ж<@string> refKind = default;

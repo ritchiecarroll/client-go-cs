@@ -46,7 +46,7 @@ public static partial void HandleCrash(params variadic<Action<any>> additionalHa
     var additionalHandlers = additionalHandlersʗp.sslice();
 
     {
-        var r = recover(); if (r != nil) {
+        var r = recover(GoFrame.IsDeferredCall()); if (r != nil) {
             var additionalHandlersWithContext = new slice<Action<context.Context, any>>(len(additionalHandlers));
             foreach (var (i, handler) in range(additionalHandlers)) {
                 var handlerʗ1 = handler;
@@ -63,7 +63,7 @@ public static partial void HandleCrash(params variadic<Action<any>> additionalHa
 public static partial void HandleCrashWithContext(context.Context ctx, params variadic<Action<context.Context, any>> additionalHandlersʗp) { GoFrame ᒐ = default; try {
     var additionalHandlers = additionalHandlersʗp;
 
-    var r = recover(); if (r != nil) {
+    var r = recover(GoFrame.IsDeferredCall()); if (r != nil) {
         handleCrash(ctx, r, additionalHandlers.ꓸꓸꓸ);
     }
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); } finally { ᒐ.Run(); } }
@@ -71,7 +71,7 @@ public static partial void HandleCrashWithContext(context.Context ctx, params va
 public static partial void HandleCrashWithLogger(logr.Logger logger, params variadic<Action<context.Context, any>> additionalHandlersʗp) { GoFrame ᒐ = default; try {
     var additionalHandlers = additionalHandlersʗp;
 
-    var r = recover(); if (r != nil) {
+    var r = recover(GoFrame.IsDeferredCall()); if (r != nil) {
         var ctx = klog.NewContext(context.Background(), logger);
         handleCrash(ctx, r, additionalHandlers.ꓸꓸꓸ);
     }
@@ -134,7 +134,7 @@ public static @string ErrorToString(error err, @string msg, params ꓸꓸꓸany 
     return result;
 }
 
-public static void HandleError(error err) {
+public static partial void HandleError(error err) {
     if (err == nil) {
         return;
     }
@@ -142,19 +142,19 @@ public static void HandleError(error err) {
     handleError(context.Background(), err, "Unhandled Error");
 }
 
-public static void HandleErrorWithContext(context.Context ctx, error err, @string msg, params ꓸꓸꓸany keysAndValuesʗp) {
+public static partial void HandleErrorWithContext(context.Context ctx, error err, @string msg, params ꓸꓸꓸany keysAndValuesʗp) {
     var keysAndValues = keysAndValuesʗp;
 
     handleError(ctx, err, msg, keysAndValues.ꓸꓸꓸ);
 }
 
-public static void HandleErrorWithLogger(logr.Logger logger, error err, @string msg, params ꓸꓸꓸany keysAndValuesʗp) {
+public static partial void HandleErrorWithLogger(logr.Logger logger, error err, @string msg, params ꓸꓸꓸany keysAndValuesʗp) {
     var keysAndValues = keysAndValuesʗp;
 
     handleError(klog.NewContext(context.Background(), logger), err, msg, keysAndValues.ꓸꓸꓸ);
 }
 
-internal static void handleError(context.Context ctx, error err, @string msg, params ꓸꓸꓸany keysAndValuesʗp) {
+internal static partial void handleError(context.Context ctx, error err, @string msg, params ꓸꓸꓸany keysAndValuesʗp) {
     var keysAndValues = keysAndValuesʗp.slice();
 
     foreach (var (_, fn) in range(ErrorHandlers)) {
@@ -214,7 +214,7 @@ public static partial @string GetCaller() {
 public static partial void RecoverFromPanic(ж<error> Ꮡerr) { GoFrame ᒐ = default; try {
     ref var err = ref Ꮡerr.DerefOrNull();
 
-    var r = recover(); if (r != nil) {
+    var r = recover(GoFrame.IsDeferredCall()); if (r != nil) {
         const nint size = /* 64 << 10 */ 65536;
         var stacktrace = new slice<byte>(size);
         stacktrace = stacktrace.slice(0, runtime.Stack(stacktrace, false));

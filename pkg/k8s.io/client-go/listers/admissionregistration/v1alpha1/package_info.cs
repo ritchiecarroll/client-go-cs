@@ -84,13 +84,13 @@ public static partial class v1alpha1_package
     internal partial struct validatingAdmissionPolicyBindingLister {}
     internal partial struct validatingAdmissionPolicyLister {}
     public partial interface MutatingAdmissionPolicyBindingLister {}
-    [GoLocalName("MutatingAdmissionPolicyBindingListerExpansion")] public partial interface MutatingAdmissionPolicyBindingListerExpansionᴅ {}
+    [GoLocalName("MutatingAdmissionPolicyBindingListerExpansion", Stored = typeof(object))] public partial interface MutatingAdmissionPolicyBindingListerExpansionᴅ {}
     public partial interface MutatingAdmissionPolicyLister {}
-    [GoLocalName("MutatingAdmissionPolicyListerExpansion")] public partial interface MutatingAdmissionPolicyListerExpansionᴅ {}
+    [GoLocalName("MutatingAdmissionPolicyListerExpansion", Stored = typeof(object))] public partial interface MutatingAdmissionPolicyListerExpansionᴅ {}
     public partial interface ValidatingAdmissionPolicyBindingLister {}
-    [GoLocalName("ValidatingAdmissionPolicyBindingListerExpansion")] public partial interface ValidatingAdmissionPolicyBindingListerExpansionᴅ {}
+    [GoLocalName("ValidatingAdmissionPolicyBindingListerExpansion", Stored = typeof(object))] public partial interface ValidatingAdmissionPolicyBindingListerExpansionᴅ {}
     public partial interface ValidatingAdmissionPolicyLister {}
-    [GoLocalName("ValidatingAdmissionPolicyListerExpansion")] public partial interface ValidatingAdmissionPolicyListerExpansionᴅ {}
+    [GoLocalName("ValidatingAdmissionPolicyListerExpansion", Stored = typeof(object))] public partial interface ValidatingAdmissionPolicyListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

@@ -32,7 +32,6 @@ using System.Runtime.CompilerServices;
 // when referenced.
 
 // <ExportedTypeAliases>
-[assembly: GoDynamicTypeLift("696e746572666163657b436c6f736549646c65436f6e6e656374696f6e7328297d", "CloseIdleConnectionsFor_closeIdler")]
 [assembly: GoDynamicTypeLift("6b38732e696f2f6170696d616368696e6572792f706b672f7574696c2f6e65742e636c6f736549646c6572", "CloseIdleConnectionsFor_closeIdler")]
 // </ExportedTypeAliases>
 
@@ -168,7 +167,7 @@ public static partial class net_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class netᴛDialerFunc {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (net.Conn, error) Dial(this DialerFunc fn, ж<http.Request> Ꮡreq) => net_package.Dial⁔(fn, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (net.Conn, error) Dial(this DialerFunc fn, ж<http.Request> Ꮡreq) => net_package.Dial⁔(fn, Ꮡreq);
 }
 partial class netᴛPortRange {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Contains(this ref PortRange pr, nint p) => net_package.Contains⁔(ref pr, p);

@@ -160,6 +160,7 @@ internal static ClientConnPool connPool⁔(/*this*/ ж<Transport> Ꮡt) {
 }
 
 internal static void initConnPool⁔(/*this*/ ж<Transport> Ꮡt) {
+    GoFrame.TakeDeferredCall(); // Go: a recover further down is not the deferred call's
     ref var t = ref Ꮡt.DerefOrNull();
 
     if (t.ConnPool != nil) {
@@ -510,12 +511,12 @@ internal static partial (ж<ClientConn>, error) newClientConn⁔(/*this*/ ж<Tra
 }
 
 internal static void healthCheck⁔(/*this*/ ж<ClientConn> Ꮡcc) { GoFrame ᒐ = default; try {
+    GoFrame.TakeDeferredCall(); // Go: a recover further down is not the deferred call's
     ref var cc = ref Ꮡcc.DerefOrNull();
 
     var pingTimeout = cc.pingTimeout;
     var (ctx, cancel) = context.WithTimeout(context.Background(), pingTimeout);
-    var cancelʗ1 = cancel;
-    defer(() => cancelʗ1(), ref ᒐ, recovers: true);
+    defer((cancel is {} fnᴛ1 ? new Action(fnᴛ1) : null), ref ᒐ, recovers: true);
     cc.vlogf("http2: Transport sending health check");
     var err = Ꮡcc.Ping(ctx);
     if (err != nil) {
@@ -676,6 +677,8 @@ internal static bool tooIdleLocked⁔(/*this*/ ref ClientConn cc) {
 }
 
 internal static void onIdleTimeout⁔(/*this*/ ж<ClientConn> Ꮡcc) {
+    GoFrame.TakeDeferredCall(); // Go: a recover further down is not the deferred call's
+
     Ꮡcc.closeIfIdle();
 }
 
@@ -690,6 +693,8 @@ internal static void closeConn⁔(/*this*/ ж<ClientConn> Ꮡcc) { GoFrame ᒐ =
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); } finally { ᒐ.Run(); } }
 
 internal static partial void forceCloseConn⁔(/*this*/ ref ClientConn cc) {
+    GoFrame.TakeDeferredCall(); // Go: a recover further down is not the deferred call's
+
     var (tc, ok) = cc.tconn._<ж<tls.Conn>>(ᐧ);
     if (!ok) {
         return;
@@ -2301,6 +2306,8 @@ internal static ж<clientStream> streamByID⁔(/*this*/ ж<clientConnReadLoop> �
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); return default; } finally { ᒐ.Run(); } }
 
 internal static void copyTrailers⁔(/*this*/ ref clientStream cs) {
+    GoFrame.TakeDeferredCall(); // Go: a recover further down is not the deferred call's
+
     foreach (var (k, vv) in cs.trailer) {
         var t = cs.resTrailer;
         if (t.ValueSlot == nil) {

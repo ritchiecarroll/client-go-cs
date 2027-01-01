@@ -109,20 +109,20 @@ public static partial class v1beta1_package
     internal partial struct ingresses {}
     internal partial struct networkPolicies {}
     internal partial struct replicaSets {}
-    [GoLocalName("DaemonSetExpansion")] public partial interface DaemonSetExpansionᴅ {}
+    [GoLocalName("DaemonSetExpansion", Stored = typeof(object))] public partial interface DaemonSetExpansionᴅ {}
     public partial interface DaemonSetInterface {}
     public partial interface DaemonSetsGetter {}
     public partial interface DeploymentExpansion {}
     public partial interface DeploymentInterface {}
     public partial interface DeploymentsGetter {}
     public partial interface ExtensionsV1beta1Interface {}
-    [GoLocalName("IngressExpansion")] public partial interface IngressExpansionᴅ {}
+    [GoLocalName("IngressExpansion", Stored = typeof(object))] public partial interface IngressExpansionᴅ {}
     public partial interface IngressInterface {}
     public partial interface IngressesGetter {}
     public partial interface NetworkPoliciesGetter {}
-    [GoLocalName("NetworkPolicyExpansion")] public partial interface NetworkPolicyExpansionᴅ {}
+    [GoLocalName("NetworkPolicyExpansion", Stored = typeof(object))] public partial interface NetworkPolicyExpansionᴅ {}
     public partial interface NetworkPolicyInterface {}
-    [GoLocalName("ReplicaSetExpansion")] public partial interface ReplicaSetExpansionᴅ {}
+    [GoLocalName("ReplicaSetExpansion", Stored = typeof(object))] public partial interface ReplicaSetExpansionᴅ {}
     public partial interface ReplicaSetInterface {}
     public partial interface ReplicaSetsGetter {}
     public partial struct ExtensionsV1beta1Client {}
@@ -175,14 +175,14 @@ partial class v1beta1ᴛExtensionsV1beta1Client {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static rest.Interface RESTClient(this ж<ExtensionsV1beta1Client> Ꮡc) => v1beta1_package.RESTClient⁔(Ꮡc);
 }
 partial class v1beta1ᴛdeployments {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<extensionsv1beta1.Scale> result, error err) GetScale(this ref deployments c, context.Context ctx, @string deploymentName, v1.GetOptions optionsʗp) => v1beta1_package.GetScale⁔(ref c, ctx, deploymentName, optionsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<extensionsv1beta1.Scale> result, error err) UpdateScale(this ref deployments c, context.Context ctx, @string deploymentName, ж<extensionsv1beta1.Scale> Ꮡscale, v1.UpdateOptions optsʗp) => v1beta1_package.UpdateScale⁔(ref c, ctx, deploymentName, Ꮡscale, optsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<extensionsv1beta1.Scale> result, error err) GetScale(this ref deployments c, context.Context ctx, @string deploymentName, v1.GetOptions optionsʗp) => v1beta1_package.GetScale⁔(ref c, ctx, deploymentName, optionsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<extensionsv1beta1.Scale> result, error err) UpdateScale(this ref deployments c, context.Context ctx, @string deploymentName, ж<extensionsv1beta1.Scale> Ꮡscale, v1.UpdateOptions optsʗp) => v1beta1_package.UpdateScale⁔(ref c, ctx, deploymentName, Ꮡscale, optsʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<extensionsv1beta1.Scale> result, error err) ApplyScale(this ref deployments c, context.Context ctx, @string deploymentName, ж<applyconfigurationsextensionsv1beta1.ScaleApplyConfiguration> Ꮡscale, v1.ApplyOptions opts) => v1beta1_package.ApplyScale⁔(ref c, ctx, deploymentName, Ꮡscale, opts);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Rollback(this ref deployments c, context.Context ctx, ж<v1beta1.DeploymentRollback> ᏑdeploymentRollback, metav1.CreateOptions optsʗp) => v1beta1_package.Rollback⁔(ref c, ctx, ᏑdeploymentRollback, optsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Rollback(this ref deployments c, context.Context ctx, ж<v1beta1.DeploymentRollback> ᏑdeploymentRollback, metav1.CreateOptions optsʗp) => v1beta1_package.Rollback⁔(ref c, ctx, ᏑdeploymentRollback, optsʗp);
 }
 partial class v1beta1ᴛreplicaSets {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<extensionsv1beta1.Scale> result, error err) GetScale(this ref replicaSets c, context.Context ctx, @string replicaSetName, v1.GetOptions optionsʗp) => v1beta1_package.GetScale⁔(ref c, ctx, replicaSetName, optionsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<extensionsv1beta1.Scale> result, error err) UpdateScale(this ref replicaSets c, context.Context ctx, @string replicaSetName, ж<extensionsv1beta1.Scale> Ꮡscale, v1.UpdateOptions optsʗp) => v1beta1_package.UpdateScale⁔(ref c, ctx, replicaSetName, Ꮡscale, optsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<extensionsv1beta1.Scale> result, error err) GetScale(this ref replicaSets c, context.Context ctx, @string replicaSetName, v1.GetOptions optionsʗp) => v1beta1_package.GetScale⁔(ref c, ctx, replicaSetName, optionsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<extensionsv1beta1.Scale> result, error err) UpdateScale(this ref replicaSets c, context.Context ctx, @string replicaSetName, ж<extensionsv1beta1.Scale> Ꮡscale, v1.UpdateOptions optsʗp) => v1beta1_package.UpdateScale⁔(ref c, ctx, replicaSetName, Ꮡscale, optsʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<extensionsv1beta1.Scale> result, error err) ApplyScale(this ref replicaSets c, context.Context ctx, @string replicaSetName, ж<applyconfigurationsextensionsv1beta1.ScaleApplyConfiguration> Ꮡscale, v1.ApplyOptions opts) => v1beta1_package.ApplyScale⁔(ref c, ctx, replicaSetName, Ꮡscale, opts);
 }
 // </MethodForwarders>

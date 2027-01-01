@@ -141,8 +141,8 @@ public static partial EventBroadcaster NewBroadcaster(params ꓸꓸꓸBroadcaste
     }
     var haveCtxCancelation = ctx.Done() != nil;
 
-    (eventBroadcaster.cancelationCtx, var eventBroadcasterᴛ1) = context.WithCancel(ctx);
-    eventBroadcaster.cancel = (eventBroadcasterᴛ1 is {} fnᴛ1 ? new Action(fnᴛ1) : null);
+    var (ᴛ1, ᴛ2) = context.WithCancel(ctx);
+    (eventBroadcaster.cancelationCtx, eventBroadcaster.cancel) = (ᴛ1, (ᴛ2 is {} fnᴛ1 ? new Action(fnᴛ1) : null));
 
     if (haveCtxCancelation) {
         var eventBroadcasterʗ1 = eventBroadcaster;
@@ -205,7 +205,7 @@ internal static watch.Interface StartRecordingToSink⁔(/*this*/ ж<eventBroadca
         var eventCorrelatorʗ1 = eventCorrelator;
     return Ꮡe.StartEventWatcher(
         [GoFunc("(*eventBroadcasterImpl).StartRecordingToSink.func1")] (ж<v1.Event> @event) => {
-            Ꮡe.Value.recordToSink(sink, @event, eventCorrelatorʗ1);
+            Ꮡe.recordToSink(sink, @event, eventCorrelatorʗ1);
         });
 }
 
@@ -243,7 +243,7 @@ internal static void recordToSink⁔(/*this*/ ref eventBroadcasterImpl e, EventS
 
         var delay = e.sleepDuration;
         if (tries == 1) {
-            delay = (time.Duration)(int64)((float64)delay * rand.Float64());
+            delay = (time.Duration)trunc<int64>((float64)delay * rand.Float64());
         }
         var selᴛ1 = e.cancelationCtx.Done();
         var selᴛ2 = time.After(delay);

@@ -128,6 +128,6 @@ partial class fakeᴛRESTClient {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Response>, error) @do(this ref RESTClient c, ж<http.Request> Ꮡreq) => fake_package.do⁔(ref c, Ꮡreq);
 }
 partial class fakeᴛroundTripperFunc {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Response>, error) RoundTrip(this roundTripperFunc f, ж<http.Request> Ꮡreq) => fake_package.RoundTrip⁔(f, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<http.Response>, error) RoundTrip(this roundTripperFunc f, ж<http.Request> Ꮡreq) => fake_package.RoundTrip⁔(f, Ꮡreq);
 }
 // </MethodForwarders>

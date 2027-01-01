@@ -22,28 +22,28 @@ using time = time_package;
 partial class duration_package {
 
 public static @string ShortHumanDuration(time.Duration d) {
-    nint seconds = (nint)d.Seconds(); if (seconds < -1) {
+    nint seconds = trunc<nint>(d.Seconds()); if (seconds < -1) {
         return "<invalid>";
     } else if (seconds < 0) {
         return "0s";
     } else if (seconds < 60) {
         return fmt.Sprintf("%ds"u8, seconds);
     } else {
-        nint minutes = (nint)d.Minutes(); if (minutes < 60) {
+        nint minutes = trunc<nint>(d.Minutes()); if (minutes < 60) {
             return fmt.Sprintf("%dm"u8, minutes);
         } else {
-            nint hours = (nint)d.Hours(); if (hours < 24) {
+            nint hours = trunc<nint>(d.Hours()); if (hours < 24) {
                 return fmt.Sprintf("%dh"u8, hours);
             } else if (hours < 24 * 365) {
                 return fmt.Sprintf("%dd"u8, hours / 24);
             }
         }
     }
-    return fmt.Sprintf("%dy"u8, (nint)(d.Hours() / 24D / 365D));
+    return fmt.Sprintf("%dy"u8, trunc<nint>(d.Hours() / 24D / 365D));
 }
 
 public static @string HumanDuration(time.Duration d) {
-    nint seconds = (nint)d.Seconds(); if (seconds < -1) {
+    nint seconds = trunc<nint>(d.Seconds()); if (seconds < -1) {
         return "<invalid>";
     } else if (seconds < 0) {
         return "0s";

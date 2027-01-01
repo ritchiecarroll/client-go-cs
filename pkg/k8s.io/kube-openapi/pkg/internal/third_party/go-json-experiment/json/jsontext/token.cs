@@ -319,7 +319,7 @@ internal static int64 Int⁔(/*this*/ Token t) {
             return minInt64;
         }
         default: {
-            return (int64)fv;
+            return trunc<int64>(fv);
         }}
 
     }
@@ -367,7 +367,7 @@ internal static uint64 Uint⁔(/*this*/ Token t) {
             return minUint64;
         }
         default: {
-            return (uint64)fv;
+            return trunc<uint64>(fv);
         }}
 
     }

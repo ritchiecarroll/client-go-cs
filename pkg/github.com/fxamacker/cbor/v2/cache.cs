@@ -369,7 +369,8 @@ internal static (ж<encodingStructType>, error) getEncodingStructToArrayType(ref
     var encFlds = new encodingFields(len(flds));
     foreach (var (i, f) in range<ж<field>>(flds)) {
         encFlds[i] = Ꮡ(new encodingField(field: f.Value));
-        (encFlds[i].ef, encFlds[i].ief, encFlds[i].izf) = getEncodeFunc(f.typ);
+        var (ᴛ1, ᴛ2, ᴛ3) = getEncodeFunc(f.typ);
+        (encFlds[i].ef, encFlds[i].ief, encFlds[i].izf) = (ᴛ1, ᴛ2, ᴛ3);
         if (encFlds[i].ef == nil) {
             var structTypeΔ1 = Ꮡ(new encodingStructType(err: new UnsupportedTypeErrorжerror(Ꮡ(new UnsupportedTypeError(t)))));
             ᏑencodingStructTypeCache.Store(t, structTypeΔ1.OrTypedNil());

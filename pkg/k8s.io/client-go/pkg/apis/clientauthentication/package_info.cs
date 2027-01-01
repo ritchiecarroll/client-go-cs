@@ -125,7 +125,7 @@ public static partial class clientauthentication_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class clientauthenticationᴛCluster {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void DeepCopyInto(this ж<Cluster> Ꮡin, ж<Cluster> Ꮡout) => clientauthentication_package.DeepCopyInto⁔(Ꮡin, Ꮡout);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void DeepCopyInto(this ж<Cluster> Ꮡin, ж<Cluster> Ꮡout) => clientauthentication_package.DeepCopyInto⁔(Ꮡin, Ꮡout);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Cluster> DeepCopy(this ж<Cluster> Ꮡin) => clientauthentication_package.DeepCopy⁔(Ꮡin);
 }
 partial class clientauthenticationᴛExecCredential {

@@ -64,11 +64,11 @@ internal static Timer Timer⁔(/*this*/ Backoff b) {
     if (b.Steps > 1 || b.Jitter != 0D) {
         var evalᴛ1 = b.DelayFunc();
         var internalClockʗ1 = internalClock;
-        return new variableTimerжTimer(Ꮡ(new variableTimer(@new: (time.Duration p1) => internalClockʗ1.NewTimer(p1), fn: evalᴛ1)));
+        return new variableTimerжTimer(Ꮡ(new variableTimer(@new: [GoWrapper("RealClock.NewTimer-fm", "k8s.io/utils/clock")] (time.Duration p1) => internalClockʗ1.NewTimer(p1), fn: evalᴛ1)));
     }
     if (b.Duration > 0) {
         var internalClockʗ2 = internalClock;
-        return new fixedTimerжTimer(Ꮡ(new fixedTimer(@new: (time.Duration p1) => internalClockʗ2.NewTicker(p1), interval: b.Duration)));
+        return new fixedTimerжTimer(Ꮡ(new fixedTimer(@new: [GoWrapper("RealClock.NewTicker-fm", "k8s.io/utils/clock")] (time.Duration p1) => internalClockʗ2.NewTicker(p1), interval: b.Duration)));
     }
     return newNoopTimer();
 }
@@ -85,7 +85,7 @@ internal static (time.Duration, time.Duration next, nint nextSteps) delay(nint s
     steps--;
 
     if (factor != 0D) {
-        next = (time.Duration)(int64)((float64)duration * factor);
+        next = (time.Duration)trunc<int64>((float64)duration * factor);
         if (cap > 0 && next > cap) {
             next = cap;
             steps = 0;

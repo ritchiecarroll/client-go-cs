@@ -412,7 +412,7 @@ partial class specᴛOperationProps {
     [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining), global::System.Diagnostics.StackTraceHidden, global::System.Diagnostics.DebuggerStepThrough] public static (slice<byte>, error) MarshalJSON(this OperationProps opʗp) => spec_package.MarshalJSON⁔(opʗp);
 }
 partial class specᴛParamProps {
-    [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining), global::System.Diagnostics.StackTraceHidden, global::System.Diagnostics.DebuggerStepThrough] public static (bool ok, error err) FromGnostic(this ref ParamProps k, GnosticCommonParamProps g) => spec_package.FromGnostic⁔(ref k, g);
+    [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.NoInlining), global::System.Diagnostics.StackTraceHidden, global::System.Diagnostics.DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (bool ok, error err) FromGnostic(this ref ParamProps k, GnosticCommonParamProps g) => spec_package.FromGnostic⁔(ref k, g);
 }
 partial class specᴛParameter {
     [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining), global::System.Diagnostics.StackTraceHidden, global::System.Diagnostics.DebuggerStepThrough] public static (bool ok, error err) FromGnostic(this ref Parameter k, ж<openapi_v2.Parameter> Ꮡg) => spec_package.FromGnostic⁔(ref k, Ꮡg);
@@ -554,7 +554,7 @@ partial class specᴛSecuritySchemeProps {
     [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining), global::System.Diagnostics.StackTraceHidden, global::System.Diagnostics.DebuggerStepThrough] public static error FromGnostic(this ref SecuritySchemeProps k, GnosticCommonSecurityDefinition g) => spec_package.FromGnostic⁔(ref k, g);
 }
 partial class specᴛSimpleSchema {
-    [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining), global::System.Diagnostics.StackTraceHidden, global::System.Diagnostics.DebuggerStepThrough] public static error FromGnostic(this ref SimpleSchema k, GnosticSimpleSchema g) => spec_package.FromGnostic⁔(ref k, g);
+    [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.NoInlining), global::System.Diagnostics.StackTraceHidden, global::System.Diagnostics.DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error FromGnostic(this ref SimpleSchema k, GnosticSimpleSchema g) => spec_package.FromGnostic⁔(ref k, g);
 }
 partial class specᴛStringOrArray {
     [global::System.Runtime.CompilerServices.MethodImpl(global::System.Runtime.CompilerServices.MethodImplOptions.AggressiveInlining), global::System.Diagnostics.StackTraceHidden, global::System.Diagnostics.DebuggerStepThrough] public static bool Contains(this StringOrArray s, @string value) => spec_package.Contains⁔(s, value);

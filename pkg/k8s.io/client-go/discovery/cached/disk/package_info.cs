@@ -40,7 +40,6 @@ using System.Runtime.CompilerServices;
 // when referenced.
 
 // <ExportedTypeAliases>
-[assembly: GoDynamicTypeLift("696e746572666163657b43616e63656c52657175657374282a6e65742f687474702e52657175657374297d", "CancelRequest_canceler")]
 [assembly: GoDynamicTypeLift("6b38732e696f2f636c69656e742d676f2f646973636f766572792f6361636865642f6469736b2e63616e63656c6572", "CancelRequest_canceler")]
 // </ExportedTypeAliases>
 
@@ -164,23 +163,23 @@ public static partial class disk_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class diskᴛCachedDiscoveryClient {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<metav1.APIResourceList>, error) ServerResourcesForGroupVersion(this ж<CachedDiscoveryClient> Ꮡd, @string groupVersion) => disk_package.ServerResourcesForGroupVersion⁔(Ꮡd, groupVersion);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<metav1.APIResourceList>, error) ServerResourcesForGroupVersionWithContext(this ж<CachedDiscoveryClient> Ꮡd, context.Context ctx, @string groupVersion) => disk_package.ServerResourcesForGroupVersionWithContext⁔(Ꮡd, ctx, groupVersion);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<metav1.APIResourceList>, error) ServerResourcesForGroupVersion(this ж<CachedDiscoveryClient> Ꮡd, @string groupVersion) => disk_package.ServerResourcesForGroupVersion⁔(Ꮡd, groupVersion);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<metav1.APIResourceList>, error) ServerResourcesForGroupVersionWithContext(this ж<CachedDiscoveryClient> Ꮡd, context.Context ctx, @string groupVersion) => disk_package.ServerResourcesForGroupVersionWithContext⁔(Ꮡd, ctx, groupVersion);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<ж<metav1.APIGroup>>, slice<ж<metav1.APIResourceList>>, error) ServerGroupsAndResources(this ж<CachedDiscoveryClient> Ꮡd) => disk_package.ServerGroupsAndResources⁔(Ꮡd);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<ж<metav1.APIGroup>>, slice<ж<metav1.APIResourceList>>, error) ServerGroupsAndResourcesWithContext(this ж<CachedDiscoveryClient> Ꮡd, context.Context ctx) => disk_package.ServerGroupsAndResourcesWithContext⁔(Ꮡd, ctx);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<metav1.APIGroupList>, error) ServerGroups(this ж<CachedDiscoveryClient> Ꮡd) => disk_package.ServerGroups⁔(Ꮡd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<metav1.APIGroupList>, error) ServerGroupsWithContext(this ж<CachedDiscoveryClient> Ꮡd, context.Context ctx) => disk_package.ServerGroupsWithContext⁔(Ꮡd, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<metav1.APIGroupList>, error) ServerGroups(this ж<CachedDiscoveryClient> Ꮡd) => disk_package.ServerGroups⁔(Ꮡd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<metav1.APIGroupList>, error) ServerGroupsWithContext(this ж<CachedDiscoveryClient> Ꮡd, context.Context ctx) => disk_package.ServerGroupsWithContext⁔(Ꮡd, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, error) getCachedFile(this ж<CachedDiscoveryClient> Ꮡd, @string filename) => disk_package.getCachedFile⁔(Ꮡd, filename);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error writeCachedFile(this ж<CachedDiscoveryClient> Ꮡd, @string filename, runtime.Object obj) => disk_package.writeCachedFile⁔(Ꮡd, filename, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static restclient.Interface RESTClient(this ref CachedDiscoveryClient d) => disk_package.RESTClient⁔(ref d);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static restclient.Interface RESTClient(this ref CachedDiscoveryClient d) => disk_package.RESTClient⁔(ref d);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<ж<metav1.APIResourceList>>, error) ServerPreferredResources(this ж<CachedDiscoveryClient> Ꮡd) => disk_package.ServerPreferredResources⁔(Ꮡd);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<ж<metav1.APIResourceList>>, error) ServerPreferredResourcesWithContext(this ж<CachedDiscoveryClient> Ꮡd, context.Context ctx) => disk_package.ServerPreferredResourcesWithContext⁔(Ꮡd, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<ж<metav1.APIResourceList>>, error) ServerPreferredNamespacedResources(this ж<CachedDiscoveryClient> Ꮡd) => disk_package.ServerPreferredNamespacedResources⁔(Ꮡd);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<ж<metav1.APIResourceList>>, error) ServerPreferredNamespacedResourcesWithContext(this ж<CachedDiscoveryClient> Ꮡd, context.Context ctx) => disk_package.ServerPreferredNamespacedResourcesWithContext⁔(Ꮡd, ctx);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<version.Info>, error) ServerVersion(this ref CachedDiscoveryClient d) => disk_package.ServerVersion⁔(ref d);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<version.Info>, error) ServerVersionWithContext(this ref CachedDiscoveryClient d, context.Context ctx) => disk_package.ServerVersionWithContext⁔(ref d, ctx);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<openapi_v2.Document>, error) OpenAPISchema(this ref CachedDiscoveryClient d) => disk_package.OpenAPISchema⁔(ref d);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<openapi_v2.Document>, error) OpenAPISchemaWithContext(this ref CachedDiscoveryClient d, context.Context ctx) => disk_package.OpenAPISchemaWithContext⁔(ref d, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<version.Info>, error) ServerVersion(this ref CachedDiscoveryClient d) => disk_package.ServerVersion⁔(ref d);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<version.Info>, error) ServerVersionWithContext(this ref CachedDiscoveryClient d, context.Context ctx) => disk_package.ServerVersionWithContext⁔(ref d, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<openapi_v2.Document>, error) OpenAPISchema(this ref CachedDiscoveryClient d) => disk_package.OpenAPISchema⁔(ref d);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<openapi_v2.Document>, error) OpenAPISchemaWithContext(this ref CachedDiscoveryClient d, context.Context ctx) => disk_package.OpenAPISchemaWithContext⁔(ref d, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static openapi.Client OpenAPIV3(this ж<CachedDiscoveryClient> Ꮡd) => disk_package.OpenAPIV3⁔(Ꮡd);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static openapi.ClientWithContext OpenAPIV3WithContext(this ж<CachedDiscoveryClient> Ꮡd, context.Context ctx) => disk_package.OpenAPIV3WithContext⁔(Ꮡd, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<cachedopenapi.Client> openAPIV3(this ж<CachedDiscoveryClient> Ꮡd, context.Context ctx) => disk_package.openAPIV3⁔(Ꮡd, ctx);
@@ -193,7 +192,7 @@ partial class diskᴛCachedDiscoveryClient {
 }
 partial class diskᴛcacheRoundTripper {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Response>, error) RoundTrip(this ref cacheRoundTripper rt, ж<http.Request> Ꮡreq) => disk_package.RoundTrip⁔(ref rt, Ꮡreq);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void CancelRequest(this ref cacheRoundTripper rt, ж<http.Request> Ꮡreq) => disk_package.CancelRequest⁔(ref rt, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void CancelRequest(this ref cacheRoundTripper rt, ж<http.Request> Ꮡreq) => disk_package.CancelRequest⁔(ref rt, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.RoundTripper WrappedRoundTripper(this ref cacheRoundTripper rt) => disk_package.WrappedRoundTripper⁔(ref rt);
 }
 partial class diskᴛsumDiskCache {

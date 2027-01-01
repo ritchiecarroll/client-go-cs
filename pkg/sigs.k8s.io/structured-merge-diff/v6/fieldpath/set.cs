@@ -345,7 +345,7 @@ internal static void Iterate⁔(/*this*/ ref Set s, Action<Path> f) {
 
 internal static iter.Seq<Path> All⁔(/*this*/ ж<Set> Ꮡs) {
     return [GoFunc("(*Set).All.func1")] (Func<Path, bool> yield) => {
-        Ꮡs.Value.Iterate([GoFunc("(*Set).All.func1.1")] (Path p) => {
+        Ꮡs.Iterate([GoFunc("(*Set).All.func1.1")] (Path p) => {
             yield(p);
         });
     };
@@ -659,7 +659,7 @@ internal static void Iterate⁔(/*this*/ ref SetNodeMap s, Action<PathElement> f
 
 internal static iter.Seq<PathElement> All⁔(/*this*/ ж<SetNodeMap> Ꮡs) {
     return [GoFunc("(*SetNodeMap).All.func1")] (Func<PathElement, bool> yield) => {
-        Ꮡs.Value.Iterate([GoFunc("(*SetNodeMap).All.func1.1")] (PathElement pe) => {
+        Ꮡs.Iterate([GoFunc("(*SetNodeMap).All.func1.1")] (PathElement pe) => {
             yield(pe);
         });
     };

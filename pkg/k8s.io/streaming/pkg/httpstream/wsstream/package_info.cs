@@ -135,8 +135,8 @@ public static partial class wsstream_package
 // <MethodForwarders>
 partial class wsstreamᴛConn {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void SetIdleTimeout(this ref Conn conn, time.Duration duration) => wsstream_package.SetIdleTimeout⁔(ref conn, duration);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void SetWriteDeadline(this ref Conn conn, time.Duration duration) => wsstream_package.SetWriteDeadline⁔(ref conn, duration);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (@string, slice<io.ReadWriteCloser>, error) Open(this ж<Conn> Ꮡconn, http.ResponseWriter w, ж<http.Request> Ꮡreq) => wsstream_package.Open⁔(Ꮡconn, w, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void SetWriteDeadline(this ref Conn conn, time.Duration duration) => wsstream_package.SetWriteDeadline⁔(ref conn, duration);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (@string, slice<io.ReadWriteCloser>, error) Open(this ж<Conn> Ꮡconn, http.ResponseWriter w, ж<http.Request> Ꮡreq) => wsstream_package.Open⁔(Ꮡconn, w, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void initialize(this ж<Conn> Ꮡconn, ж<websocket.Conn> Ꮡws) => wsstream_package.initialize⁔(Ꮡconn, Ꮡws);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error handshake(this ref Conn conn, ж<websocket.Config> Ꮡconfig, ж<http.Request> Ꮡreq) => wsstream_package.handshake⁔(ref conn, Ꮡconfig, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void resetTimeout(this ref Conn conn) => wsstream_package.resetTimeout⁔(ref conn);
@@ -148,13 +148,13 @@ partial class wsstreamᴛConn {
 partial class wsstreamᴛReader {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void SetIdleTimeout(this ref Reader r, time.Duration duration) => wsstream_package.SetIdleTimeout⁔(ref r, duration);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error handshake(this ref Reader r, ж<websocket.Config> Ꮡconfig, ж<http.Request> Ꮡreq) => wsstream_package.handshake⁔(ref r, Ꮡconfig, Ꮡreq);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Copy(this ж<Reader> Ꮡr, http.ResponseWriter w, ж<http.Request> Ꮡreq) => wsstream_package.Copy⁔(Ꮡr, w, Ꮡreq);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void handle(this ж<Reader> Ꮡr, ж<websocket.Conn> Ꮡws) => wsstream_package.handle⁔(Ꮡr, Ꮡws);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Copy(this ж<Reader> Ꮡr, http.ResponseWriter w, ж<http.Request> Ꮡreq) => wsstream_package.Copy⁔(Ꮡr, w, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void handle(this ж<Reader> Ꮡr, ж<websocket.Conn> Ꮡws) => wsstream_package.handle⁔(Ꮡr, Ꮡws);
 }
 partial class wsstreamᴛwebsocketChannel {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Write(this ref websocketChannel p, slice<byte> data) => wsstream_package.Write⁔(ref p, data);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) DataFromSocket(this ref websocketChannel p, slice<byte> data) => wsstream_package.DataFromSocket⁔(ref p, data);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Read(this ref websocketChannel p, slice<byte> data) => wsstream_package.Read⁔(ref p, data);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref websocketChannel p) => wsstream_package.Close⁔(ref p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Read(this ref websocketChannel p, slice<byte> data) => wsstream_package.Read⁔(ref p, data);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref websocketChannel p) => wsstream_package.Close⁔(ref p);
 }
 // </MethodForwarders>

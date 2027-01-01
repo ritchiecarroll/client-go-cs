@@ -333,7 +333,7 @@ public static void InitFlags(ж<flag.FlagSet> Ꮡflagset) {
     }
 
     commandLine.VisitAll([GoFunc("InitFlags.func1")] (ж<flag.Flag> f) => {
-        Ꮡflagset.Value.Var((~f).Value, f.Name, f.Usage);
+        Ꮡflagset.Var((~f).Value, f.Name, f.Usage);
     });
 }
 
@@ -677,7 +677,8 @@ internal static partial void output⁔(/*this*/ ж<loggingT> Ꮡl, severity.Seve
 
     if (l.traceLocation.isSet()) {
         if (l.traceLocation.match(@file, line)) {
-            buf.of(buffer.Buffer.ᏑΔBuffer).Write(dbg.Stacks(false));
+            var evalᴛ1 = dbg.Stacks(false);
+            buf.of(buffer.Buffer.ᏑΔBuffer).Write(evalᴛ1);
         }
     }
     var data = buf.of(buffer.Buffer.ᏑΔBuffer).Bytes();
@@ -754,8 +755,8 @@ internal static partial void output⁔(/*this*/ ж<loggingT> Ꮡl, severity.Seve
             OsExit(1);
         }
         if (!l.toStderr) {
-            var evalᴛ1 = dbg.Stacks(false);
-            os.Stderr.Write(evalᴛ1);
+            var evalᴛ2 = dbg.Stacks(false);
+            os.Stderr.Write(evalᴛ2);
         }
 
         var trace = dbg.Stacks(true);

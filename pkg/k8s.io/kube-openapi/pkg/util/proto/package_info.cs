@@ -150,12 +150,12 @@ public static partial class proto_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class protoᴛArbitrary {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Accept(this ж<Arbitrary> Ꮡa, SchemaVisitor v) => proto_package.Accept⁔(Ꮡa, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Accept(this ж<Arbitrary> Ꮡa, SchemaVisitor v) => proto_package.Accept⁔(Ꮡa, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetName(this ref Arbitrary a) => proto_package.GetName⁔(ref a);
 }
 partial class protoᴛArray {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Accept(this ж<Array> Ꮡa, SchemaVisitor v) => proto_package.Accept⁔(Ꮡa, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetName(this ref Array a) => proto_package.GetName⁔(ref a);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Accept(this ж<Array> Ꮡa, SchemaVisitor v) => proto_package.Accept⁔(Ꮡa, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string GetName(this ref Array a) => proto_package.GetName⁔(ref a);
 }
 partial class protoᴛBaseSchema {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetDescription(this ref BaseSchema b) => proto_package.GetDescription⁔(ref b);
@@ -185,14 +185,14 @@ partial class protoᴛDefinitions {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<BaseSchema>, error) parseV3BaseSchema(this ref Definitions d, ж<openapi_v3.Schema> Ꮡs, ж<Path> Ꮡpath) => proto_package.parseV3BaseSchema⁔(ref d, Ꮡs, Ꮡpath);
 }
 partial class protoᴛKind {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Accept(this ж<Kind> Ꮡk, SchemaVisitor v) => proto_package.Accept⁔(Ꮡk, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Accept(this ж<Kind> Ꮡk, SchemaVisitor v) => proto_package.Accept⁔(Ꮡk, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetName(this ref Kind k) => proto_package.GetName⁔(ref k);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsRequired(this ref Kind k, @string field) => proto_package.IsRequired⁔(ref k, field);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<@string> Keys(this ref Kind k) => proto_package.Keys⁔(ref k);
 }
 partial class protoᴛMap {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Accept(this ж<Map> Ꮡm, SchemaVisitor v) => proto_package.Accept⁔(Ꮡm, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetName(this ref Map m) => proto_package.GetName⁔(ref m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Accept(this ж<Map> Ꮡm, SchemaVisitor v) => proto_package.Accept⁔(Ꮡm, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string GetName(this ref Map m) => proto_package.GetName⁔(ref m);
 }
 partial class protoᴛPath {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<@string> Get(this ж<Path> Ꮡp) => proto_package.Get⁔(Ꮡp);
@@ -202,13 +202,13 @@ partial class protoᴛPath {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Path FieldPath(this ж<Path> Ꮡp, @string field) => proto_package.FieldPath⁔(Ꮡp, field);
 }
 partial class protoᴛPrimitive {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Accept(this ж<Primitive> Ꮡp, SchemaVisitor v) => proto_package.Accept⁔(Ꮡp, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Accept(this ж<Primitive> Ꮡp, SchemaVisitor v) => proto_package.Accept⁔(Ꮡp, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetName(this ref Primitive p) => proto_package.GetName⁔(ref p);
 }
 partial class protoᴛRef {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Reference(this ref Ref r) => proto_package.Reference⁔(ref r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Schema SubSchema(this ref Ref r) => proto_package.SubSchema⁔(ref r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Accept(this ж<Ref> Ꮡr, SchemaVisitor v) => proto_package.Accept⁔(Ꮡr, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Accept(this ж<Ref> Ꮡr, SchemaVisitor v) => proto_package.Accept⁔(Ꮡr, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetName(this ref Ref r) => proto_package.GetName⁔(ref r);
 }
 // </MethodForwarders>

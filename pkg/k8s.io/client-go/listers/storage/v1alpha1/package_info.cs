@@ -87,13 +87,13 @@ public static partial class v1alpha1_package
     internal partial struct volumeAttachmentLister {}
     internal partial struct volumeAttributesClassLister {}
     public partial interface CSIStorageCapacityLister {}
-    [GoLocalName("CSIStorageCapacityListerExpansion")] public partial interface CSIStorageCapacityListerExpansionᴅ {}
+    [GoLocalName("CSIStorageCapacityListerExpansion", Stored = typeof(object))] public partial interface CSIStorageCapacityListerExpansionᴅ {}
     public partial interface CSIStorageCapacityNamespaceLister {}
-    [GoLocalName("CSIStorageCapacityNamespaceListerExpansion")] public partial interface CSIStorageCapacityNamespaceListerExpansionᴅ {}
+    [GoLocalName("CSIStorageCapacityNamespaceListerExpansion", Stored = typeof(object))] public partial interface CSIStorageCapacityNamespaceListerExpansionᴅ {}
     public partial interface VolumeAttachmentLister {}
-    [GoLocalName("VolumeAttachmentListerExpansion")] public partial interface VolumeAttachmentListerExpansionᴅ {}
+    [GoLocalName("VolumeAttachmentListerExpansion", Stored = typeof(object))] public partial interface VolumeAttachmentListerExpansionᴅ {}
     public partial interface VolumeAttributesClassLister {}
-    [GoLocalName("VolumeAttributesClassListerExpansion")] public partial interface VolumeAttributesClassListerExpansionᴅ {}
+    [GoLocalName("VolumeAttributesClassListerExpansion", Stored = typeof(object))] public partial interface VolumeAttributesClassListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

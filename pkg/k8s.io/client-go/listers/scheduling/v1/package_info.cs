@@ -69,7 +69,7 @@ public static partial class v1_package
     // <TypeAccessibility>
     internal partial struct priorityClassLister {}
     public partial interface PriorityClassLister {}
-    [GoLocalName("PriorityClassListerExpansion")] public partial interface PriorityClassListerExpansionᴅ {}
+    [GoLocalName("PriorityClassListerExpansion", Stored = typeof(object))] public partial interface PriorityClassListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

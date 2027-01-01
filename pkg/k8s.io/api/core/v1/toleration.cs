@@ -47,7 +47,7 @@ internal static bool ToleratesTaint⁔(/*this*/ ref Toleration t, logr.Logger lo
 
     var exprᴛ1 = t.Operator;
     switch (ᐧ) {
-    case {} when exprᴛ1 == (TolerationOperator)(""u8) || exprᴛ1 == TolerationOpEqual: {
+    case {} when exprᴛ1 == ""u8 || exprᴛ1 == TolerationOpEqual: {
         return t.Value == taint.Value;
     }
     case {} when exprᴛ1 == TolerationOpExists: {

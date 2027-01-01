@@ -185,14 +185,14 @@ partial class normᴛForm {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint nDst, nint nSrc, error err) transform(this Form f, slice<byte> dst, slice<byte> src, bool atEOF) => norm_package.transform⁔(f, dst, src, atEOF);
 }
 partial class normᴛIter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Init(this ref Iter i, Form f, slice<byte> src) => norm_package.Init⁔(ref i, f, src);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void InitString(this ref Iter i, Form f, @string src) => norm_package.InitString⁔(ref i, f, src);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Init(this ref Iter i, Form f, slice<byte> src) => norm_package.Init⁔(ref i, f, src);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void InitString(this ref Iter i, Form f, @string src) => norm_package.InitString⁔(ref i, f, src);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (int64, error) Seek(this ref Iter i, int64 offset, nint whence) => norm_package.Seek⁔(ref i, offset, whence);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<byte> returnSlice(this ref Iter i, nint a, nint b) => norm_package.returnSlice⁔(ref i, a, b);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static nint Pos(this ref Iter i) => norm_package.Pos⁔(ref i);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void setDone(this ref Iter i) => norm_package.setDone⁔(ref i);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Done(this ref Iter i) => norm_package.Done⁔(ref i);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<byte> Next(this ж<Iter> Ꮡi) => norm_package.Next⁔(Ꮡi);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static slice<byte> Next(this ж<Iter> Ꮡi) => norm_package.Next⁔(Ꮡi);
 }
 partial class normᴛProperties {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool BoundaryBefore(this Properties p) => norm_package.BoundaryBefore⁔(p);
@@ -247,14 +247,14 @@ partial class normᴛnormReader {
 }
 partial class normᴛnormWriter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint n, error err) Write(this ж<normWriter> Ꮡw, slice<byte> data) => norm_package.Write⁔(Ꮡw, data);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref normWriter w) => norm_package.Close⁔(ref w);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref normWriter w) => norm_package.Close⁔(ref w);
 }
 partial class normᴛreorderBuffer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void init(this ref reorderBuffer rb, Form f, slice<byte> src) => norm_package.init⁔(ref rb, f, src);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void initString(this ref reorderBuffer rb, Form f, @string src) => norm_package.initString⁔(ref rb, f, src);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void setFlusher(this ref reorderBuffer rb, slice<byte> @out, Func<ж<reorderBuffer>, bool> f) => norm_package.setFlusher⁔(ref rb, @out, f);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void reset(this ref reorderBuffer rb) => norm_package.reset⁔(ref rb);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool doFlush(this ж<reorderBuffer> Ꮡrb) => norm_package.doFlush⁔(Ꮡrb);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool doFlush(this ж<reorderBuffer> Ꮡrb) => norm_package.doFlush⁔(Ꮡrb);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<byte> flush(this ref reorderBuffer rb, slice<byte> @out) => norm_package.flush⁔(ref rb, @out);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint flushCopy(this ref reorderBuffer rb, slice<byte> buf) => norm_package.flushCopy⁔(ref rb, buf);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void insertOrdered(this ref reorderBuffer rb, Properties info) => norm_package.insertOrdered⁔(ref rb, info);

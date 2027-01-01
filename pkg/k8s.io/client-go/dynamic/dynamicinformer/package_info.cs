@@ -126,11 +126,11 @@ public static partial class dynamicinformer_package
 // <MethodForwarders>
 partial class dynamicinformerᴛdynamicInformer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ref dynamicInformer d) => dynamicinformer_package.Informer⁔(ref d);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.GenericLister Lister(this ref dynamicInformer d) => dynamicinformer_package.Lister⁔(ref d);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.GenericLister Lister(this ref dynamicInformer d) => dynamicinformer_package.Lister⁔(ref d);
 }
 partial class dynamicinformerᴛdynamicSharedInformerFactory {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static informers.GenericInformer ForResource(this ж<dynamicSharedInformerFactory> Ꮡf, schema.GroupVersionResource gvr) => dynamicinformer_package.ForResource⁔(Ꮡf, gvr);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Start(this ж<dynamicSharedInformerFactory> Ꮡf, /*<-*/channel<EmptyStruct> stopCh) => dynamicinformer_package.Start⁔(Ꮡf, stopCh);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Start(this ж<dynamicSharedInformerFactory> Ꮡf, /*<-*/channel<EmptyStruct> stopCh) => dynamicinformer_package.Start⁔(Ꮡf, stopCh);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static map<schema.GroupVersionResource, bool> WaitForCacheSync(this ж<dynamicSharedInformerFactory> Ꮡf, /*<-*/channel<EmptyStruct> stopCh) => dynamicinformer_package.WaitForCacheSync⁔(Ꮡf, stopCh);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Shutdown(this ж<dynamicSharedInformerFactory> Ꮡf) => dynamicinformer_package.Shutdown⁔(Ꮡf);
 }

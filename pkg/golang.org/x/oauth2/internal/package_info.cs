@@ -71,7 +71,7 @@ using System.Runtime.CompilerServices;
 // or has none - golib, the BCL and hand-written conversions - and reports its own C# position.
 
 // <GoSourcePositionMaps>
-[assembly: GoPositionMap("golang.org/x/oauth2@v0.36.0/internal/oauth2.go", "oauth2.cs", "ABAogoKClIKCgoKmgoKU")]
+[assembly: GoPositionMap("golang.org/x/oauth2@v0.36.0/internal/oauth2.go", "oauth2.cs", "ABAogoKClIKCkoKmgoKU")]
 [assembly: GoPositionMap("golang.org/x/oauth2@v0.36.0/internal/token.go", "token.cs", "AC2eAaKClMqCgpSCgoKUgoKUgpSCAAw4goKUgoKUAAwoooKCgpiigoKClIIAARSCgoKClIKmgoKUgoKUpoKCgpSmgoKCgoKUpoKClIIAABqCgpSCmIKUpqKCgpSCgoKmgsyCgpaCgoKUlIKCgtyCgoLGgoKClJSCgoIACBC6gpSClAAKGIKCgoKUgpSU", "", "", "218=Get/1/3/1,Get/2/3/2,Get/3/3/3;242=expiry/1/1/4")]
 [assembly: GoPositionMap("golang.org/x/oauth2@v0.36.0/internal/transport.go", "transport.cs", "ABIqgoKCpg==")]
 // </GoSourcePositionMaps>
@@ -97,7 +97,7 @@ public static partial class internal_package
     public partial struct AuthStyle {}
     [GoBoxViews] public partial struct AuthStyleCache {}
     public partial struct ContextKey {}
-    [GoBoxViews] public partial struct LazyAuthStyleCache {}
+    public partial struct LazyAuthStyleCache {}
     public partial struct RetrieveError {}
     [GoBoxViews] public partial struct Token {}
     public partial struct expirationTime {}

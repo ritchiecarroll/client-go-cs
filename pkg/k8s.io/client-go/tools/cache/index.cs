@@ -90,7 +90,7 @@ public static Indexers TypedIndexersToIndexers<T>(TypedIndexers<T> indexers) {
 }
 
 public static IndexFunc TypedIndexerFuncToIndexerFunc<T>(TypedIndexFunc<T> indexer) {
-    return [GoFunc("TypedIndexerFuncToIndexerFunc[...].func1")] (any obj) => indexer(obj._<T>());
+    return [GoFunc("TypedIndexerFuncToIndexerFunc[...].func1")] (any obj) => indexer(obj._<T>([]));
 }
 
 } // end cache_package

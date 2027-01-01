@@ -101,8 +101,8 @@ public static partial class exec_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class execᴛCodeExitError {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this CodeExitError e) => exec_package.Error⁔(e);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string String(this CodeExitError e) => exec_package.String⁔(e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Error(this CodeExitError e) => exec_package.Error⁔(e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string String(this CodeExitError e) => exec_package.String⁔(e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Exited(this CodeExitError e) => exec_package.Exited⁔(e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static nint ExitStatus(this CodeExitError e) => exec_package.ExitStatus⁔(e);
 }

@@ -229,9 +229,9 @@ public static partial class clientcmd_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class clientcmdᴛClientConfigGetter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<clientcmdapi.Config>, error) Load(this ref ClientConfigGetter g) => clientcmd_package.Load⁔(ref g);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<clientcmdapi.Config>, error) Load(this ref ClientConfigGetter g) => clientcmd_package.Load⁔(ref g);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<@string> GetLoadingPrecedence(this ref ClientConfigGetter g) => clientcmd_package.GetLoadingPrecedence⁔(ref g);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<clientcmdapi.Config>, error) GetStartingConfig(this ref ClientConfigGetter g) => clientcmd_package.GetStartingConfig⁔(ref g);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<clientcmdapi.Config>, error) GetStartingConfig(this ref ClientConfigGetter g) => clientcmd_package.GetStartingConfig⁔(ref g);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetDefaultFilename(this ref ClientConfigGetter g) => clientcmd_package.GetDefaultFilename⁔(ref g);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsExplicitFile(this ref ClientConfigGetter g) => clientcmd_package.IsExplicitFile⁔(ref g);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetExplicitFile(this ref ClientConfigGetter g) => clientcmd_package.GetExplicitFile⁔(ref g);
@@ -241,18 +241,18 @@ partial class clientcmdᴛClientConfigLoadingRules {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<clientcmdapi.Config>, error) Load(this ж<ClientConfigLoadingRules> Ꮡrules) => clientcmd_package.Load⁔(Ꮡrules);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Migrate(this ref ClientConfigLoadingRules rules) => clientcmd_package.Migrate⁔(ref rules);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<@string> GetLoadingPrecedence(this ref ClientConfigLoadingRules rules) => clientcmd_package.GetLoadingPrecedence⁔(ref rules);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<clientcmdapi.Config>, error) GetStartingConfig(this ж<ClientConfigLoadingRules> Ꮡrules) => clientcmd_package.GetStartingConfig⁔(Ꮡrules);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<clientcmdapi.Config>, error) GetStartingConfig(this ж<ClientConfigLoadingRules> Ꮡrules) => clientcmd_package.GetStartingConfig⁔(Ꮡrules);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetDefaultFilename(this ref ClientConfigLoadingRules rules) => clientcmd_package.GetDefaultFilename⁔(ref rules);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsExplicitFile(this ref ClientConfigLoadingRules rules) => clientcmd_package.IsExplicitFile⁔(ref rules);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetExplicitFile(this ref ClientConfigLoadingRules rules) => clientcmd_package.GetExplicitFile⁔(ref rules);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsDefaultConfig(this ref ClientConfigLoadingRules rules, ж<restclient.Config> Ꮡconfig) => clientcmd_package.IsDefaultConfig⁔(ref rules, Ꮡconfig);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool IsDefaultConfig(this ref ClientConfigLoadingRules rules, ж<restclient.Config> Ꮡconfig) => clientcmd_package.IsDefaultConfig⁔(ref rules, Ꮡconfig);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool ResolvePaths(this ClientConfigLoadingRules rules) => clientcmd_package.ResolvePaths⁔(rules);
 }
 partial class clientcmdᴛDeferredLoadingClientConfig {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ClientConfig, error) createClientConfig(this ж<DeferredLoadingClientConfig> Ꮡconfig) => clientcmd_package.createClientConfig⁔(Ꮡconfig);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (clientcmdapi.Config, error) RawConfig(this ж<DeferredLoadingClientConfig> Ꮡconfig) => clientcmd_package.RawConfig⁔(Ꮡconfig);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (clientcmdapi.Config, error) RawConfig(this ж<DeferredLoadingClientConfig> Ꮡconfig) => clientcmd_package.RawConfig⁔(Ꮡconfig);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<restclient.Config>, error) ClientConfig(this ж<DeferredLoadingClientConfig> Ꮡconfig) => clientcmd_package.ClientConfig⁔(Ꮡconfig);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (@string, bool, error) Namespace(this ж<DeferredLoadingClientConfig> Ꮡconfig) => clientcmd_package.Namespace⁔(Ꮡconfig);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (@string, bool, error) Namespace(this ж<DeferredLoadingClientConfig> Ꮡconfig) => clientcmd_package.Namespace⁔(Ꮡconfig);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ConfigAccess ConfigAccess(this ref DeferredLoadingClientConfig config) => clientcmd_package.ConfigAccess⁔(ref config);
 }
 partial class clientcmdᴛDirectClientConfig {
@@ -283,7 +283,7 @@ partial class clientcmdᴛMissingConfigError {
 partial class clientcmdᴛPathOptions {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<@string> GetEnvVarFiles(this ref PathOptions o) => clientcmd_package.GetEnvVarFiles⁔(ref o);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<@string> GetLoadingPrecedence(this ref PathOptions o) => clientcmd_package.GetLoadingPrecedence⁔(ref o);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<clientcmdapi.Config>, error) GetStartingConfig(this ref PathOptions o) => clientcmd_package.GetStartingConfig⁔(ref o);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<clientcmdapi.Config>, error) GetStartingConfig(this ref PathOptions o) => clientcmd_package.GetStartingConfig⁔(ref o);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetDefaultFilename(this ref PathOptions o) => clientcmd_package.GetDefaultFilename⁔(ref o);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsExplicitFile(this ref PathOptions o) => clientcmd_package.IsExplicitFile⁔(ref o);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetExplicitFile(this ref PathOptions o) => clientcmd_package.GetExplicitFile⁔(ref o);
@@ -293,13 +293,13 @@ partial class clientcmdᴛPromptingAuthLoader {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<clientauth.Info>, error) Prompt(this ref PromptingAuthLoader a) => clientcmd_package.Prompt⁔(ref a);
 }
 partial class clientcmdᴛWarningHandler {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Warn(this WarningHandler handler, error err) => clientcmd_package.Warn⁔(handler, err);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Warn(this WarningHandler handler, error err) => clientcmd_package.Warn⁔(handler, err);
 }
 partial class clientcmdᴛdefaultAuthLoader {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<clientauth.Info>, error) LoadAuth(this ref defaultAuthLoader _, @string path) => clientcmd_package.LoadAuth⁔(ref _, path);
 }
 partial class clientcmdᴛerrConfigurationInvalid {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string Error(this errConfigurationInvalid e) => clientcmd_package.Error⁔(e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static @string Error(this errConfigurationInvalid e) => clientcmd_package.Error⁔(e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<error> Errors(this errConfigurationInvalid e) => clientcmd_package.Errors⁔(e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Is(this errConfigurationInvalid e, error target) => clientcmd_package.Is⁔(e, target);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool visit(this errConfigurationInvalid e, Func<error, bool> f) => clientcmd_package.visit⁔(e, f);
@@ -312,16 +312,16 @@ partial class clientcmdᴛerrEmptyConfig {
 }
 partial class clientcmdᴛinClusterClientConfig {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (clientcmdapi.Config, error) RawConfig(this ref inClusterClientConfig config) => clientcmd_package.RawConfig⁔(ref config);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<restclient.Config>, error) ClientConfig(this ref inClusterClientConfig config) => clientcmd_package.ClientConfig⁔(ref config);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<restclient.Config>, error) ClientConfig(this ref inClusterClientConfig config) => clientcmd_package.ClientConfig⁔(ref config);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (@string, bool, error) Namespace(this ref inClusterClientConfig config) => clientcmd_package.Namespace⁔(ref config);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ConfigAccess ConfigAccess(this ref inClusterClientConfig config) => clientcmd_package.ConfigAccess⁔(ref config);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Possible(this ref inClusterClientConfig config) => clientcmd_package.Possible⁔(ref config);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool Possible(this ref inClusterClientConfig config) => clientcmd_package.Possible⁔(ref config);
 }
 partial class clientcmdᴛpersister {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Persist(this ref persister p, map<@string, @string> config) => clientcmd_package.Persist⁔(ref p, config);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Persist(this ref persister p, map<@string, @string> config) => clientcmd_package.Persist⁔(ref p, config);
 }
 partial class clientcmdᴛtransformingStringValue {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Set(this ref transformingStringValue t, @string val) => clientcmd_package.Set⁔(ref t, val);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Set(this ref transformingStringValue t, @string val) => clientcmd_package.Set⁔(ref t, val);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string Type(this ref transformingStringValue t) => clientcmd_package.Type⁔(ref t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string String(this ref transformingStringValue t) => clientcmd_package.String⁔(ref t);
 }

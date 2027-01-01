@@ -57,7 +57,7 @@ using static go.k8s.io.client_go.util.keyutil_package;
 // or has none - golib, the BCL and hand-written conversions - and reports its own C# position.
 
 // <GoSourcePositionMaps>
-[assembly: GoPositionMap("k8s.io/client-go@v0.37.0/util/keyutil/key.go", "key.cs", "AClagoKCpoKCpriugoKUqqKEgpSCpoKClIKUqoKUgoKUuKS4tLyCgoKUgoKUqoKCgpSCgpSogoKUgqqCgoKCgqamgILYgILYgIIABxKqgoKChIKCqICCgqSAgoKkgIKCpICCgs6ClKiCloKCgpS6goKCpqiCloKCgrqCgoKmqIKWgoKClLqCgoKmqIKWgoKogoKCpg==", "", "", "102=MarshalPKCS1PrivateKey/1/1/2")]
+[assembly: GoPositionMap("k8s.io/client-go@v0.37.0/util/keyutil/key.go", "key.cs", "AClagoKCpoKCpriugoKUqqKEgpSCpoKClIKUqoKUgoKUuKS4tLyCgoKUgoKUqoKCgpSCgpSogoKUgqqCgoKCgqamgILYgILYgIIABxKqgoKChIKCqICCgqSAgoKkgIKCpICCgs6ClKiCloKCgpS6goKCpqiCloKSgrqCgoKmqIKWgoKClLqCgoKmqIKWgpKogoKCpg==", "", "", "102=MarshalPKCS1PrivateKey/1/1/2")]
 // </GoSourcePositionMaps>
 
 namespace go.k8s.io.client_go.util;

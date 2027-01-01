@@ -136,13 +136,13 @@ public static partial class yaml_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class yamlᴛJSONSyntaxError {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this JSONSyntaxError e) => yaml_package.Error⁔(e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Error(this JSONSyntaxError e) => yaml_package.Error⁔(e);
 }
 partial class yamlᴛLineReader {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) Read(this ref LineReader r) => yaml_package.Read⁔(ref r);
 }
 partial class yamlᴛStreamReader {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (nint n, error err) Read(this ref StreamReader r, slice<byte> p) => yaml_package.Read⁔(ref r, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (nint n, error err) Read(this ref StreamReader r, slice<byte> p) => yaml_package.Read⁔(ref r, p);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) ReadN(this ref StreamReader r, nint want) => yaml_package.ReadN⁔(ref r, want);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) Peek(this ref StreamReader r, nint n) => yaml_package.Peek⁔(ref r, n);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Rewind(this ref StreamReader r) => yaml_package.Rewind⁔(ref r);
@@ -152,7 +152,7 @@ partial class yamlᴛStreamReader {
 }
 partial class yamlᴛYAMLDecoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (nint n, error err) Read(this ref YAMLDecoder d, slice<byte> data) => yaml_package.Read⁔(ref d, data);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Close(this ref YAMLDecoder d) => yaml_package.Close⁔(ref d);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Close(this ref YAMLDecoder d) => yaml_package.Close⁔(ref d);
 }
 partial class yamlᴛYAMLOrJSONDecoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Decode(this ref YAMLOrJSONDecoder d, any into) => yaml_package.Decode⁔(ref d, into);
@@ -162,10 +162,10 @@ partial class yamlᴛYAMLReader {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) Read(this ref YAMLReader r) => yaml_package.Read⁔(ref r);
 }
 partial class yamlᴛYAMLSyntaxError {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this YAMLSyntaxError e) => yaml_package.Error⁔(e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Error(this YAMLSyntaxError e) => yaml_package.Error⁔(e);
 }
 partial class yamlᴛYAMLToJSONDecoder {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Decode(this ref YAMLToJSONDecoder d, any into) => yaml_package.Decode⁔(ref d, into);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Decode(this ref YAMLToJSONDecoder d, any into) => yaml_package.Decode⁔(ref d, into);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static nint InputOffset(this ref YAMLToJSONDecoder d) => yaml_package.InputOffset⁔(ref d);
 }
 // </MethodForwarders>

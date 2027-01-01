@@ -97,16 +97,16 @@ public static partial class v1_package
     internal partial struct selfSubjectRulesReviews {}
     internal partial struct subjectAccessReviews {}
     public partial interface AuthorizationV1Interface {}
-    [GoLocalName("LocalSubjectAccessReviewExpansion")] public partial interface LocalSubjectAccessReviewExpansionᴅ {}
+    [GoLocalName("LocalSubjectAccessReviewExpansion", Stored = typeof(object))] public partial interface LocalSubjectAccessReviewExpansionᴅ {}
     public partial interface LocalSubjectAccessReviewInterface {}
     public partial interface LocalSubjectAccessReviewsGetter {}
-    [GoLocalName("SelfSubjectAccessReviewExpansion")] public partial interface SelfSubjectAccessReviewExpansionᴅ {}
+    [GoLocalName("SelfSubjectAccessReviewExpansion", Stored = typeof(object))] public partial interface SelfSubjectAccessReviewExpansionᴅ {}
     public partial interface SelfSubjectAccessReviewInterface {}
     public partial interface SelfSubjectAccessReviewsGetter {}
-    [GoLocalName("SelfSubjectRulesReviewExpansion")] public partial interface SelfSubjectRulesReviewExpansionᴅ {}
+    [GoLocalName("SelfSubjectRulesReviewExpansion", Stored = typeof(object))] public partial interface SelfSubjectRulesReviewExpansionᴅ {}
     public partial interface SelfSubjectRulesReviewInterface {}
     public partial interface SelfSubjectRulesReviewsGetter {}
-    [GoLocalName("SubjectAccessReviewExpansion")] public partial interface SubjectAccessReviewExpansionᴅ {}
+    [GoLocalName("SubjectAccessReviewExpansion", Stored = typeof(object))] public partial interface SubjectAccessReviewExpansionᴅ {}
     public partial interface SubjectAccessReviewInterface {}
     public partial interface SubjectAccessReviewsGetter {}
     public partial struct AuthorizationV1Client {}

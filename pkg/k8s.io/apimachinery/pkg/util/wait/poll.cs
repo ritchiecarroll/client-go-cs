@@ -28,8 +28,7 @@ public static error PollUntilContextCancel(context.Context ctx, time.Duration in
 
 public static error PollUntilContextTimeout(context.Context ctx, time.Duration interval, time.Duration timeout, bool immediate, ConditionWithContextFunc condition) { GoFrame ᒐ = default; try {
     var (deadlineCtx, deadlineCancel) = context.WithTimeout(ctx, timeout);
-    var deadlineCancelʗ1 = deadlineCancel;
-    defer(() => deadlineCancelʗ1(), ref ᒐ);
+    defer(ᴛ0 => ᴛ0(), deadlineCancel, ref ᒐ);
     return loopConditionUntilContext(deadlineCtx, new Backoff(Duration: interval).Timer(), immediate, false, condition);
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); return default; } finally { ᒐ.Run(); } }
 

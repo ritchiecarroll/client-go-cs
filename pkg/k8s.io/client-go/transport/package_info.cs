@@ -36,7 +36,6 @@ using System.Runtime.CompilerServices;
 // when referenced.
 
 // <ExportedTypeAliases>
-[assembly: GoDynamicTypeLift("696e746572666163657b43616e63656c52657175657374282a6e65742f687474702e52657175657374297d", "tryCancelRequest_canceler")]
 [assembly: GoDynamicTypeLift("6b38732e696f2f636c69656e742d676f2f7472616e73706f72742e63616e63656c6572", "tryCancelRequest_canceler")]
 // </ExportedTypeAliases>
 
@@ -249,20 +248,20 @@ partial class transportᴛatomicTransportHolder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.RoundTripper WrappedRoundTripper(this ж<atomicTransportHolder> Ꮡh) => transport_package.WrappedRoundTripper⁔(Ꮡh);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<http.Transport> getTransport(this ж<atomicTransportHolder> Ꮡh, context.Context ctx) => transport_package.getTransport⁔(Ꮡh, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<http.Transport> getTransportIfFresh(this ж<atomicTransportHolder> Ꮡh) => transport_package.getTransportIfFresh⁔(Ꮡh);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void tryRefreshTransportLocked(this ref atomicTransportHolder h, context.Context ctx) => transport_package.tryRefreshTransportLocked⁔(ref h, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void tryRefreshTransportLocked(this ref atomicTransportHolder h, context.Context ctx) => transport_package.tryRefreshTransportLocked⁔(ref h, ctx);
 }
 partial class transportᴛauthProxyRoundTripper {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Response>, error) RoundTrip(this ref authProxyRoundTripper rt, ж<http.Request> Ꮡreq) => transport_package.RoundTrip⁔(ref rt, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<http.Response>, error) RoundTrip(this ref authProxyRoundTripper rt, ж<http.Request> Ꮡreq) => transport_package.RoundTrip⁔(ref rt, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void CancelRequest(this ref authProxyRoundTripper rt, ж<http.Request> Ꮡreq) => transport_package.CancelRequest⁔(ref rt, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.RoundTripper WrappedRoundTripper(this ref authProxyRoundTripper rt) => transport_package.WrappedRoundTripper⁔(ref rt);
 }
 partial class transportᴛbasicAuthRoundTripper {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Response>, error) RoundTrip(this ref basicAuthRoundTripper rt, ж<http.Request> Ꮡreq) => transport_package.RoundTrip⁔(ref rt, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<http.Response>, error) RoundTrip(this ref basicAuthRoundTripper rt, ж<http.Request> Ꮡreq) => transport_package.RoundTrip⁔(ref rt, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void CancelRequest(this ref basicAuthRoundTripper rt, ж<http.Request> Ꮡreq) => transport_package.CancelRequest⁔(ref rt, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.RoundTripper WrappedRoundTripper(this ref basicAuthRoundTripper rt) => transport_package.WrappedRoundTripper⁔(ref rt);
 }
 partial class transportᴛbearerAuthRoundTripper {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Response>, error) RoundTrip(this ref bearerAuthRoundTripper rt, ж<http.Request> Ꮡreq) => transport_package.RoundTrip⁔(ref rt, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<http.Response>, error) RoundTrip(this ref bearerAuthRoundTripper rt, ж<http.Request> Ꮡreq) => transport_package.RoundTrip⁔(ref rt, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void CancelRequest(this ref bearerAuthRoundTripper rt, ж<http.Request> Ꮡreq) => transport_package.CancelRequest⁔(ref rt, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.RoundTripper WrappedRoundTripper(this ref bearerAuthRoundTripper rt) => transport_package.WrappedRoundTripper⁔(ref rt);
 }
@@ -282,11 +281,11 @@ partial class transportᴛdebuggingRoundTripper {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.RoundTripper WrappedRoundTripper(this ref debuggingRoundTripper rt) => transport_package.WrappedRoundTripper⁔(ref rt);
 }
 partial class transportᴛdynamicClientCert {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<tls.Certificate>, error) loadClientCert(this ж<dynamicClientCert> Ꮡc) => transport_package.loadClientCert⁔(Ꮡc);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void run(this ж<dynamicClientCert> Ꮡc, /*<-*/channel<EmptyStruct> stopCh) => transport_package.run⁔(Ꮡc, stopCh);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<tls.Certificate>, error) loadClientCert(this ж<dynamicClientCert> Ꮡc) => transport_package.loadClientCert⁔(Ꮡc);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void run(this ж<dynamicClientCert> Ꮡc, /*<-*/channel<EmptyStruct> stopCh) => transport_package.run⁔(Ꮡc, stopCh);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void runWorker(this ж<dynamicClientCert> Ꮡc) => transport_package.runWorker⁔(Ꮡc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool processNextWorkItem(this ж<dynamicClientCert> Ꮡc) => transport_package.processNextWorkItem⁔(Ꮡc);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<tls.Certificate>, error) GetClientCertificate(this ж<dynamicClientCert> Ꮡc, ж<tls.CertificateRequestInfo> _) => transport_package.GetClientCertificate⁔(Ꮡc, _);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<tls.Certificate>, error) GetClientCertificate(this ж<dynamicClientCert> Ꮡc, ж<tls.CertificateRequestInfo> _) => transport_package.GetClientCertificate⁔(Ꮡc, _);
 }
 partial class transportᴛfileTokenSource {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<oauth2.Token>, error) Token(this ref fileTokenSource ts) => transport_package.Token⁔(ref ts);
@@ -308,21 +307,21 @@ partial class transportᴛtlsCacheKey {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string String(this tlsCacheKey t) => transport_package.String⁔(t);
 }
 partial class transportᴛtlsTransportCache {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (http.RoundTripper, error) get(this ж<tlsTransportCache> Ꮡc, ж<Config> Ꮡconfig) => transport_package.get⁔(Ꮡc, Ꮡconfig);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (http.RoundTripper, bool) getLocked(this ref tlsTransportCache c, tlsCacheKey key) => transport_package.getLocked⁔(ref c, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint lenLocked(this ref tlsTransportCache c) => transport_package.lenLocked⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (http.RoundTripper, error) get(this ж<tlsTransportCache> Ꮡc, ж<Config> Ꮡconfig) => transport_package.get⁔(Ꮡc, Ꮡconfig);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (http.RoundTripper, bool) getLocked(this ref tlsTransportCache c, tlsCacheKey key) => transport_package.getLocked⁔(ref c, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static nint lenLocked(this ref tlsTransportCache c) => transport_package.lenLocked⁔(ref c);
 }
 partial class transportᴛtokenSourceTransport {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Response>, error) RoundTrip(this ref tokenSourceTransport tst, ж<http.Request> Ꮡreq) => transport_package.RoundTrip⁔(ref tst, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<http.Response>, error) RoundTrip(this ref tokenSourceTransport tst, ж<http.Request> Ꮡreq) => transport_package.RoundTrip⁔(ref tst, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void CancelRequest(this ref tokenSourceTransport tst, ж<http.Request> Ꮡreq) => transport_package.CancelRequest⁔(ref tst, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.RoundTripper WrappedRoundTripper(this ref tokenSourceTransport tst) => transport_package.WrappedRoundTripper⁔(ref tst);
 }
 partial class transportᴛtrackedTransport {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Response>, error) RoundTrip(this ref trackedTransport v, ж<http.Request> Ꮡreq) => transport_package.RoundTrip⁔(ref v, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<http.Response>, error) RoundTrip(this ref trackedTransport v, ж<http.Request> Ꮡreq) => transport_package.RoundTrip⁔(ref v, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.RoundTripper WrappedRoundTripper(this ref trackedTransport v) => transport_package.WrappedRoundTripper⁔(ref v);
 }
 partial class transportᴛuserAgentRoundTripper {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Response>, error) RoundTrip(this ref userAgentRoundTripper rt, ж<http.Request> Ꮡreq) => transport_package.RoundTrip⁔(ref rt, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<http.Response>, error) RoundTrip(this ref userAgentRoundTripper rt, ж<http.Request> Ꮡreq) => transport_package.RoundTrip⁔(ref rt, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void CancelRequest(this ref userAgentRoundTripper rt, ж<http.Request> Ꮡreq) => transport_package.CancelRequest⁔(ref rt, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.RoundTripper WrappedRoundTripper(this ref userAgentRoundTripper rt) => transport_package.WrappedRoundTripper⁔(ref rt);
 }

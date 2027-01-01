@@ -94,16 +94,16 @@ public static partial class v1alpha1_package
     internal partial struct validatingAdmissionPolicyBindings {}
     public partial interface AdmissionregistrationV1alpha1Interface {}
     public partial interface MutatingAdmissionPoliciesGetter {}
-    [GoLocalName("MutatingAdmissionPolicyBindingExpansion")] public partial interface MutatingAdmissionPolicyBindingExpansionᴅ {}
+    [GoLocalName("MutatingAdmissionPolicyBindingExpansion", Stored = typeof(object))] public partial interface MutatingAdmissionPolicyBindingExpansionᴅ {}
     public partial interface MutatingAdmissionPolicyBindingInterface {}
     public partial interface MutatingAdmissionPolicyBindingsGetter {}
-    [GoLocalName("MutatingAdmissionPolicyExpansion")] public partial interface MutatingAdmissionPolicyExpansionᴅ {}
+    [GoLocalName("MutatingAdmissionPolicyExpansion", Stored = typeof(object))] public partial interface MutatingAdmissionPolicyExpansionᴅ {}
     public partial interface MutatingAdmissionPolicyInterface {}
     public partial interface ValidatingAdmissionPoliciesGetter {}
-    [GoLocalName("ValidatingAdmissionPolicyBindingExpansion")] public partial interface ValidatingAdmissionPolicyBindingExpansionᴅ {}
+    [GoLocalName("ValidatingAdmissionPolicyBindingExpansion", Stored = typeof(object))] public partial interface ValidatingAdmissionPolicyBindingExpansionᴅ {}
     public partial interface ValidatingAdmissionPolicyBindingInterface {}
     public partial interface ValidatingAdmissionPolicyBindingsGetter {}
-    [GoLocalName("ValidatingAdmissionPolicyExpansion")] public partial interface ValidatingAdmissionPolicyExpansionᴅ {}
+    [GoLocalName("ValidatingAdmissionPolicyExpansion", Stored = typeof(object))] public partial interface ValidatingAdmissionPolicyExpansionᴅ {}
     public partial interface ValidatingAdmissionPolicyInterface {}
     public partial struct AdmissionregistrationV1alpha1Client {}
     // </TypeAccessibility>

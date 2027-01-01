@@ -178,7 +178,7 @@ internal static error encode⁔(/*this*/ ж<Serializer> Ꮡs, runtime.Object obj
 
     {
         var (co, ok) = obj._<runtime.CacheableObject>(ᐧ); if (ok) {
-            return co.CacheEncode(s.Identifier(), [GoFunc("(*Serializer).encode.func1")] (runtime.Object objΔ1, io.Writer wΔ1) => Ꮡs.Value.doEncode(objΔ1, wΔ1, memAlloc), w);
+            return co.CacheEncode(s.Identifier(), [GoFunc("(*Serializer).encode.func1")] (runtime.Object objΔ1, io.Writer wΔ1) => Ꮡs.doEncode(objΔ1, wΔ1, memAlloc), w);
         }
     }
     return s.doEncode(obj, w, memAlloc);
@@ -196,12 +196,12 @@ internal static error doEncode⁔(/*this*/ ref Serializer s, runtime.Object obj,
     case ж<runtime.Unknown> t: {
         var estimatedSize = prefixSize + (uint64)t.Size();
         var data = memAlloc.Allocate(estimatedSize);
-        var (i, err) = t.MarshalTo(data.slice((nint)(prefixSize)));
+        var (i, err) = t.MarshalTo(data.slice(prefixSize));
         if (err != nil) {
             return err;
         }
         copy(data, s.prefix);
-        (_, err) = w.Write(data.slice(0, (nint)(prefixSize + (uint64)i)));
+        (_, err) = w.Write(data.slice(0, prefixSize + (uint64)i));
         return err;
     }
     default: {
@@ -228,14 +228,14 @@ internal static error doEncode⁔(/*this*/ ref Serializer s, runtime.Object obj,
         var estimatedSize = prefixSize + estimateUnknownSize(Ꮡunk, encodedSize);
         var data = memAlloc.Allocate(estimatedSize);
 
-        var (i, err) = Ꮡunk.NestedMarshalTo(data.slice((nint)(prefixSize)), t, encodedSize);
+        var (i, err) = Ꮡunk.NestedMarshalTo(data.slice(prefixSize), t, encodedSize);
         if (err != nil) {
             return err;
         }
 
         copy(data, s.prefix);
 
-        (_, err) = w.Write(data.slice(0, (nint)(prefixSize + (uint64)i)));
+        (_, err) = w.Write(data.slice(0, prefixSize + (uint64)i));
         return err;
     }
     case {} Δt when Δt._<unbufferedMarshaller>(out var t): {
@@ -248,14 +248,14 @@ internal static error doEncode⁔(/*this*/ ref Serializer s, runtime.Object obj,
         var estimatedSize = prefixSize + (uint64)Ꮡunk.Size();
         data = memAlloc.Allocate(estimatedSize);
 
-        (var i, err) = Ꮡunk.MarshalTo(data.slice((nint)(prefixSize)));
+        (var i, err) = Ꮡunk.MarshalTo(data.slice(prefixSize));
         if (err != nil) {
             return err;
         }
 
         copy(data, s.prefix);
 
-        (_, err) = w.Write(data.slice(0, (nint)(prefixSize + (uint64)i)));
+        (_, err) = w.Write(data.slice(0, prefixSize + (uint64)i));
         return err;
     }
     default: {
@@ -422,7 +422,7 @@ internal static error encode⁔(/*this*/ ж<RawSerializer> Ꮡs, runtime.Object 
 
     {
         var (co, ok) = obj._<runtime.CacheableObject>(ᐧ); if (ok) {
-            return co.CacheEncode(s.Identifier(), [GoFunc("(*RawSerializer).encode.func1")] (runtime.Object objΔ1, io.Writer wΔ1) => Ꮡs.Value.doEncode(objΔ1, wΔ1, memAlloc), w);
+            return co.CacheEncode(s.Identifier(), [GoFunc("(*RawSerializer).encode.func1")] (runtime.Object objΔ1, io.Writer wΔ1) => Ꮡs.doEncode(objΔ1, wΔ1, memAlloc), w);
         }
     }
     return s.doEncode(obj, w, memAlloc);

@@ -120,7 +120,7 @@ public static partial class descfmt_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class descfmtᴛrecords {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void AppendRecs(this ref records rs, @string fieldName, /*[2]*/ array<@string> newRecs) => descfmt_package.AppendRecs⁔(ref rs, fieldName, newRecs);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void AppendRecs(this ref records rs, @string fieldName, /*[2]*/ array<@string> newRecs) => descfmt_package.AppendRecs⁔(ref rs, fieldName, newRecs);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Append(this ref records rs, reflect.Value v, params ꓸꓸꓸattrAndName resultsʗp) => descfmt_package.Append⁔(ref rs, v, resultsʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void appendAttribute(this ref records rs, reflect.Value val, @string name, any attrVal) => descfmt_package.appendAttribute⁔(ref rs, val, name, attrVal);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string Join(this ж<records> Ꮡrs) => descfmt_package.Join⁔(Ꮡrs);

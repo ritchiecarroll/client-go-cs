@@ -203,8 +203,8 @@ public static partial class remotecommand_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class remotecommandᴛFallbackExecutor {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Stream(this ref FallbackExecutor f, StreamOptions options) => remotecommand_package.Stream⁔(ref f, options);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error StreamWithContext(this ref FallbackExecutor f, context.Context ctx, StreamOptions options) => remotecommand_package.StreamWithContext⁔(ref f, ctx, options);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Stream(this ref FallbackExecutor f, StreamOptions options) => remotecommand_package.Stream⁔(ref f, options);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error StreamWithContext(this ref FallbackExecutor f, context.Context ctx, StreamOptions options) => remotecommand_package.StreamWithContext⁔(ref f, ctx, options);
 }
 partial class remotecommandᴛerrorDecoderV2 {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error decode(this ref errorDecoderV2 d, slice<byte> message) => remotecommand_package.decode⁔(ref d, message);
@@ -217,12 +217,12 @@ partial class remotecommandᴛheartbeat {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void start(this ж<heartbeat> Ꮡh) => remotecommand_package.start⁔(Ꮡh);
 }
 partial class remotecommandᴛreaderWrapper {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Read(this readerWrapper r, slice<byte> p) => remotecommand_package.Read⁔(r, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Read(this readerWrapper r, slice<byte> p) => remotecommand_package.Read⁔(r, p);
 }
 partial class remotecommandᴛspdyStreamExecutor {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Stream(this ж<spdyStreamExecutor> Ꮡe, StreamOptions options) => remotecommand_package.Stream⁔(Ꮡe, options);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (httpstream.Connection, streamProtocolHandler, error) newConnectionAndStream(this ref spdyStreamExecutor e, context.Context ctx, StreamOptions options) => remotecommand_package.newConnectionAndStream⁔(ref e, ctx, options);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error StreamWithContext(this ж<spdyStreamExecutor> Ꮡe, context.Context ctx, StreamOptions options) => remotecommand_package.StreamWithContext⁔(Ꮡe, ctx, options);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error StreamWithContext(this ж<spdyStreamExecutor> Ꮡe, context.Context ctx, StreamOptions options) => remotecommand_package.StreamWithContext⁔(Ꮡe, ctx, options);
 }
 partial class remotecommandᴛstream {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint n, error err) Read(this ref stream s, slice<byte> p) => remotecommand_package.Read⁔(ref s, p);
@@ -233,22 +233,22 @@ partial class remotecommandᴛstream {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static uint32 Identifier(this ref stream s) => remotecommand_package.Identifier⁔(ref s);
 }
 partial class remotecommandᴛstreamProtocolV1 {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error stream(this ж<streamProtocolV1> Ꮡp, logr.Logger logger, streamCreator conn, channel/*<-*/<EmptyStruct> ready) => remotecommand_package.stream⁔(Ꮡp, logger, conn, ready);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error stream(this ж<streamProtocolV1> Ꮡp, logr.Logger logger, streamCreator conn, channel/*<-*/<EmptyStruct> ready) => remotecommand_package.stream⁔(Ꮡp, logger, conn, ready);
 }
 partial class remotecommandᴛstreamProtocolV2 {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error createStreams(this ref streamProtocolV2 p, streamCreator conn) => remotecommand_package.createStreams⁔(ref p, conn);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void copyStdin(this ж<streamProtocolV2> Ꮡp, logr.Logger logger) => remotecommand_package.copyStdin⁔(Ꮡp, logger);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void copyStdout(this ж<streamProtocolV2> Ꮡp, logr.Logger logger, ж<sync.WaitGroup> Ꮡwg) => remotecommand_package.copyStdout⁔(Ꮡp, logger, Ꮡwg);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void copyStderr(this ж<streamProtocolV2> Ꮡp, logr.Logger logger, ж<sync.WaitGroup> Ꮡwg) => remotecommand_package.copyStderr⁔(Ꮡp, logger, Ꮡwg);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error createStreams(this ref streamProtocolV2 p, streamCreator conn) => remotecommand_package.createStreams⁔(ref p, conn);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void copyStdin(this ж<streamProtocolV2> Ꮡp, logr.Logger logger) => remotecommand_package.copyStdin⁔(Ꮡp, logger);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void copyStdout(this ж<streamProtocolV2> Ꮡp, logr.Logger logger, ж<sync.WaitGroup> Ꮡwg) => remotecommand_package.copyStdout⁔(Ꮡp, logger, Ꮡwg);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void copyStderr(this ж<streamProtocolV2> Ꮡp, logr.Logger logger, ж<sync.WaitGroup> Ꮡwg) => remotecommand_package.copyStderr⁔(Ꮡp, logger, Ꮡwg);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error stream(this ж<streamProtocolV2> Ꮡp, logr.Logger logger, streamCreator conn, channel/*<-*/<EmptyStruct> ready) => remotecommand_package.stream⁔(Ꮡp, logger, conn, ready);
 }
 partial class remotecommandᴛstreamProtocolV3 {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error createStreams(this ref streamProtocolV3 p, streamCreator conn) => remotecommand_package.createStreams⁔(ref p, conn);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void handleResizes(this ж<streamProtocolV3> Ꮡp, logr.Logger logger) => remotecommand_package.handleResizes⁔(Ꮡp, logger);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error createStreams(this ref streamProtocolV3 p, streamCreator conn) => remotecommand_package.createStreams⁔(ref p, conn);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void handleResizes(this ж<streamProtocolV3> Ꮡp, logr.Logger logger) => remotecommand_package.handleResizes⁔(Ꮡp, logger);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error stream(this ж<streamProtocolV3> Ꮡp, logr.Logger logger, streamCreator conn, channel/*<-*/<EmptyStruct> ready) => remotecommand_package.stream⁔(Ꮡp, logger, conn, ready);
 }
 partial class remotecommandᴛstreamProtocolV4 {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error createStreams(this ref streamProtocolV4 p, streamCreator conn) => remotecommand_package.createStreams⁔(ref p, conn);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error createStreams(this ref streamProtocolV4 p, streamCreator conn) => remotecommand_package.createStreams⁔(ref p, conn);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void handleResizes(this ref streamProtocolV4 p, logr.Logger logger) => remotecommand_package.handleResizes⁔(ref p, logger);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error stream(this ж<streamProtocolV4> Ꮡp, logr.Logger logger, streamCreator conn, channel/*<-*/<EmptyStruct> ready) => remotecommand_package.stream⁔(Ꮡp, logger, conn, ready);
 }
@@ -259,11 +259,11 @@ partial class remotecommandᴛwsStreamCreator {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<stream> getStream(this ж<wsStreamCreator> Ꮡc, byte id) => remotecommand_package.getStream⁔(Ꮡc, id);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error setStream(this ж<wsStreamCreator> Ꮡc, byte id, ж<stream> Ꮡs) => remotecommand_package.setStream⁔(Ꮡc, id, Ꮡs);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (httpstream.Stream, error) CreateStream(this ж<wsStreamCreator> Ꮡc, http.Header headers) => remotecommand_package.CreateStream⁔(Ꮡc, headers);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void readDemuxLoop(this ж<wsStreamCreator> Ꮡc, nint bufferSize, time.Duration period, time.Duration deadline) => remotecommand_package.readDemuxLoop⁔(Ꮡc, bufferSize, period, deadline);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void readDemuxLoop(this ж<wsStreamCreator> Ꮡc, nint bufferSize, time.Duration period, time.Duration deadline) => remotecommand_package.readDemuxLoop⁔(Ꮡc, bufferSize, period, deadline);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void closeAllStreamReaders(this ж<wsStreamCreator> Ꮡc, error err) => remotecommand_package.closeAllStreamReaders⁔(Ꮡc, err);
 }
 partial class remotecommandᴛwsStreamExecutor {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Stream(this ж<wsStreamExecutor> Ꮡe, StreamOptions options) => remotecommand_package.Stream⁔(Ꮡe, options);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error StreamWithContext(this ж<wsStreamExecutor> Ꮡe, context.Context ctx, StreamOptions options) => remotecommand_package.StreamWithContext⁔(Ꮡe, ctx, options);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error StreamWithContext(this ж<wsStreamExecutor> Ꮡe, context.Context ctx, StreamOptions options) => remotecommand_package.StreamWithContext⁔(Ꮡe, ctx, options);
 }
 // </MethodForwarders>

@@ -67,17 +67,17 @@ internal static void runValidation(ж<testing.T> t, ж<runtime.Scheme> Ꮡscheme
             var subresourcesʗ1 = subresources;
             t.Run(gvk.String(), [GoFunc("runValidation.func1")] (ж<testing.T> tΔ1) => {
                 if (gvkʗ1.Version != runtime.APIVersionInternal) {
-                    var (versioned, errΔ1) = Ꮡscheme.Value.New(gvkʗ1);
+                    var (versioned, errΔ1) = Ꮡscheme.New(gvkʗ1);
                     if (errΔ1 != nil) {
                         tΔ1.Fatal(errΔ1);
                     }
-                    errΔ1 = Ꮡscheme.Value.Convert(unversioned, versioned, default);
+                    errΔ1 = Ꮡscheme.Convert(unversioned, versioned, default);
                     if (ignoreConversionErrors && errΔ1 != nil) {
                         tΔ1.Skipf("Failed to convert object from internal type to %s: %v", gvkʗ1.Version, errΔ1);
                     } else if (errΔ1 != nil) {
                         tΔ1.Fatal(errΔ1);
                     }
-                    fn(tΔ1, gvʗ1.String(), Ꮡscheme.Value.Validate(context.Background(), optionsʗ1, versioned, subresourcesʗ1.ꓸꓸꓸ));
+                    fn(tΔ1, gvʗ1.String(), Ꮡscheme.Validate(context.Background(), optionsʗ1, versioned, subresourcesʗ1.ꓸꓸꓸ));
                 }
             });
         }
@@ -108,11 +108,11 @@ internal static void runUpdateValidation(ж<testing.T> t, ж<runtime.Scheme> Ꮡ
             var subresourcesʗ1 = subresources;
             t.Run(gvk.String(), [GoFunc("runUpdateValidation.func1")] (ж<testing.T> tΔ1) => {
                 if (gvkʗ1.Version != runtime.APIVersionInternal) {
-                    var (versionedNew, errΔ1) = Ꮡscheme.Value.New(gvkʗ1);
+                    var (versionedNew, errΔ1) = Ꮡscheme.New(gvkʗ1);
                     if (errΔ1 != nil) {
                         tΔ1.Fatal(errΔ1);
                     }
-                    errΔ1 = Ꮡscheme.Value.Convert(unversionedNew, versionedNew, default);
+                    errΔ1 = Ꮡscheme.Convert(unversionedNew, versionedNew, default);
                     if (ignoreConversionErrors && errΔ1 != nil) {
                         tΔ1.Skipf("Failed to convert object from internal type to %s: %v", gvkʗ1.Version, errΔ1);
                     } else if (errΔ1 != nil) {
@@ -120,12 +120,12 @@ internal static void runUpdateValidation(ж<testing.T> t, ж<runtime.Scheme> Ꮡ
                     }
                     runtime.Object versionedOld = default;
                     if (unversionedOld != nil) {
-                        (versionedOld, errΔ1) = Ꮡscheme.Value.New(gvkʗ1);
+                        (versionedOld, errΔ1) = Ꮡscheme.New(gvkʗ1);
                         if (errΔ1 != nil) {
                             tΔ1.Fatal(errΔ1);
                         }
 
-                        errΔ1 = Ꮡscheme.Value.Convert(unversionedOld, versionedOld, default);
+                        errΔ1 = Ꮡscheme.Convert(unversionedOld, versionedOld, default);
                         if (ignoreConversionErrors && errΔ1 != nil) {
                             tΔ1.Skipf("Failed to convert object from internal type to %s: %v", gvkʗ1.Version, errΔ1);
                         } else if (errΔ1 != nil) {
@@ -133,7 +133,7 @@ internal static void runUpdateValidation(ж<testing.T> t, ж<runtime.Scheme> Ꮡ
                         }
                     }
 
-                    fn(tΔ1, gvʗ1.String(), Ꮡscheme.Value.ValidateUpdate(context.Background(), optionsʗ1, versionedNew, versionedOld, subresourcesʗ1.ꓸꓸꓸ));
+                    fn(tΔ1, gvʗ1.String(), Ꮡscheme.ValidateUpdate(context.Background(), optionsʗ1, versionedNew, versionedOld, subresourcesʗ1.ꓸꓸꓸ));
                 }
             });
         }

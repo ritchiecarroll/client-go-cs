@@ -94,7 +94,7 @@ internal static (Func<ж<Coder>, addressableValue, ж<jsonopts.Struct>, error>, 
         if (vΔ1 == nil) {
             return (fnc, false);
         }
-        return (vΔ1._ᶠ<Func<ж<Coder>, addressableValue, ж<jsonopts.Struct>, error>>(), true);
+        return (vΔ1._ᶠ<Func<ж<Coder>, addressableValue, ж<jsonopts.Struct>, error>>(""), true);
     }
 
     slice<Func<ж<Coder>, addressableValue, ж<jsonopts.Struct>, error>> fncs = default;
@@ -126,7 +126,7 @@ internal static (Func<ж<Coder>, addressableValue, ж<jsonopts.Struct>, error>, 
     };
 
     var (v, _) = Ꮡa.ᏑfncCache.LoadOrStore(t, (fnc).OrTypedNilFunc());
-    return (v._ᶠ<Func<ж<Coder>, addressableValue, ж<jsonopts.Struct>, error>>(), true);
+    return (v._ᶠ<Func<ж<Coder>, addressableValue, ж<jsonopts.Struct>, error>>(""), true);
 }
 
 public static ж<Marshalers> MarshalFunc<T, Tᴺ>(Func<T, (slice<byte>, error)> fn) {
@@ -136,7 +136,7 @@ public static ж<Marshalers> MarshalFunc<T, Tᴺ>(Func<T, (slice<byte>, error)> 
     var typFnc = new typedMarshaler(
         typ: t,
         fnc: [GoFunc("MarshalFunc[...].func1")] error (ж<jsontext.Encoder> enc, addressableValue va, ж<jsonopts.Struct> mo) => {
-            var (val, err) = fn(va.castTo(tʗ1).Interface()._<T>());
+            var (val, err) = fn(va.castTo(tʗ1).Interface()._<T>([]));
             if (err != nil) {
                 err = wrapSkipFunc(err, "marshal function of type func(T) ([]byte, error)");
                 if (mo.Flags.Get(jsonflags.ReportErrorsWithLegacySemantics)) {
@@ -174,7 +174,7 @@ public static ж<Marshalers> MarshalToFunc<T, Tᴺ>(Func<ж<jsontext.Encoder>, T
             var xe = export.Encoder(enc);
             var (prevDepth, prevLength) = xe.Tokens.DepthLength();
             xe.of(jsontext.encoderState.ᏑFlags).Set((jsonflags.Bools)(jsonflags.WithinArshalCall | 1));
-            var err = fn(enc, va.castTo(tʗ1).Interface()._<T>());
+            var err = fn(enc, va.castTo(tʗ1).Interface()._<T>([]));
             xe.of(jsontext.encoderState.ᏑFlags).Set((jsonflags.Bools)(jsonflags.WithinArshalCall | 0));
             var (currDepth, currLength) = xe.Tokens.DepthLength();
             if (err == nil && (prevDepth != currDepth || prevLength + 1 != currLength)) {
@@ -215,7 +215,7 @@ public static ж<Unmarshalers> UnmarshalFunc<T, Tᴺ>(Func<slice<byte>, T, error
             if (err != nil) {
                 return err;
             }
-            err = fn(val, va.castTo(tʗ1).Interface()._<T>());
+            err = fn(val, va.castTo(tʗ1).Interface()._<T>([]));
             if (err != nil) {
                 err = wrapSkipFunc(err, "unmarshal function of type func([]byte, T) error");
                 if (uo.Flags.Get(jsonflags.ReportErrorsWithLegacySemantics)) {
@@ -240,7 +240,7 @@ public static ж<Unmarshalers> UnmarshalFromFunc<T, Tᴺ>(Func<ж<jsontext.Decod
             var xd = export.Decoder(dec);
             var (prevDepth, prevLength) = xd.Tokens.DepthLength();
             xd.of(jsontext.decoderState.ᏑFlags).Set((jsonflags.Bools)(jsonflags.WithinArshalCall | 1));
-            var err = fn(dec, va.castTo(tʗ1).Interface()._<T>());
+            var err = fn(dec, va.castTo(tʗ1).Interface()._<T>([]));
             xd.of(jsontext.decoderState.ᏑFlags).Set((jsonflags.Bools)(jsonflags.WithinArshalCall | 0));
             var (currDepth, currLength) = xd.Tokens.DepthLength();
             if (err == nil && (prevDepth != currDepth || prevLength + 1 != currLength)) {

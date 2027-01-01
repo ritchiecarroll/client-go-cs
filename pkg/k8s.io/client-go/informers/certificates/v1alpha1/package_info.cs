@@ -92,7 +92,7 @@ public static partial class v1alpha1_package
     internal partial struct clusterTrustBundleInformer {}
     internal partial struct clusterTrustBundleTypedInformerAdapter {}
     internal partial struct version {}
-    [GoLocalName("ClusterTrustBundleIndexInformer")] public partial interface ClusterTrustBundleIndexInformerᴅ {}
+    [GoLocalName("ClusterTrustBundleIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.certificates.v1alpha1_package.ClusterTrustBundle>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.certificates.v1alpha1_package.ClusterTrustBundle>>>))] public partial interface ClusterTrustBundleIndexInformerᴅ {}
     public partial interface ClusterTrustBundleInformer {}
     public partial interface Interface {}
     public partial interface TypedClusterTrustBundleInformer {}
@@ -137,10 +137,10 @@ public static partial class v1alpha1_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1alpha1ᴛclusterTrustBundleInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref clusterTrustBundleInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<clusterTrustBundleInformer> Ꮡf) => v1alpha1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ClusterTrustBundleIndexInformer TypedInformer(this ж<clusterTrustBundleInformer> Ꮡf) => v1alpha1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static certificatesv1alpha1.ClusterTrustBundleLister Lister(this ж<clusterTrustBundleInformer> Ꮡf) => v1alpha1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref clusterTrustBundleInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<clusterTrustBundleInformer> Ꮡf) => v1alpha1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ClusterTrustBundleIndexInformer TypedInformer(this ж<clusterTrustBundleInformer> Ꮡf) => v1alpha1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static certificatesv1alpha1.ClusterTrustBundleLister Lister(this ж<clusterTrustBundleInformer> Ꮡf) => v1alpha1_package.Lister⁔(Ꮡf);
 }
 partial class v1alpha1ᴛclusterTrustBundleTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ClusterTrustBundleIndexInformer TypedInformer(this ref clusterTrustBundleTypedInformerAdapter a) => v1alpha1_package.TypedInformer⁔(ref a);

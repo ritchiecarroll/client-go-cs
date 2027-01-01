@@ -83,8 +83,8 @@ public static partial class golang_lru_package
 
     // <TypeAccessibility>
     [GoMemberRecord("key", GoMemberFact.Descriptor, typeof(Keyᴅ))] internal partial struct entry {}
-    [GoLocalName("Key")] public partial interface Keyᴅ {}
-    public partial struct Cache {}
+    [GoLocalName("Key", Stored = typeof(object))] public partial interface Keyᴅ {}
+    [GoMemberRecord("OnEvicted", GoMemberFact.Descriptor, typeof(Action<Keyᴅ, any>))] public partial struct Cache {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import
@@ -117,7 +117,7 @@ partial class golang_lruᴛCache {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (any value, bool ok) Get(this ref Cache c, Key key) => golang_lru_package.Get⁔(ref c, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Remove(this ref Cache c, Key key) => golang_lru_package.Remove⁔(ref c, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void RemoveOldest(this ref Cache c) => golang_lru_package.RemoveOldest⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void removeElement(this ref Cache c, ж<list.Element> Ꮡe) => golang_lru_package.removeElement⁔(ref c, Ꮡe);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void removeElement(this ref Cache c, ж<list.Element> Ꮡe) => golang_lru_package.removeElement⁔(ref c, Ꮡe);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static nint Len(this ref Cache c) => golang_lru_package.Len⁔(ref c);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Clear(this ref Cache c) => golang_lru_package.Clear⁔(ref c);
 }

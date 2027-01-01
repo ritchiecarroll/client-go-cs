@@ -69,7 +69,7 @@ public static partial class v1alpha1_package
     // <TypeAccessibility>
     internal partial struct clusterTrustBundleLister {}
     public partial interface ClusterTrustBundleLister {}
-    [GoLocalName("ClusterTrustBundleListerExpansion")] public partial interface ClusterTrustBundleListerExpansionᴅ {}
+    [GoLocalName("ClusterTrustBundleListerExpansion", Stored = typeof(object))] public partial interface ClusterTrustBundleListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

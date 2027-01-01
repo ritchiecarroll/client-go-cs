@@ -78,7 +78,7 @@ public static partial class v1alpha1_package
     // <TypeAccessibility>
     internal partial struct clusterTrustBundles {}
     public partial interface CertificatesV1alpha1Interface {}
-    [GoLocalName("ClusterTrustBundleExpansion")] public partial interface ClusterTrustBundleExpansionᴅ {}
+    [GoLocalName("ClusterTrustBundleExpansion", Stored = typeof(object))] public partial interface ClusterTrustBundleExpansionᴅ {}
     public partial interface ClusterTrustBundleInterface {}
     public partial interface ClusterTrustBundlesGetter {}
     public partial struct CertificatesV1alpha1Client {}

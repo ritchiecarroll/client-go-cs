@@ -77,7 +77,7 @@ public static partial class v1_package
 
     // <TypeAccessibility>
     internal partial struct events {}
-    [GoLocalName("EventExpansion")] public partial interface EventExpansionᴅ {}
+    [GoLocalName("EventExpansion", Stored = typeof(object))] public partial interface EventExpansionᴅ {}
     public partial interface EventInterface {}
     public partial interface EventsGetter {}
     public partial interface EventsV1Interface {}

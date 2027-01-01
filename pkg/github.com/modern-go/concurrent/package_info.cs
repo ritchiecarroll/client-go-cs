@@ -126,8 +126,8 @@ public static partial class concurrent_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class concurrentᴛUnboundedExecutor {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Go(this ж<UnboundedExecutor> Ꮡexecutor, Action<context.Context> handler) => concurrent_package.Go⁔(Ꮡexecutor, handler);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Stop(this ref UnboundedExecutor executor) => concurrent_package.Stop⁔(ref executor);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Go(this ж<UnboundedExecutor> Ꮡexecutor, Action<context.Context> handler) => concurrent_package.Go⁔(Ꮡexecutor, handler);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Stop(this ref UnboundedExecutor executor) => concurrent_package.Stop⁔(ref executor);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void StopAndWaitForever(this ж<UnboundedExecutor> Ꮡexecutor) => concurrent_package.StopAndWaitForever⁔(Ꮡexecutor);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void StopAndWait(this ж<UnboundedExecutor> Ꮡexecutor, context.Context ctx) => concurrent_package.StopAndWait⁔(Ꮡexecutor, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool checkNoActiveGoroutines(this ж<UnboundedExecutor> Ꮡexecutor) => concurrent_package.checkNoActiveGoroutines⁔(Ꮡexecutor);

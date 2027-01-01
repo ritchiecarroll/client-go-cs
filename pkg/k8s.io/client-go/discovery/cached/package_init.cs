@@ -2,7 +2,7 @@
 // Package-level variable initialization ordered to match Go's dependency order
 // (types.Info.InitOrder), with the imported packages first and the init functions last (ᴛᴛinit).
 // Each initᴛ method lives beside its variable's declaration; the field initializers run first.
-namespace go.k8s.io.client_go.discovery.cached;
+namespace go.k8s.io.client_go.discovery.cachedΔ;
 
 partial class memory_package {
     // Runs this package's initialization as Go does, once: the packages of the program it imports, in Go's

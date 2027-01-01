@@ -79,7 +79,7 @@ public static partial class v1alpha1_package
     // <TypeAccessibility>
     internal partial struct selfSubjectReviews {}
     public partial interface AuthenticationV1alpha1Interface {}
-    [GoLocalName("SelfSubjectReviewExpansion")] public partial interface SelfSubjectReviewExpansionᴅ {}
+    [GoLocalName("SelfSubjectReviewExpansion", Stored = typeof(object))] public partial interface SelfSubjectReviewExpansionᴅ {}
     public partial interface SelfSubjectReviewInterface {}
     public partial interface SelfSubjectReviewsGetter {}
     public partial struct AuthenticationV1alpha1Client {}

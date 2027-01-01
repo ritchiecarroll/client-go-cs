@@ -82,11 +82,11 @@ public static partial class v1beta2_package
     // <TypeAccessibility>
     internal partial struct flowSchemas {}
     internal partial struct priorityLevelConfigurations {}
-    [GoLocalName("FlowSchemaExpansion")] public partial interface FlowSchemaExpansionᴅ {}
+    [GoLocalName("FlowSchemaExpansion", Stored = typeof(object))] public partial interface FlowSchemaExpansionᴅ {}
     public partial interface FlowSchemaInterface {}
     public partial interface FlowSchemasGetter {}
     public partial interface FlowcontrolV1beta2Interface {}
-    [GoLocalName("PriorityLevelConfigurationExpansion")] public partial interface PriorityLevelConfigurationExpansionᴅ {}
+    [GoLocalName("PriorityLevelConfigurationExpansion", Stored = typeof(object))] public partial interface PriorityLevelConfigurationExpansionᴅ {}
     public partial interface PriorityLevelConfigurationInterface {}
     public partial interface PriorityLevelConfigurationsGetter {}
     public partial struct FlowcontrolV1beta2Client {}

@@ -120,7 +120,7 @@ public static partial class serialize_package
 // <MethodForwarders>
 partial class serializeᴛFormatter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void FormatKVs(this Formatter f, ж<bytes.Buffer> Ꮡb, params variadic<slice<any>> kvsʗp) => serialize_package.FormatKVs⁔(f, Ꮡb, kvsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void formatAny(this Formatter f, ж<bytes.Buffer> Ꮡb, any v) => serialize_package.formatAny⁔(f, Ꮡb, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void formatAny(this Formatter f, ж<bytes.Buffer> Ꮡb, any v) => serialize_package.formatAny⁔(f, Ꮡb, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string KVFormat(this Formatter f, ж<bytes.Buffer> Ꮡb, any k, any v) => serialize_package.KVFormat⁔(f, Ꮡb, k, v);
 }
 // </MethodForwarders>

@@ -320,13 +320,13 @@ internal static any jsonToYAMLValue(any j) {
         return ret;
     }
     case float64 jΔ1: {
-        var i64 = (int64)jΔ1; if (jΔ1 == (float64)i64) {
+        var i64 = trunc<int64>(jΔ1); if (jΔ1 == (float64)i64) {
             nint i = (nint)i64; if (i64 == (int64)i) {
                 return i;
             }
             return i64;
         }
-        var ui64 = (uint64)jΔ1; if (jΔ1 == (float64)ui64) {
+        var ui64 = trunc<uint64>(jΔ1); if (jΔ1 == (float64)ui64) {
             return ui64;
         }
         return jΔ1;

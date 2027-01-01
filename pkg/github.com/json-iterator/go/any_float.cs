@@ -31,34 +31,34 @@ internal static bool ToBool⁔(/*this*/ ref floatAny any) {
 }
 
 internal static nint ToInt⁔(/*this*/ ref floatAny any) {
-    return (nint)any.val;
+    return trunc<nint>(any.val);
 }
 
 internal static int32 ToInt32⁔(/*this*/ ref floatAny any) {
-    return (int32)any.val;
+    return trunc<int32>(any.val);
 }
 
 internal static int64 ToInt64⁔(/*this*/ ref floatAny any) {
-    return (int64)any.val;
+    return trunc<int64>(any.val);
 }
 
 internal static nuint ToUint⁔(/*this*/ ref floatAny any) {
     if (any.val > 0D) {
-        return (nuint)any.val;
+        return trunc<nuint>(any.val);
     }
     return 0;
 }
 
 internal static uint32 ToUint32⁔(/*this*/ ref floatAny any) {
     if (any.val > 0D) {
-        return (uint32)any.val;
+        return trunc<uint32>(any.val);
     }
     return 0;
 }
 
 internal static uint64 ToUint64⁔(/*this*/ ref floatAny any) {
     if (any.val > 0D) {
-        return (uint64)any.val;
+        return trunc<uint64>(any.val);
     }
     return 0;
 }

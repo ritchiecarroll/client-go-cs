@@ -147,42 +147,42 @@ public static partial class spdy_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class spdyᴛcompatConnectionAdapter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (httpstream.Stream, error) CreateStream(this ref compatConnectionAdapter c, http.Header headers) => spdy_package.CreateStream⁔(ref c, headers);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref compatConnectionAdapter c) => spdy_package.Close⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static /*<-*/channel<bool> CloseChan(this ref compatConnectionAdapter c) => spdy_package.CloseChan⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void SetIdleTimeout(this ref compatConnectionAdapter c, time.Duration timeout) => spdy_package.SetIdleTimeout⁔(ref c, timeout);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (httpstream.Stream, error) CreateStream(this ref compatConnectionAdapter c, http.Header headers) => spdy_package.CreateStream⁔(ref c, headers);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref compatConnectionAdapter c) => spdy_package.Close⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static /*<-*/channel<bool> CloseChan(this ref compatConnectionAdapter c) => spdy_package.CloseChan⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void SetIdleTimeout(this ref compatConnectionAdapter c, time.Duration timeout) => spdy_package.SetIdleTimeout⁔(ref c, timeout);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void RemoveStreams(this ref compatConnectionAdapter c, params variadic<global::go.k8s.io.apimachinery.pkg.util.httpstream_package.Stream> streamsʗp) => spdy_package.RemoveStreams⁔(ref c, streamsʗp);
 }
 partial class spdyᴛcompatStreamAdapter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Read(this ref compatStreamAdapter s, slice<byte> p) => spdy_package.Read⁔(ref s, p);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Write(this ref compatStreamAdapter s, slice<byte> p) => spdy_package.Write⁔(ref s, p);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref compatStreamAdapter s) => spdy_package.Close⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Reset(this ref compatStreamAdapter s) => spdy_package.Reset⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.Header Headers(this ref compatStreamAdapter s) => spdy_package.Headers⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static uint32 Identifier(this ref compatStreamAdapter s) => spdy_package.Identifier⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Read(this ref compatStreamAdapter s, slice<byte> p) => spdy_package.Read⁔(ref s, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Write(this ref compatStreamAdapter s, slice<byte> p) => spdy_package.Write⁔(ref s, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref compatStreamAdapter s) => spdy_package.Close⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Reset(this ref compatStreamAdapter s) => spdy_package.Reset⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static http.Header Headers(this ref compatStreamAdapter s) => spdy_package.Headers⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static uint32 Identifier(this ref compatStreamAdapter s) => spdy_package.Identifier⁔(ref s);
 }
 partial class spdyᴛcompatUpgraderAdapter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (httpstream.Connection, error) NewConnection(this ref compatUpgraderAdapter u, ж<http.Response> Ꮡresp) => spdy_package.NewConnection⁔(ref u, Ꮡresp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (httpstream.Connection, error) NewConnection(this ref compatUpgraderAdapter u, ж<http.Response> Ꮡresp) => spdy_package.NewConnection⁔(ref u, Ꮡresp);
 }
 partial class spdyᴛdialer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (httpstream.Connection, @string, error) Dial(this ref dialer d, params ꓸꓸꓸstring protocolsʗp) => spdy_package.Dial⁔(ref d, protocolsʗp);
 }
 partial class spdyᴛstreamingConnectionAdapter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (streamhttp.Stream, error) CreateStream(this ref streamingConnectionAdapter c, http.Header headers) => spdy_package.CreateStream⁔(ref c, headers);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref streamingConnectionAdapter c) => spdy_package.Close⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static /*<-*/channel<bool> CloseChan(this ref streamingConnectionAdapter c) => spdy_package.CloseChan⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void SetIdleTimeout(this ref streamingConnectionAdapter c, time.Duration timeout) => spdy_package.SetIdleTimeout⁔(ref c, timeout);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (streamhttp.Stream, error) CreateStream(this ref streamingConnectionAdapter c, http.Header headers) => spdy_package.CreateStream⁔(ref c, headers);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref streamingConnectionAdapter c) => spdy_package.Close⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static /*<-*/channel<bool> CloseChan(this ref streamingConnectionAdapter c) => spdy_package.CloseChan⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void SetIdleTimeout(this ref streamingConnectionAdapter c, time.Duration timeout) => spdy_package.SetIdleTimeout⁔(ref c, timeout);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void RemoveStreams(this ref streamingConnectionAdapter c, params ꓸꓸꓸhttpstreamꓸStream streamsʗp) => spdy_package.RemoveStreams⁔(ref c, streamsʗp);
 }
 partial class spdyᴛstreamingDialerAdapter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (streamhttp.Connection, @string, error) Dial(this ref streamingDialerAdapter d, params ꓸꓸꓸstring protocolsʗp) => spdy_package.Dial⁔(ref d, protocolsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (streamhttp.Connection, @string, error) Dial(this ref streamingDialerAdapter d, params ꓸꓸꓸstring protocolsʗp) => spdy_package.Dial⁔(ref d, protocolsʗp);
 }
 partial class spdyᴛstreamingStreamAdapter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Read(this ref streamingStreamAdapter s, slice<byte> p) => spdy_package.Read⁔(ref s, p);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Write(this ref streamingStreamAdapter s, slice<byte> p) => spdy_package.Write⁔(ref s, p);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref streamingStreamAdapter s) => spdy_package.Close⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Reset(this ref streamingStreamAdapter s) => spdy_package.Reset⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static http.Header Headers(this ref streamingStreamAdapter s) => spdy_package.Headers⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static uint32 Identifier(this ref streamingStreamAdapter s) => spdy_package.Identifier⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Read(this ref streamingStreamAdapter s, slice<byte> p) => spdy_package.Read⁔(ref s, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Write(this ref streamingStreamAdapter s, slice<byte> p) => spdy_package.Write⁔(ref s, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref streamingStreamAdapter s) => spdy_package.Close⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Reset(this ref streamingStreamAdapter s) => spdy_package.Reset⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static http.Header Headers(this ref streamingStreamAdapter s) => spdy_package.Headers⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static uint32 Identifier(this ref streamingStreamAdapter s) => spdy_package.Identifier⁔(ref s);
 }
 // </MethodForwarders>

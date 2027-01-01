@@ -77,9 +77,9 @@ public static partial class v1beta1_package
     internal partial struct eventLister {}
     internal partial struct eventNamespaceLister {}
     public partial interface EventLister {}
-    [GoLocalName("EventListerExpansion")] public partial interface EventListerExpansionᴅ {}
+    [GoLocalName("EventListerExpansion", Stored = typeof(object))] public partial interface EventListerExpansionᴅ {}
     public partial interface EventNamespaceLister {}
-    [GoLocalName("EventNamespaceListerExpansion")] public partial interface EventNamespaceListerExpansionᴅ {}
+    [GoLocalName("EventNamespaceListerExpansion", Stored = typeof(object))] public partial interface EventNamespaceListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

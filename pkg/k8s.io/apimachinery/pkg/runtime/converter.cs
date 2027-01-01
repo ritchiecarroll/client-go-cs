@@ -67,7 +67,7 @@ partial struct fieldsCache {
 
 internal static ж<fieldsCache> newFieldsCache() {
     var cache = Ꮡ(new fieldsCache());
-    cache.Ꮡvalue.Store(new fieldsCacheMap(0));
+    cache.value.Store(new fieldsCacheMap(0));
     return cache;
 }
 
@@ -326,7 +326,7 @@ internal static error fromUnstructured(reflect.Value sv, reflect.Value dv, ж<fr
 }
 
 internal static ж<fieldInfo> fieldInfoFromField(reflect.Type structType, nint field) { GoFrame ᒐ = default; try {
-    var fieldCacheMap = fieldCache.Ꮡvalue.Load()._<fieldsCacheMap>();
+    var fieldCacheMap = fieldCache.value.Load()._<fieldsCacheMap>();
     var (infoΔ1, ok) = fieldCacheMap[new structField(structType, field), ꟷ]; if (ok) {
         return infoΔ1;
     }
@@ -360,13 +360,13 @@ internal static ж<fieldInfo> fieldInfoFromField(reflect.Type structType, nint f
 
     fieldCache.of(fieldsCache.ᏑMutex).Lock();
     defer(fieldCache.of(fieldsCache.ᏑMutex).Unlock, ref ᒐ);
-    fieldCacheMap = fieldCache.Ꮡvalue.Load()._<fieldsCacheMap>();
+    fieldCacheMap = fieldCache.value.Load()._<fieldsCacheMap>();
     var newFieldCacheMap = new fieldsCacheMap(0);
     foreach (var (k, v) in fieldCacheMap) {
         newFieldCacheMap[k] = v;
     }
     newFieldCacheMap[new structField(structType, field)] = info;
-    fieldCache.Ꮡvalue.Store(newFieldCacheMap);
+    fieldCache.value.Store(newFieldCacheMap);
     return info;
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); return default; } finally { ᒐ.Run(); } }
 

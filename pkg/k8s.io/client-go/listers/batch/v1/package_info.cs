@@ -93,13 +93,13 @@ public static partial class v1_package
     internal partial struct jobLister {}
     internal partial struct jobNamespaceLister {}
     public partial interface CronJobLister {}
-    [GoLocalName("CronJobListerExpansion")] public partial interface CronJobListerExpansionᴅ {}
+    [GoLocalName("CronJobListerExpansion", Stored = typeof(object))] public partial interface CronJobListerExpansionᴅ {}
     public partial interface CronJobNamespaceLister {}
-    [GoLocalName("CronJobNamespaceListerExpansion")] public partial interface CronJobNamespaceListerExpansionᴅ {}
+    [GoLocalName("CronJobNamespaceListerExpansion", Stored = typeof(object))] public partial interface CronJobNamespaceListerExpansionᴅ {}
     public partial interface JobLister {}
     public partial interface JobListerExpansion {}
     public partial interface JobNamespaceLister {}
-    [GoLocalName("JobNamespaceListerExpansion")] public partial interface JobNamespaceListerExpansionᴅ {}
+    [GoLocalName("JobNamespaceListerExpansion", Stored = typeof(object))] public partial interface JobNamespaceListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

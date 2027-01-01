@@ -33,12 +33,12 @@ internal static MemoryAllocator _ᴛ1ʗ = new AllocatorжMemoryAllocator(Ꮡ(new
 
 internal static slice<byte> Allocate⁔(/*this*/ ref Allocator a, uint64 n) {
     if ((uint64)cap(a.buf) >= n) {
-        a.buf = a.buf.slice(0, (nint)(n));
+        a.buf = a.buf.slice(0, n);
         return a.buf;
     }
     var size = (uint64)(2 * cap(a.buf)) + n;
     a.buf = new slice<byte>((nint)(size));
-    a.buf = a.buf.slice(0, (nint)(n));
+    a.buf = a.buf.slice(0, n);
     return a.buf;
 }
 

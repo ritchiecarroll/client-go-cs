@@ -33,7 +33,7 @@ public static readonly @string HeaderUpgrade = "Upgrade"u8;
 public static readonly @string HeaderProtocolVersion = "X-Stream-Protocol-Version"u8;
 public static readonly @string HeaderAcceptedProtocolVersions = "X-Accepted-Stream-Protocol-Versions"u8;
 
-public delegate error NewStreamHandler(Stream stream, /*<-*/channel<EmptyStruct> replySent);
+[GoDescriptorType(Self = typeof(Func<Stream, global::go.golib.RecvChanᴅ<EmptyStruct>, error>))] public delegate error NewStreamHandler(Stream stream, /*<-*/channel<EmptyStruct> replySent);
 
 public static error NoOpNewStreamHandler(Stream stream, /*<-*/channel<EmptyStruct> replySent) { return default; }
 

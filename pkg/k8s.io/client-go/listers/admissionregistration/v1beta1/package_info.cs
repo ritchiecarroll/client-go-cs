@@ -94,17 +94,17 @@ public static partial class v1beta1_package
     internal partial struct validatingAdmissionPolicyLister {}
     internal partial struct validatingWebhookConfigurationLister {}
     public partial interface MutatingAdmissionPolicyBindingLister {}
-    [GoLocalName("MutatingAdmissionPolicyBindingListerExpansion")] public partial interface MutatingAdmissionPolicyBindingListerExpansionᴅ {}
+    [GoLocalName("MutatingAdmissionPolicyBindingListerExpansion", Stored = typeof(object))] public partial interface MutatingAdmissionPolicyBindingListerExpansionᴅ {}
     public partial interface MutatingAdmissionPolicyLister {}
-    [GoLocalName("MutatingAdmissionPolicyListerExpansion")] public partial interface MutatingAdmissionPolicyListerExpansionᴅ {}
+    [GoLocalName("MutatingAdmissionPolicyListerExpansion", Stored = typeof(object))] public partial interface MutatingAdmissionPolicyListerExpansionᴅ {}
     public partial interface MutatingWebhookConfigurationLister {}
-    [GoLocalName("MutatingWebhookConfigurationListerExpansion")] public partial interface MutatingWebhookConfigurationListerExpansionᴅ {}
+    [GoLocalName("MutatingWebhookConfigurationListerExpansion", Stored = typeof(object))] public partial interface MutatingWebhookConfigurationListerExpansionᴅ {}
     public partial interface ValidatingAdmissionPolicyBindingLister {}
-    [GoLocalName("ValidatingAdmissionPolicyBindingListerExpansion")] public partial interface ValidatingAdmissionPolicyBindingListerExpansionᴅ {}
+    [GoLocalName("ValidatingAdmissionPolicyBindingListerExpansion", Stored = typeof(object))] public partial interface ValidatingAdmissionPolicyBindingListerExpansionᴅ {}
     public partial interface ValidatingAdmissionPolicyLister {}
-    [GoLocalName("ValidatingAdmissionPolicyListerExpansion")] public partial interface ValidatingAdmissionPolicyListerExpansionᴅ {}
+    [GoLocalName("ValidatingAdmissionPolicyListerExpansion", Stored = typeof(object))] public partial interface ValidatingAdmissionPolicyListerExpansionᴅ {}
     public partial interface ValidatingWebhookConfigurationLister {}
-    [GoLocalName("ValidatingWebhookConfigurationListerExpansion")] public partial interface ValidatingWebhookConfigurationListerExpansionᴅ {}
+    [GoLocalName("ValidatingWebhookConfigurationListerExpansion", Stored = typeof(object))] public partial interface ValidatingWebhookConfigurationListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

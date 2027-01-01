@@ -77,9 +77,9 @@ public static partial class v2_package
     internal partial struct horizontalPodAutoscalerLister {}
     internal partial struct horizontalPodAutoscalerNamespaceLister {}
     public partial interface HorizontalPodAutoscalerLister {}
-    [GoLocalName("HorizontalPodAutoscalerListerExpansion")] public partial interface HorizontalPodAutoscalerListerExpansionᴅ {}
+    [GoLocalName("HorizontalPodAutoscalerListerExpansion", Stored = typeof(object))] public partial interface HorizontalPodAutoscalerListerExpansionᴅ {}
     public partial interface HorizontalPodAutoscalerNamespaceLister {}
-    [GoLocalName("HorizontalPodAutoscalerNamespaceListerExpansion")] public partial interface HorizontalPodAutoscalerNamespaceListerExpansionᴅ {}
+    [GoLocalName("HorizontalPodAutoscalerNamespaceListerExpansion", Stored = typeof(object))] public partial interface HorizontalPodAutoscalerNamespaceListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

@@ -87,13 +87,13 @@ public static partial class v1beta1_package
     internal partial struct podCertificateRequestLister {}
     internal partial struct podCertificateRequestNamespaceLister {}
     public partial interface CertificateSigningRequestLister {}
-    [GoLocalName("CertificateSigningRequestListerExpansion")] public partial interface CertificateSigningRequestListerExpansionᴅ {}
+    [GoLocalName("CertificateSigningRequestListerExpansion", Stored = typeof(object))] public partial interface CertificateSigningRequestListerExpansionᴅ {}
     public partial interface ClusterTrustBundleLister {}
-    [GoLocalName("ClusterTrustBundleListerExpansion")] public partial interface ClusterTrustBundleListerExpansionᴅ {}
+    [GoLocalName("ClusterTrustBundleListerExpansion", Stored = typeof(object))] public partial interface ClusterTrustBundleListerExpansionᴅ {}
     public partial interface PodCertificateRequestLister {}
-    [GoLocalName("PodCertificateRequestListerExpansion")] public partial interface PodCertificateRequestListerExpansionᴅ {}
+    [GoLocalName("PodCertificateRequestListerExpansion", Stored = typeof(object))] public partial interface PodCertificateRequestListerExpansionᴅ {}
     public partial interface PodCertificateRequestNamespaceLister {}
-    [GoLocalName("PodCertificateRequestNamespaceListerExpansion")] public partial interface PodCertificateRequestNamespaceListerExpansionᴅ {}
+    [GoLocalName("PodCertificateRequestNamespaceListerExpansion", Stored = typeof(object))] public partial interface PodCertificateRequestNamespaceListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

@@ -77,7 +77,7 @@ public static partial class v1beta1_package
 
     // <TypeAccessibility>
     internal partial struct storageVersionMigrations {}
-    [GoLocalName("StorageVersionMigrationExpansion")] public partial interface StorageVersionMigrationExpansionᴅ {}
+    [GoLocalName("StorageVersionMigrationExpansion", Stored = typeof(object))] public partial interface StorageVersionMigrationExpansionᴅ {}
     public partial interface StorageVersionMigrationInterface {}
     public partial interface StorageVersionMigrationsGetter {}
     public partial interface StoragemigrationV1beta1Interface {}

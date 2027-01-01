@@ -141,7 +141,7 @@ internal static ж<arshaler> makeBoolArshaler(reflect.Type t) {
     ref var fncs = ref heap(new arshaler(), out var Ꮡfncs);
     fncs.marshal = [GoFunc("makeBoolArshaler.func1")] error (ж<jsontext.Encoder> enc, addressableValue va, ж<jsonopts.Struct> mo) => {
         var xe = export.Encoder(enc);
-        if (mo.Format != ""u8 && mo.FormatDepth == xe.Tokens.Depth()) {
+        if (mo.Format != ""u8 && ((xe.Tokens.Depth()) is var evalᴛ1 && mo.FormatDepth == evalᴛ1)) {
             return newInvalidFormatError(new jsontext_Encoderжcoder(enc), t);
         }
 
@@ -165,7 +165,7 @@ internal static ж<arshaler> makeBoolArshaler(reflect.Type t) {
     };
     fncs.unmarshal = [GoFunc("makeBoolArshaler.func2")] error (ж<jsontext.Decoder> dec, addressableValue va, ж<jsonopts.Struct> uo) => {
         var xd = export.Decoder(dec);
-        if (uo.Format != ""u8 && uo.FormatDepth == xd.Tokens.Depth()) {
+        if (uo.Format != ""u8 && ((xd.Tokens.Depth()) is var evalᴛ2 && uo.FormatDepth == evalᴛ2)) {
             return newInvalidFormatError(new jsontext_Decoderжcoder(dec), t);
         }
         var (tok, err) = dec.ReadToken();
@@ -223,7 +223,7 @@ internal static ж<arshaler> makeStringArshaler(reflect.Type t) {
     ref var fncs = ref heap(new arshaler(), out var Ꮡfncs);
     fncs.marshal = [GoFunc("makeStringArshaler.func1")] error (ж<jsontext.Encoder> enc, addressableValue va, ж<jsonopts.Struct> mo) => {
         var xe = export.Encoder(enc);
-        if (mo.Format != ""u8 && mo.FormatDepth == xe.Tokens.Depth()) {
+        if (mo.Format != ""u8 && ((xe.Tokens.Depth()) is var evalᴛ1 && mo.FormatDepth == evalᴛ1)) {
             return newInvalidFormatError(new jsontext_Encoderжcoder(enc), t);
         }
 
@@ -257,7 +257,7 @@ internal static ж<arshaler> makeStringArshaler(reflect.Type t) {
     };
     fncs.unmarshal = [GoFunc("makeStringArshaler.func2")] error (ж<jsontext.Decoder> dec, addressableValue va, ж<jsonopts.Struct> uo) => {
         var xd = export.Decoder(dec);
-        if (uo.Format != ""u8 && uo.FormatDepth == xd.Tokens.Depth()) {
+        if (uo.Format != ""u8 && ((xd.Tokens.Depth()) is var evalᴛ2 && uo.FormatDepth == evalᴛ2)) {
             return newInvalidFormatError(new jsontext_Decoderжcoder(dec), t);
         }
         ref var flags = ref heap(new jsonwire.ValueFlags(), out var Ꮡflags);
@@ -341,7 +341,7 @@ internal static ж<arshaler> makeBytesArshaler(reflect.Type t, ж<arshaler> Ꮡf
         }
         var xe = export.Encoder(enc);
         var appendEncode = appendEncodeBase64;
-        if (mo.Format != ""u8 && mo.FormatDepth == xe.Tokens.Depth()) {
+        if (mo.Format != ""u8 && ((xe.Tokens.Depth()) is var evalᴛ1 && mo.FormatDepth == evalᴛ1)) {
             var exprᴛ1 = mo.Format;
             switch (ᐧ) {
             case {} when exprᴛ1 == "base64"u8: {
@@ -392,7 +392,7 @@ internal static ж<arshaler> makeBytesArshaler(reflect.Type t, ж<arshaler> Ꮡf
         }
         var xd = export.Decoder(dec);
         var (appendDecode, encodedLen) = (appendDecodeBase64, encodedLenBase64);
-        if (uo.Format != ""u8 && uo.FormatDepth == xd.Tokens.Depth()) {
+        if (uo.Format != ""u8 && ((xd.Tokens.Depth()) is var evalᴛ2 && uo.FormatDepth == evalᴛ2)) {
             var exprᴛ2 = uo.Format;
             switch (ᐧ) {
             case {} when exprᴛ2 == "base64"u8: {
@@ -479,7 +479,7 @@ internal static ж<arshaler> makeIntArshaler(reflect.Type t) {
     nint bits = t.Bits();
     fncs.marshal = [GoFunc("makeIntArshaler.func1")] error (ж<jsontext.Encoder> enc, addressableValue va, ж<jsonopts.Struct> mo) => {
         var xe = export.Encoder(enc);
-        if (mo.Format != ""u8 && mo.FormatDepth == xe.Tokens.Depth()) {
+        if (mo.Format != ""u8 && ((xe.Tokens.Depth()) is var evalᴛ1 && mo.FormatDepth == evalᴛ1)) {
             return newInvalidFormatError(new jsontext_Encoderжcoder(enc), t);
         }
 
@@ -498,7 +498,7 @@ internal static ж<arshaler> makeIntArshaler(reflect.Type t) {
     };
     fncs.unmarshal = [GoFunc("makeIntArshaler.func2")] error (ж<jsontext.Decoder> dec, addressableValue va, ж<jsonopts.Struct> uo) => {
         var xd = export.Decoder(dec);
-        if (uo.Format != ""u8 && uo.FormatDepth == xd.Tokens.Depth()) {
+        if (uo.Format != ""u8 && ((xd.Tokens.Depth()) is var evalᴛ2 && uo.FormatDepth == evalᴛ2)) {
             return newInvalidFormatError(new jsontext_Decoderжcoder(dec), t);
         }
         var stringify = xd.Tokens.Last.NeedObjectName() || uo.Flags.Get(jsonflags.StringifyNumbers);
@@ -571,7 +571,7 @@ internal static ж<arshaler> makeUintArshaler(reflect.Type t) {
     nint bits = t.Bits();
     fncs.marshal = [GoFunc("makeUintArshaler.func1")] error (ж<jsontext.Encoder> enc, addressableValue va, ж<jsonopts.Struct> mo) => {
         var xe = export.Encoder(enc);
-        if (mo.Format != ""u8 && mo.FormatDepth == xe.Tokens.Depth()) {
+        if (mo.Format != ""u8 && ((xe.Tokens.Depth()) is var evalᴛ1 && mo.FormatDepth == evalᴛ1)) {
             return newInvalidFormatError(new jsontext_Encoderжcoder(enc), t);
         }
 
@@ -590,7 +590,7 @@ internal static ж<arshaler> makeUintArshaler(reflect.Type t) {
     };
     fncs.unmarshal = [GoFunc("makeUintArshaler.func2")] error (ж<jsontext.Decoder> dec, addressableValue va, ж<jsonopts.Struct> uo) => {
         var xd = export.Decoder(dec);
-        if (uo.Format != ""u8 && uo.FormatDepth == xd.Tokens.Depth()) {
+        if (uo.Format != ""u8 && ((xd.Tokens.Depth()) is var evalᴛ2 && uo.FormatDepth == evalᴛ2)) {
             return newInvalidFormatError(new jsontext_Decoderжcoder(dec), t);
         }
         var stringify = xd.Tokens.Last.NeedObjectName() || uo.Flags.Get(jsonflags.StringifyNumbers);
@@ -655,7 +655,7 @@ internal static ж<arshaler> makeFloatArshaler(reflect.Type t) {
     fncs.marshal = [GoFunc("makeFloatArshaler.func1")] error (ж<jsontext.Encoder> enc, addressableValue va, ж<jsonopts.Struct> mo) => {
         var xe = export.Encoder(enc);
         bool allowNonFinite = default;
-        if (mo.Format != ""u8 && mo.FormatDepth == xe.Tokens.Depth()) {
+        if (mo.Format != ""u8 && ((xe.Tokens.Depth()) is var evalᴛ1 && mo.FormatDepth == evalᴛ1)) {
             if (mo.Format == "nonfinite"u8) {
                 allowNonFinite = true;
             } else {
@@ -688,7 +688,7 @@ internal static ж<arshaler> makeFloatArshaler(reflect.Type t) {
     fncs.unmarshal = [GoFunc("makeFloatArshaler.func2")] error (ж<jsontext.Decoder> dec, addressableValue va, ж<jsonopts.Struct> uo) => {
         var xd = export.Decoder(dec);
         bool allowNonFinite = default;
-        if (uo.Format != ""u8 && uo.FormatDepth == xd.Tokens.Depth()) {
+        if (uo.Format != ""u8 && ((xd.Tokens.Depth()) is var evalᴛ2 && uo.FormatDepth == evalᴛ2)) {
             if (uo.Format == "nonfinite"u8) {
                 allowNonFinite = true;
             } else {
@@ -790,7 +790,7 @@ internal static ж<arshaler> makeMapArshaler(reflect.Type t) {
         }
 
         var emitNull = mo.Flags.Get(jsonflags.FormatNilMapAsNull);
-        if (mo.Format != ""u8 && mo.FormatDepth == xe.Tokens.Depth()) {
+        if (mo.Format != ""u8 && ((xe.Tokens.Depth()) is var evalᴛ1 && mo.FormatDepth == evalᴛ1)) {
             var exprᴛ1 = mo.Format;
             switch (ᐧ) {
             case {} when exprᴛ1 == "emitnull"u8: {
@@ -836,10 +836,10 @@ internal static ж<arshaler> makeMapArshaler(reflect.Type t) {
             var marshalVal = ᏑvalFncs.ValueSlot.marshal;
             if (mo.Marshalers != nil) {
                 bool ok = default;
-                var evalᴛ1 = t.Key();
-                (marshalKey, ok) = mo.Marshalers._<ж<Marshalers>>().lookup(marshalKey, evalᴛ1);
-                var evalᴛ2 = t.Elem();
-                (marshalVal, _) = mo.Marshalers._<ж<Marshalers>>().lookup(marshalVal, evalᴛ2);
+                var evalᴛ2 = t.Key();
+                (marshalKey, ok) = mo.Marshalers._<ж<Marshalers>>().lookup(marshalKey, evalᴛ2);
+                var evalᴛ3 = t.Elem();
+                (marshalVal, _) = mo.Marshalers._<ж<Marshalers>>().lookup(marshalVal, evalᴛ3);
                 nonDefaultKey = nonDefaultKey || ok;
             }
             var k = newAddressableValue(t.Key());
@@ -876,8 +876,8 @@ internal static ж<arshaler> makeMapArshaler(reflect.Type t) {
                 var names = getStrings(n);
                 for ((nint i, var iter) = (0, va.Value.MapRange()); i < n && iter.Next(); i++) {
                     k.Value.SetIterKey(iter);
-                    var evalᴛ3 = k.Value.String();
-                    (names.ValueSlot)[i] = evalᴛ3;
+                    var evalᴛ4 = k.Value.String();
+                    (names.ValueSlot)[i] = evalᴛ4;
                 }
                 names.Sort();
                 foreach (var (_, name) in range<@string>(names.ValueSlot)) {
@@ -948,7 +948,7 @@ internal static ж<arshaler> makeMapArshaler(reflect.Type t) {
     var initʗ2 = init;
     fncs.unmarshal = [GoFunc("makeMapArshaler.func3")] error (ж<jsontext.Decoder> dec, addressableValue va, ж<jsonopts.Struct> uo) => {
         var xd = export.Decoder(dec);
-        if (uo.Format != ""u8 && uo.FormatDepth == xd.Tokens.Depth()) {
+        if (uo.Format != ""u8 && ((xd.Tokens.Depth()) is var evalᴛ5 && uo.FormatDepth == evalᴛ5)) {
             var exprᴛ2 = uo.Format;
             switch (ᐧ) {
             case {} when exprᴛ2 == "emitnull"u8 || exprᴛ2 == "emitempty"u8: {
@@ -981,10 +981,10 @@ internal static ж<arshaler> makeMapArshaler(reflect.Type t) {
             var unmarshalVal = ᏑvalFncs.ValueSlot.unmarshal;
             if (uo.Unmarshalers != nil) {
                 bool ok = default;
-                var evalᴛ4 = t.Key();
-                (unmarshalKey, ok) = uo.Unmarshalers._<ж<Unmarshalers>>().lookup(unmarshalKey, evalᴛ4);
-                var evalᴛ5 = t.Elem();
-                (unmarshalVal, _) = uo.Unmarshalers._<ж<Unmarshalers>>().lookup(unmarshalVal, evalᴛ5);
+                var evalᴛ6 = t.Key();
+                (unmarshalKey, ok) = uo.Unmarshalers._<ж<Unmarshalers>>().lookup(unmarshalKey, evalᴛ6);
+                var evalᴛ7 = t.Elem();
+                (unmarshalVal, _) = uo.Unmarshalers._<ж<Unmarshalers>>().lookup(unmarshalVal, evalᴛ7);
                 nonDefaultKey = nonDefaultKey || ok;
             }
             var kΔ2 = newAddressableValue(t.Key());
@@ -1089,7 +1089,7 @@ internal static ж<arshaler> makeStructArshaler(reflect.Type t) {
     var initʗ1 = init;
     fncs.marshal = [GoFunc("makeStructArshaler.func2")] error (ж<jsontext.Encoder> enc, addressableValue va, ж<jsonopts.Struct> mo) => {
         var xe = export.Encoder(enc);
-        if (mo.Format != ""u8 && mo.FormatDepth == xe.Tokens.Depth()) {
+        if (mo.Format != ""u8 && ((xe.Tokens.Depth()) is var evalᴛ1 && mo.FormatDepth == evalᴛ1)) {
             return newInvalidFormatError(new jsontext_Encoderжcoder(enc), t);
         }
         Ꮡonce.Do(initʗ1);
@@ -1230,7 +1230,7 @@ internal static ж<arshaler> makeStructArshaler(reflect.Type t) {
     var initʗ2 = init;
     fncs.unmarshal = [GoFunc("makeStructArshaler.func3")] error (ж<jsontext.Decoder> dec, addressableValue va, ж<jsonopts.Struct> uo) => {
         var xd = export.Decoder(dec);
-        if (uo.Format != ""u8 && uo.FormatDepth == xd.Tokens.Depth()) {
+        if (uo.Format != ""u8 && ((xd.Tokens.Depth()) is var evalᴛ2 && uo.FormatDepth == evalᴛ2)) {
             return newInvalidFormatError(new jsontext_Decoderжcoder(dec), t);
         }
         var (tok, err) = dec.ReadToken();
@@ -1426,7 +1426,7 @@ internal static ж<arshaler> makeSliceArshaler(reflect.Type t) {
         }
 
         var emitNull = mo.Flags.Get(jsonflags.FormatNilSliceAsNull);
-        if (mo.Format != ""u8 && mo.FormatDepth == xe.Tokens.Depth()) {
+        if (mo.Format != ""u8 && ((xe.Tokens.Depth()) is var evalᴛ1 && mo.FormatDepth == evalᴛ1)) {
             var exprᴛ1 = mo.Format;
             switch (ᐧ) {
             case {} when exprᴛ1 == "emitnull"u8: {
@@ -1468,8 +1468,8 @@ internal static ж<arshaler> makeSliceArshaler(reflect.Type t) {
         }
         var marshal = ᏑvalFncs.ValueSlot.marshal;
         if (mo.Marshalers != nil) {
-            var evalᴛ1 = t.Elem();
-            (marshal, _) = mo.Marshalers._<ж<Marshalers>>().lookup(marshal, evalᴛ1);
+            var evalᴛ2 = t.Elem();
+            (marshal, _) = mo.Marshalers._<ж<Marshalers>>().lookup(marshal, evalᴛ2);
         }
         foreach (var i in range(n)) {
             var v = new addressableValue(va.Value.Index(i), false);
@@ -1489,7 +1489,7 @@ internal static ж<arshaler> makeSliceArshaler(reflect.Type t) {
     var initʗ2 = init;
     fncs.unmarshal = [GoFunc("makeSliceArshaler.func3")] error (ж<jsontext.Decoder> dec, addressableValue va, ж<jsonopts.Struct> uo) => {
         var xd = export.Decoder(dec);
-        if (uo.Format != ""u8 && uo.FormatDepth == xd.Tokens.Depth()) {
+        if (uo.Format != ""u8 && ((xd.Tokens.Depth()) is var evalᴛ3 && uo.FormatDepth == evalᴛ3)) {
             var exprᴛ2 = uo.Format;
             switch (ᐧ) {
             case {} when exprᴛ2 == "emitnull"u8 || exprᴛ2 == "emitempty"u8: {
@@ -1516,8 +1516,8 @@ internal static ж<arshaler> makeSliceArshaler(reflect.Type t) {
             Ꮡonce.Do(initʗ2);
             var unmarshal = ᏑvalFncs.ValueSlot.unmarshal;
             if (uo.Unmarshalers != nil) {
-                var evalᴛ2 = t.Elem();
-                (unmarshal, _) = uo.Unmarshalers._<ж<Unmarshalers>>().lookup(unmarshal, evalᴛ2);
+                var evalᴛ4 = t.Elem();
+                (unmarshal, _) = uo.Unmarshalers._<ж<Unmarshalers>>().lookup(unmarshal, evalᴛ4);
             }
             var mustZero = true;
             nint cap = va.Value.Cap();
@@ -1576,7 +1576,7 @@ internal static ж<arshaler> makeArrayArshaler(reflect.Type t) {
     var initʗ1 = init;
     fncs.marshal = [GoFunc("makeArrayArshaler.func2")] error (ж<jsontext.Encoder> enc, addressableValue va, ж<jsonopts.Struct> mo) => {
         var xe = export.Encoder(enc);
-        if (mo.Format != ""u8 && mo.FormatDepth == xe.Tokens.Depth()) {
+        if (mo.Format != ""u8 && ((xe.Tokens.Depth()) is var evalᴛ1 && mo.FormatDepth == evalᴛ1)) {
             return newInvalidFormatError(new jsontext_Encoderжcoder(enc), t);
         }
         Ꮡonce.Do(initʗ1);
@@ -1587,8 +1587,8 @@ internal static ж<arshaler> makeArrayArshaler(reflect.Type t) {
         }
         var marshal = ᏑvalFncs.ValueSlot.marshal;
         if (mo.Marshalers != nil) {
-            var evalᴛ1 = t.Elem();
-            (marshal, _) = mo.Marshalers._<ж<Marshalers>>().lookup(marshal, evalᴛ1);
+            var evalᴛ2 = t.Elem();
+            (marshal, _) = mo.Marshalers._<ж<Marshalers>>().lookup(marshal, evalᴛ2);
         }
         foreach (var i in range(n)) {
             var v = new addressableValue(va.Value.Index(i), va.forcedAddr);
@@ -1606,7 +1606,7 @@ internal static ж<arshaler> makeArrayArshaler(reflect.Type t) {
     var initʗ2 = init;
     fncs.unmarshal = [GoFunc("makeArrayArshaler.func3")] error (ж<jsontext.Decoder> dec, addressableValue va, ж<jsonopts.Struct> uo) => {
         var xd = export.Decoder(dec);
-        if (uo.Format != ""u8 && uo.FormatDepth == xd.Tokens.Depth()) {
+        if (uo.Format != ""u8 && ((xd.Tokens.Depth()) is var evalᴛ3 && uo.FormatDepth == evalᴛ3)) {
             return newInvalidFormatError(new jsontext_Decoderжcoder(dec), t);
         }
         var (tok, err) = dec.ReadToken();
@@ -1625,8 +1625,8 @@ internal static ж<arshaler> makeArrayArshaler(reflect.Type t) {
             Ꮡonce.Do(initʗ2);
             var unmarshal = ᏑvalFncs.ValueSlot.unmarshal;
             if (uo.Unmarshalers != nil) {
-                var evalᴛ2 = t.Elem();
-                (unmarshal, _) = uo.Unmarshalers._<ж<Unmarshalers>>().lookup(unmarshal, evalᴛ2);
+                var evalᴛ4 = t.Elem();
+                (unmarshal, _) = uo.Unmarshalers._<ж<Unmarshalers>>().lookup(unmarshal, evalᴛ4);
             }
             nint i = default;
             error errUnmarshal = default;
@@ -1759,7 +1759,7 @@ internal static ж<arshaler> makeInterfaceArshaler(reflect.Type t) {
     var whichMarshalerʗ1 = whichMarshaler;
     fncs.marshal = [GoFunc("makeInterfaceArshaler.func1")] (ж<jsontext.Encoder> enc, addressableValue va, ж<jsonopts.Struct> mo) => {
         var xe = export.Encoder(enc);
-        if (mo.Format != ""u8 && mo.FormatDepth == xe.Tokens.Depth()) {
+        if (mo.Format != ""u8 && ((xe.Tokens.Depth()) is var evalᴛ1 && mo.FormatDepth == evalᴛ1)) {
             return newInvalidFormatError(new jsontext_Encoderжcoder(enc), t);
         }
         if (va.Value.IsNil()) {
@@ -1792,8 +1792,8 @@ internal static ж<arshaler> makeInterfaceArshaler(reflect.Type t) {
         v.Value.Set(va.Value.Elem());
         var marshal = lookupArshaler(v.Value.Type()).marshal;
         if (mo.Marshalers != nil) {
-            var evalᴛ1 = v.Value.Type();
-            (marshal, _) = mo.Marshalers._<ж<Marshalers>>().lookup(marshal, evalᴛ1);
+            var evalᴛ2 = v.Value.Type();
+            (marshal, _) = mo.Marshalers._<ж<Marshalers>>().lookup(marshal, evalᴛ2);
         }
         if (optimizeCommon && AreEqual(t, anyType) && !mo.Flags.Get((jsonflags.Bools)(jsonflags.StringifyNumbers | jsonflags.StringifyBoolsAndStrings)) && mo.Format == ""u8 && (mo.Marshalers == nil || !mo.Marshalers._<ж<Marshalers>>().fromAny)) {
             return marshalValueAny(enc, va.Value.Elem().Interface(), mo);
@@ -1802,7 +1802,7 @@ internal static ж<arshaler> makeInterfaceArshaler(reflect.Type t) {
     };
     fncs.unmarshal = [GoFunc("makeInterfaceArshaler.func2")] error (ж<jsontext.Decoder> dec, addressableValue va, ж<jsonopts.Struct> uo) => {
         var xd = export.Decoder(dec);
-        if (uo.Format != ""u8 && uo.FormatDepth == xd.Tokens.Depth()) {
+        if (uo.Format != ""u8 && ((xd.Tokens.Depth()) is var evalᴛ3 && uo.FormatDepth == evalᴛ3)) {
             return newInvalidFormatError(new jsontext_Decoderжcoder(dec), t);
         }
         if (uo.Flags.Get(jsonflags.MergeWithLegacySemantics) && !va.Value.IsNil()) {
@@ -1876,8 +1876,8 @@ internal static ж<arshaler> makeInterfaceArshaler(reflect.Type t) {
         }
         var unmarshal = lookupArshaler(v.Value.Type()).unmarshal;
         if (uo.Unmarshalers != nil) {
-            var evalᴛ2 = v.Value.Type();
-            (unmarshal, _) = uo.Unmarshalers._<ж<Unmarshalers>>().lookup(unmarshal, evalᴛ2);
+            var evalᴛ4 = v.Value.Type();
+            (unmarshal, _) = uo.Unmarshalers._<ж<Unmarshalers>>().lookup(unmarshal, evalᴛ4);
         }
         var err = unmarshal(dec, v, uo);
         va.Value.Set(v.Value);

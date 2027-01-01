@@ -140,11 +140,11 @@ partial class testingᴛFakeObjectDefaulter {
 }
 partial class testingᴛTestFieldManagerImpl {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string APIVersion(this ref TestFieldManagerImpl f) => testing_package.APIVersion⁔(ref f);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Reset(this ref TestFieldManagerImpl f) => testing_package.Reset⁔(ref f);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static runtime.Object Live(this ref TestFieldManagerImpl f) => testing_package.Live⁔(ref f);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Reset(this ref TestFieldManagerImpl f) => testing_package.Reset⁔(ref f);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static runtime.Object Live(this ref TestFieldManagerImpl f) => testing_package.Live⁔(ref f);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Apply(this ref TestFieldManagerImpl f, runtime.Object obj, @string manager, bool force) => testing_package.Apply⁔(ref f, obj, manager, force);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Update(this ref TestFieldManagerImpl f, runtime.Object obj, @string manager) => testing_package.Update⁔(ref f, obj, manager);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void UpdateNoErrors(this ref TestFieldManagerImpl f, runtime.Object obj, @string manager) => testing_package.UpdateNoErrors⁔(ref f, obj, manager);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<metav1.ManagedFieldsEntry> ManagedFields(this ref TestFieldManagerImpl f) => testing_package.ManagedFields⁔(ref f);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static slice<metav1.ManagedFieldsEntry> ManagedFields(this ref TestFieldManagerImpl f) => testing_package.ManagedFields⁔(ref f);
 }
 // </MethodForwarders>

@@ -131,19 +131,19 @@ public static partial class resourcelock_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class resourcelockᴛLeaseLock {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<LeaderElectionRecord>, slice<byte>, error) Get(this ref LeaseLock ll, context.Context ctx) => resourcelock_package.Get⁔(ref ll, ctx);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Create(this ref LeaseLock ll, context.Context ctx, LeaderElectionRecord lerʗp) => resourcelock_package.Create⁔(ref ll, ctx, lerʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<LeaderElectionRecord>, slice<byte>, error) Get(this ref LeaseLock ll, context.Context ctx) => resourcelock_package.Get⁔(ref ll, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Create(this ref LeaseLock ll, context.Context ctx, LeaderElectionRecord lerʗp) => resourcelock_package.Create⁔(ref ll, ctx, lerʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Update(this ref LeaseLock ll, context.Context ctx, LeaderElectionRecord lerʗp) => resourcelock_package.Update⁔(ref ll, ctx, lerʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void RecordEvent(this ref LeaseLock ll, @string s) => resourcelock_package.RecordEvent⁔(ref ll, s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void RecordEvent(this ref LeaseLock ll, @string s) => resourcelock_package.RecordEvent⁔(ref ll, s);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Describe(this ref LeaseLock ll) => resourcelock_package.Describe⁔(ref ll);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Identity(this ref LeaseLock ll) => resourcelock_package.Identity⁔(ref ll);
 }
 partial class resourcelockᴛMultiLock {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (ж<LeaderElectionRecord>, slice<byte>, error) Get(this ref MultiLock ml, context.Context ctx) => resourcelock_package.Get⁔(ref ml, ctx);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Create(this ref MultiLock ml, context.Context ctx, LeaderElectionRecord ler) => resourcelock_package.Create⁔(ref ml, ctx, ler);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Update(this ref MultiLock ml, context.Context ctx, LeaderElectionRecord ler) => resourcelock_package.Update⁔(ref ml, ctx, ler);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void RecordEvent(this ref MultiLock ml, @string s) => resourcelock_package.RecordEvent⁔(ref ml, s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Describe(this ref MultiLock ml) => resourcelock_package.Describe⁔(ref ml);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Identity(this ref MultiLock ml) => resourcelock_package.Identity⁔(ref ml);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (ж<LeaderElectionRecord>, slice<byte>, error) Get(this ref MultiLock ml, context.Context ctx) => resourcelock_package.Get⁔(ref ml, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Create(this ref MultiLock ml, context.Context ctx, LeaderElectionRecord ler) => resourcelock_package.Create⁔(ref ml, ctx, ler);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Update(this ref MultiLock ml, context.Context ctx, LeaderElectionRecord ler) => resourcelock_package.Update⁔(ref ml, ctx, ler);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void RecordEvent(this ref MultiLock ml, @string s) => resourcelock_package.RecordEvent⁔(ref ml, s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Describe(this ref MultiLock ml) => resourcelock_package.Describe⁔(ref ml);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Identity(this ref MultiLock ml) => resourcelock_package.Identity⁔(ref ml);
 }
 // </MethodForwarders>

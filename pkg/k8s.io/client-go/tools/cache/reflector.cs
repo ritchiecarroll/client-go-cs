@@ -217,7 +217,7 @@ public static partial ж<Reflector> NewReflectorWithOptions(ListerWatcher lw, an
         backoff = Ꮡ(new wait.Backoff(
             Duration: defaultBackoffInit,
             Cap: defaultBackoffMax,
-            Steps: (nint)evalᴛ1,
+            Steps: trunc<nint>(evalᴛ1),
             Factor: defaultBackoffFactor,
             Jitter: defaultBackoffJitter
         ));
@@ -453,7 +453,7 @@ internal static error watch⁔(/*this*/ ж<Reflector> Ꮡr, context.Context ctx,
 
         var propagateRVFromStart = true;
         if (w == nil) {
-            ref var timeoutSeconds = ref heap<int64>((int64)(r.minWatchTimeout.Seconds() + rand.Float64() * (r.maxWatchTimeout.Seconds() - r.minWatchTimeout.Seconds())), out var ᏑtimeoutSeconds);
+            ref var timeoutSeconds = ref heap<int64>(trunc<int64>(r.minWatchTimeout.Seconds() + rand.Float64() * (r.maxWatchTimeout.Seconds() - r.minWatchTimeout.Seconds())), out var ᏑtimeoutSeconds);
             var options = new metav1.ListOptions(
                 ResourceVersion: Ꮡr.LastSyncResourceVersion(),
                 TimeoutSeconds: ᏑtimeoutSeconds,
@@ -679,7 +679,7 @@ internal static (watch.Interface, error) watchList⁔(/*this*/ ж<Reflector> Ꮡ
         resourceVersion = "";
         @string lastKnownRV = Ꮡr.rewatchResourceVersion();
         temporaryStore = NewStore(new KeyFunc(DeletionHandlingMetaNamespaceKeyFunc), storeOpts.ꓸꓸꓸ);
-        ref var timeoutSeconds = ref heap<int64>((int64)(r.minWatchTimeout.Seconds() + rand.Float64() * (r.maxWatchTimeout.Seconds() - r.minWatchTimeout.Seconds())), out var ᏑtimeoutSeconds);
+        ref var timeoutSeconds = ref heap<int64>(trunc<int64>(r.minWatchTimeout.Seconds() + rand.Float64() * (r.maxWatchTimeout.Seconds() - r.minWatchTimeout.Seconds())), out var ᏑtimeoutSeconds);
         var options = new metav1.ListOptions(
             ResourceVersion: lastKnownRV,
             AllowWatchBookmarks: true,

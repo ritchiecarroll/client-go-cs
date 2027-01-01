@@ -98,7 +98,7 @@ public static void RoundtripToUnstructured(ж<testing.T> t, ж<runtime.Scheme> �
             var fuzzerΔ1 = fuzzer.FuzzerFor(fuzzer.MergeFuzzerFuncs(metafuzzer.Funcs, funcs), rand.NewSource(seed), codecsʗ1);
 
             for (nint i = 0; i < FuzzIters.Value; i++) {
-                var (item, err) = Ꮡscheme.Value.New(Ꮡgvk.Value);
+                var (item, err) = Ꮡscheme.New(Ꮡgvk.Value);
                 if (err != nil) {
                     tΔ1.Fatalf("couldn't create external object %v: %v", Ꮡgvk.Value.Kind, err);
                 }
@@ -106,13 +106,13 @@ public static void RoundtripToUnstructured(ж<testing.T> t, ж<runtime.Scheme> �
                 if (nointernalʗ1.Has(Ꮡgvk.Value)) {
                     fuzzerΔ1.Fill(item);
                 } else {
-                    var (internalObj, errΔ1) = Ꮡscheme.Value.New(Ꮡgvk.Value.GroupKind().WithVersion(runtime.APIVersionInternal));
+                    var (internalObj, errΔ1) = Ꮡscheme.New(Ꮡgvk.Value.GroupKind().WithVersion(runtime.APIVersionInternal));
                     if (errΔ1 != nil) {
                         tΔ1.Fatalf("couldn't create internal object %v: %v", Ꮡgvk.Value.Kind, errΔ1);
                     }
                     fuzzerΔ1.Fill(internalObj);
 
-                    var errΔ2 = Ꮡscheme.Value.Convert(internalObj, item, default); if (errΔ2 != nil) {
+                    var errΔ2 = Ꮡscheme.Convert(internalObj, item, default); if (errΔ2 != nil) {
                         tΔ1.Fatalf("conversion for %v failed: %v", Ꮡgvk.Value.Kind, errΔ2);
                     }
                 }

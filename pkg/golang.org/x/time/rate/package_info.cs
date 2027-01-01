@@ -59,7 +59,7 @@ using System.Runtime.CompilerServices;
 // or has none - golib, the BCL and hand-written conversions - and reports its own C# position.
 
 // <GoSourcePositionMaps>
-[assembly: GoPositionMap("golang.org/x/time@v0.15.0/rate/rate.go", "rate.cs", "ABIygoKUAAtQooKCrqKCgqiigoKCqIKqggAGEIKsggAKIoKoggAEFIKClIKClKiCrKKCpoKUgqyigpaEgoKWgoKCkoKmloIAAiaCgqiCroaCgraoooKCgpSClqTIgoKWgoKWgoKUgpKCtqiCyoKsooKUlIKCgpaCqKKClJSCgoKaooKUggAHEJaWgoKolsqCgpaCgqaugoKCqIKCgoKUqoKCppaCpqqCgpQ=", "244-247:1;246-246:1.1", "", "", "205:17")]
+[assembly: GoPositionMap("golang.org/x/time@v0.15.0/rate/rate.go", "rate.cs", "ABIygoKUAAtQooKCrqKCgqiigoKCqIKqggAGEIKsggAKIoKoggAEFIKClIKClKiCrKKCpoKUgqyigpaEgoKWgoKCkoKmloIAAiaCgqiCroaCgraoooKCgpSClqTIgoKWgoKWgoKUgoKCtqiCyoKsooKUlIKCgpaCqKKClJSCgoKaooKUggAHEJaWgoKolsqCgpaCgqaugoKCqIKCgoKUqoKCppaCpqqCgpQ=", "244-247:1;246-246:1.1", "", "", "204:17")]
 [assembly: GoPositionMap("golang.org/x/time@v0.15.0/rate/sometimes.go", "sometimes.cs", "ABRwooKCiIKCpoI=", "", "", "26=Since/1/1/3")]
 // </GoSourcePositionMaps>
 

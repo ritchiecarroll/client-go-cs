@@ -100,19 +100,19 @@ public static partial class v1_package
     internal partial struct resourceClaimTemplateNamespaceLister {}
     internal partial struct resourceSliceLister {}
     public partial interface DeviceClassLister {}
-    [GoLocalName("DeviceClassListerExpansion")] public partial interface DeviceClassListerExpansionᴅ {}
+    [GoLocalName("DeviceClassListerExpansion", Stored = typeof(object))] public partial interface DeviceClassListerExpansionᴅ {}
     public partial interface DeviceTaintRuleLister {}
-    [GoLocalName("DeviceTaintRuleListerExpansion")] public partial interface DeviceTaintRuleListerExpansionᴅ {}
+    [GoLocalName("DeviceTaintRuleListerExpansion", Stored = typeof(object))] public partial interface DeviceTaintRuleListerExpansionᴅ {}
     public partial interface ResourceClaimLister {}
-    [GoLocalName("ResourceClaimListerExpansion")] public partial interface ResourceClaimListerExpansionᴅ {}
+    [GoLocalName("ResourceClaimListerExpansion", Stored = typeof(object))] public partial interface ResourceClaimListerExpansionᴅ {}
     public partial interface ResourceClaimNamespaceLister {}
-    [GoLocalName("ResourceClaimNamespaceListerExpansion")] public partial interface ResourceClaimNamespaceListerExpansionᴅ {}
+    [GoLocalName("ResourceClaimNamespaceListerExpansion", Stored = typeof(object))] public partial interface ResourceClaimNamespaceListerExpansionᴅ {}
     public partial interface ResourceClaimTemplateLister {}
-    [GoLocalName("ResourceClaimTemplateListerExpansion")] public partial interface ResourceClaimTemplateListerExpansionᴅ {}
+    [GoLocalName("ResourceClaimTemplateListerExpansion", Stored = typeof(object))] public partial interface ResourceClaimTemplateListerExpansionᴅ {}
     public partial interface ResourceClaimTemplateNamespaceLister {}
-    [GoLocalName("ResourceClaimTemplateNamespaceListerExpansion")] public partial interface ResourceClaimTemplateNamespaceListerExpansionᴅ {}
+    [GoLocalName("ResourceClaimTemplateNamespaceListerExpansion", Stored = typeof(object))] public partial interface ResourceClaimTemplateNamespaceListerExpansionᴅ {}
     public partial interface ResourceSliceLister {}
-    [GoLocalName("ResourceSliceListerExpansion")] public partial interface ResourceSliceListerExpansionᴅ {}
+    [GoLocalName("ResourceSliceListerExpansion", Stored = typeof(object))] public partial interface ResourceSliceListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

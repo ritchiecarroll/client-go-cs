@@ -74,9 +74,9 @@ public static partial class v1beta1_package
     internal partial struct flowSchemaLister {}
     internal partial struct priorityLevelConfigurationLister {}
     public partial interface FlowSchemaLister {}
-    [GoLocalName("FlowSchemaListerExpansion")] public partial interface FlowSchemaListerExpansionᴅ {}
+    [GoLocalName("FlowSchemaListerExpansion", Stored = typeof(object))] public partial interface FlowSchemaListerExpansionᴅ {}
     public partial interface PriorityLevelConfigurationLister {}
-    [GoLocalName("PriorityLevelConfigurationListerExpansion")] public partial interface PriorityLevelConfigurationListerExpansionᴅ {}
+    [GoLocalName("PriorityLevelConfigurationListerExpansion", Stored = typeof(object))] public partial interface PriorityLevelConfigurationListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

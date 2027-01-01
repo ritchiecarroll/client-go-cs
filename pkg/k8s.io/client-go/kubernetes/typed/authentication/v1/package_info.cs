@@ -85,10 +85,10 @@ public static partial class v1_package
     internal partial struct selfSubjectReviews {}
     internal partial struct tokenReviews {}
     public partial interface AuthenticationV1Interface {}
-    [GoLocalName("SelfSubjectReviewExpansion")] public partial interface SelfSubjectReviewExpansionᴅ {}
+    [GoLocalName("SelfSubjectReviewExpansion", Stored = typeof(object))] public partial interface SelfSubjectReviewExpansionᴅ {}
     public partial interface SelfSubjectReviewInterface {}
     public partial interface SelfSubjectReviewsGetter {}
-    [GoLocalName("TokenReviewExpansion")] public partial interface TokenReviewExpansionᴅ {}
+    [GoLocalName("TokenReviewExpansion", Stored = typeof(object))] public partial interface TokenReviewExpansionᴅ {}
     public partial interface TokenReviewInterface {}
     public partial interface TokenReviewsGetter {}
     public partial struct AuthenticationV1Client {}

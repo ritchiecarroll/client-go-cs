@@ -179,7 +179,7 @@ internal static ж<frozenConfig> frozeWithCacheReuse⁔(/*this*/ Config cfg, sli
 internal static void validateJsonRawMessage⁔(/*this*/ ж<frozenConfig> Ꮡcfg, EncoderExtension extension) {
     var encoder = Ꮡ(new funcEncoder([GoFunc("(*frozenConfig).validateJsonRawMessage.func1")] (@unsafe.Pointer ptr, ж<Stream> stream) => { GoFrame ᒐ = default; try {
         var rawMessage = ~@unsafe.Pointer.To<json.RawMessage>(ptr);
-        var iter = Ꮡcfg.Value.BorrowIterator((slice<byte>)rawMessage);
+        var iter = Ꮡcfg.BorrowIterator((slice<byte>)rawMessage);
         defer(Ꮡcfg.ReturnIterator, iter, ref ᒐ);
         iter.Read();
         if (iter.Error != nil && !AreEqual(iter.Error, io.EOF)) {

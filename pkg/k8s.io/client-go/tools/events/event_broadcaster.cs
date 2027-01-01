@@ -211,7 +211,7 @@ internal static partial void recordToSink⁔(/*this*/ ж<eventBroadcasterImpl> �
             return eventCopyʗ2.DeepCopy();
         } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); return default; } finally { ᒐ.Run(); } })();
         if (evToRecord != nil) {
-            Ꮡe.Value.attemptRecording(ctx, evToRecord);
+            Ꮡe.attemptRecording(ctx, evToRecord);
         }
     });
 }

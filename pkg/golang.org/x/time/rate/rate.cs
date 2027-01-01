@@ -201,8 +201,7 @@ internal static error wait⁔(/*this*/ ж<Limiter> Ꮡlim, context.Context ctx, 
         return default;
     }
     var (ch, stop, advance) = newTimer(delay);
-    var stopʗ1 = stop;
-    defer(() => stopʗ1(), ref ᒐ);
+    defer(ᴛ0 => ᴛ0(), stop, ref ᒐ);
     advance();
     var chᴛ1 = ch;
     var selᴛ3 = ctx.Done();
@@ -320,7 +319,7 @@ internal static time.Duration durationFromTokens⁔(/*this*/ Limit limit, float6
         return InfDuration;
     }
 
-    return (time.Duration)(int64)duration;
+    return (time.Duration)trunc<int64>(duration);
 }
 
 internal static float64 tokensFromDuration⁔(/*this*/ Limit limit, time.Duration d) {

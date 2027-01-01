@@ -78,7 +78,7 @@ using System.Runtime.CompilerServices;
 // or has none - golib, the BCL and hand-written conversions - and reports its own C# position.
 
 // <GoSourcePositionMaps>
-[assembly: GoPositionMap("golang.org/x/oauth2@v0.36.0/deviceauth.go", "deviceauth.cs", "AClWooSClAANFKIAAhKClIKUgpSqtKaClIKUAAgGgoKmooKUgpSCgoKmgoKUgsqCloKClIKCtIyClIKCtqaCgoKmhMaowoKCgrjKgpSCqoKCpoKSgrSkgoKmgoKUqILIpA==", "", "", "", "183:21")]
+[assembly: GoPositionMap("golang.org/x/oauth2@v0.36.0/deviceauth.go", "deviceauth.cs", "AClWooSClAANFKIAAhKClIKUgpSqtKaClIKUAAgGgoKmooKUgpSCgoKmgoKUgsqCloKClIKCtIyClIKCtqaCgoKmhMaowoKCgqjKgpSCqoKCpoKSgrSkgoKmgoKUqILIpA==", "", "", "", "182:21")]
 [assembly: GoPositionMap("golang.org/x/oauth2@v0.36.0/oauth2.go", "oauth2.cs", "ABQ2AAEQABuoAYKKAAkUmIIAAiaigoK4gpSClIKUgpSClJSCAAIaosqClAACILK4gpSClK6CrqK4gpQACySCgqbKgpSClAAJJKKCgoKUgoKUgoKsggAGEIIABSKCgpSCAAsuiIKElJQABRSogoaClJSClA==", "", "", "219=ReuseTokenSource/1/1/3")]
 [assembly: GoPositionMap("golang.org/x/oauth2@v0.36.0/pkce.go", "pkce.cs", "ABQ2jIKClKqCrIKCrIIACRCCgg==", "", "", "39=S256ChallengeFromVerifier/1/1/2")]
 [assembly: GoPositionMap("golang.org/x/oauth2@v0.36.0/token.go", "token.cs", "AB+MAYKClIKUgpSClAACEKK8goKCgqyCgqaCgqaCpICC1oCC2KiYgoKmgoKUqKKqooKUAAkaopKCgpSUAAomgoKCgpSClJQ=")]
@@ -204,7 +204,7 @@ partial class oauth2ᴛToken {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void SetAuthHeader(this ref Token t, ж<http.Request> Ꮡr) => oauth2_package.SetAuthHeader⁔(ref t, Ꮡr);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Token> WithExtra(this ref Token t, any extra) => oauth2_package.WithExtra⁔(ref t, extra);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static any Extra(this ref Token t, @string key) => oauth2_package.Extra⁔(ref t, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool expired(this ref Token t) => oauth2_package.expired⁔(ref t);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool expired(this ref Token t) => oauth2_package.expired⁔(ref t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Valid(this ж<Token> Ꮡt) => oauth2_package.Valid⁔(Ꮡt);
 }
 partial class oauth2ᴛTransport {

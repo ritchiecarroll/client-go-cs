@@ -90,15 +90,15 @@ public static partial class v1beta1_package
     internal partial struct workloadLister {}
     internal partial struct workloadNamespaceLister {}
     public partial interface PodGroupLister {}
-    [GoLocalName("PodGroupListerExpansion")] public partial interface PodGroupListerExpansionᴅ {}
+    [GoLocalName("PodGroupListerExpansion", Stored = typeof(object))] public partial interface PodGroupListerExpansionᴅ {}
     public partial interface PodGroupNamespaceLister {}
-    [GoLocalName("PodGroupNamespaceListerExpansion")] public partial interface PodGroupNamespaceListerExpansionᴅ {}
+    [GoLocalName("PodGroupNamespaceListerExpansion", Stored = typeof(object))] public partial interface PodGroupNamespaceListerExpansionᴅ {}
     public partial interface PriorityClassLister {}
-    [GoLocalName("PriorityClassListerExpansion")] public partial interface PriorityClassListerExpansionᴅ {}
+    [GoLocalName("PriorityClassListerExpansion", Stored = typeof(object))] public partial interface PriorityClassListerExpansionᴅ {}
     public partial interface WorkloadLister {}
-    [GoLocalName("WorkloadListerExpansion")] public partial interface WorkloadListerExpansionᴅ {}
+    [GoLocalName("WorkloadListerExpansion", Stored = typeof(object))] public partial interface WorkloadListerExpansionᴅ {}
     public partial interface WorkloadNamespaceLister {}
-    [GoLocalName("WorkloadNamespaceListerExpansion")] public partial interface WorkloadNamespaceListerExpansionᴅ {}
+    [GoLocalName("WorkloadNamespaceListerExpansion", Stored = typeof(object))] public partial interface WorkloadNamespaceListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

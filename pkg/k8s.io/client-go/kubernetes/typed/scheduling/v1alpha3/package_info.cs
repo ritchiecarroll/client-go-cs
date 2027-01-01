@@ -87,14 +87,14 @@ public static partial class v1alpha3_package
     internal partial struct compositePodGroups {}
     internal partial struct podGroups {}
     internal partial struct workloads {}
-    [GoLocalName("CompositePodGroupExpansion")] public partial interface CompositePodGroupExpansionᴅ {}
+    [GoLocalName("CompositePodGroupExpansion", Stored = typeof(object))] public partial interface CompositePodGroupExpansionᴅ {}
     public partial interface CompositePodGroupInterface {}
     public partial interface CompositePodGroupsGetter {}
-    [GoLocalName("PodGroupExpansion")] public partial interface PodGroupExpansionᴅ {}
+    [GoLocalName("PodGroupExpansion", Stored = typeof(object))] public partial interface PodGroupExpansionᴅ {}
     public partial interface PodGroupInterface {}
     public partial interface PodGroupsGetter {}
     public partial interface SchedulingV1alpha3Interface {}
-    [GoLocalName("WorkloadExpansion")] public partial interface WorkloadExpansionᴅ {}
+    [GoLocalName("WorkloadExpansion", Stored = typeof(object))] public partial interface WorkloadExpansionᴅ {}
     public partial interface WorkloadInterface {}
     public partial interface WorkloadsGetter {}
     public partial struct SchedulingV1alpha3Client {}

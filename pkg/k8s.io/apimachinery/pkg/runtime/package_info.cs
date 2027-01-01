@@ -227,7 +227,7 @@ public static partial class runtime_package
     public partial interface ApplyConfiguration {}
     public partial interface CacheableObject {}
     public partial interface ClientNegotiator {}
-    [GoLocalName("Codec")] public partial interface Codecᴅ {}
+    [GoLocalName("Codec", Stored = typeof(global::go.k8s.io.apimachinery.pkg.runtime_package.Serializer))] public partial interface Codecᴅ {}
     public partial interface Decoder {}
     public partial interface Encoder {}
     public partial interface EncoderWithAllocator {}
@@ -420,7 +420,7 @@ partial class runtimeᴛRawExtension {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static nint /*n*/ Size(this ж<RawExtension> Ꮡm) => runtime_package.Size⁔(Ꮡm);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string String(this ж<RawExtension> Ꮡthis) => runtime_package.String⁔(Ꮡthis);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Unmarshal(this ref RawExtension m, slice<byte> dAtA) => runtime_package.Unmarshal⁔(ref m, dAtA);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void DeepCopyInto(this ж<RawExtension> Ꮡin, ж<RawExtension> Ꮡout) => runtime_package.DeepCopyInto⁔(Ꮡin, Ꮡout);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void DeepCopyInto(this ж<RawExtension> Ꮡin, ж<RawExtension> Ꮡout) => runtime_package.DeepCopyInto⁔(Ꮡin, Ꮡout);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<RawExtension> DeepCopy(this ж<RawExtension> Ꮡin) => runtime_package.DeepCopy⁔(Ꮡin);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string OpenAPIModelName(this RawExtension @in) => runtime_package.OpenAPIModelName⁔(@in);
 }
@@ -432,26 +432,26 @@ partial class runtimeᴛScheme {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static map<@string, reflect.Type> KnownTypes(this ref Scheme s, schema.GroupVersion gv) => runtime_package.KnownTypes⁔(ref s, gv);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<schema.GroupVersion> VersionsForGroupKind(this ref Scheme s, schema.GroupKind gk) => runtime_package.VersionsForGroupKind⁔(ref s, gk);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static map<schema.GroupVersionKind, reflect.Type> AllKnownTypes(this ref Scheme s) => runtime_package.AllKnownTypes⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<schema.GroupVersionKind>, bool, error) ObjectKinds(this ref Scheme s, Object obj) => runtime_package.ObjectKinds⁔(ref s, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (slice<schema.GroupVersionKind>, bool, error) ObjectKinds(this ref Scheme s, Object obj) => runtime_package.ObjectKinds⁔(ref s, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Recognizes(this ref Scheme s, schema.GroupVersionKind gvk) => runtime_package.Recognizes⁔(ref s, gvk);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (bool, bool) IsUnversioned(this ref Scheme s, Object obj) => runtime_package.IsUnversioned⁔(ref s, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (Object, error) New(this ref Scheme s, schema.GroupVersionKind kind) => runtime_package.New⁔(ref s, kind);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error AddIgnoredConversionType(this ref Scheme s, any from, any to) => runtime_package.AddIgnoredConversionType⁔(ref s, from, to);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error AddConversionFunc(this ref Scheme s, any a, any b, Δconversion.ConversionFunc fn) => runtime_package.AddConversionFunc⁔(ref s, a, b, fn);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error AddGeneratedConversionFunc(this ref Scheme s, any a, any b, Δconversion.ConversionFunc fn) => runtime_package.AddGeneratedConversionFunc⁔(ref s, a, b, fn);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error AddIgnoredConversionType(this ref Scheme s, any from, any to) => runtime_package.AddIgnoredConversionType⁔(ref s, from, to);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error AddConversionFunc(this ref Scheme s, any a, any b, Δconversion.ConversionFunc fn) => runtime_package.AddConversionFunc⁔(ref s, a, b, fn);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error AddGeneratedConversionFunc(this ref Scheme s, any a, any b, Δconversion.ConversionFunc fn) => runtime_package.AddGeneratedConversionFunc⁔(ref s, a, b, fn);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error AddFieldLabelConversionFunc(this ref Scheme s, schema.GroupVersionKind gvk, FieldLabelConversionFunc conversionFunc) => runtime_package.AddFieldLabelConversionFunc⁔(ref s, gvk, conversionFunc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void AddTypeDefaultingFunc(this ref Scheme s, Object srcType, Action<any> fn) => runtime_package.AddTypeDefaultingFunc⁔(ref s, srcType, fn);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Default(this ref Scheme s, Object src) => runtime_package.Default⁔(ref s, src);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Default(this ref Scheme s, Object src) => runtime_package.Default⁔(ref s, src);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void AddValidationFunc(this ref Scheme s, Object srcType, Func<context.Context, operation.Operation, any, any, field.ErrorList> fn) => runtime_package.AddValidationFunc⁔(ref s, srcType, fn);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static field.ErrorList Validate(this ref Scheme s, context.Context ctx, map<@string, bool> options, Object @object, params ꓸꓸꓸstring subresourcesʗp) => runtime_package.Validate⁔(ref s, ctx, options, @object, subresourcesʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static field.ErrorList ValidateUpdate(this ref Scheme s, context.Context ctx, map<@string, bool> options, Object @object, Object oldObject, params ꓸꓸꓸstring subresourcesʗp) => runtime_package.ValidateUpdate⁔(ref s, ctx, options, @object, oldObject, subresourcesʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static field.ErrorList Validate(this ref Scheme s, context.Context ctx, map<@string, bool> options, Object @object, params ꓸꓸꓸstring subresourcesʗp) => runtime_package.Validate⁔(ref s, ctx, options, @object, subresourcesʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static field.ErrorList ValidateUpdate(this ref Scheme s, context.Context ctx, map<@string, bool> options, Object @object, Object oldObject, params ꓸꓸꓸstring subresourcesʗp) => runtime_package.ValidateUpdate⁔(ref s, ctx, options, @object, oldObject, subresourcesʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool HasValidationFunc(this ref Scheme s, Object obj) => runtime_package.HasValidationFunc⁔(ref s, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Convert(this ref Scheme s, any @in, any @out, any context) => runtime_package.Convert⁔(ref s, @in, @out, context);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (@string, @string, error) ConvertFieldLabel(this ref Scheme s, schema.GroupVersionKind gvk, @string label, @string value) => runtime_package.ConvertFieldLabel⁔(ref s, gvk, label, value);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (@string, @string, error) ConvertFieldLabel(this ref Scheme s, schema.GroupVersionKind gvk, @string label, @string value) => runtime_package.ConvertFieldLabel⁔(ref s, gvk, label, value);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (Object, error) ConvertToVersion(this ref Scheme s, Object @in, GroupVersioner target) => runtime_package.ConvertToVersion⁔(ref s, @in, target);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (Object, error) UnsafeConvertToVersion(this ref Scheme s, Object @in, GroupVersioner target) => runtime_package.UnsafeConvertToVersion⁔(ref s, @in, target);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Object, error) convertToVersion(this ref Scheme s, bool copy, Object @in, GroupVersioner target) => runtime_package.convertToVersion⁔(ref s, copy, @in, target);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Object, error) unstructuredToTyped(this ref Scheme s, Unstructured @in) => runtime_package.unstructuredToTyped⁔(ref s, @in);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (Object, error) unstructuredToTyped(this ref Scheme s, Unstructured @in) => runtime_package.unstructuredToTyped⁔(ref s, @in);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<Δconversion.Meta> generateConvertMeta(this ref Scheme s, any @in) => runtime_package.generateConvertMeta⁔(ref s, @in);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error SetVersionPriority(this ref Scheme s, params ꓸꓸꓸschemaꓸGroupVersion versionsʗp) => runtime_package.SetVersionPriority⁔(ref s, versionsʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<schema.GroupVersion> PrioritizedVersionsForGroup(this ref Scheme s, @string group) => runtime_package.PrioritizedVersionsForGroup⁔(ref s, group);
@@ -461,7 +461,7 @@ partial class runtimeᴛScheme {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsVersionRegistered(this ref Scheme s, schema.GroupVersion version) => runtime_package.IsVersionRegistered⁔(ref s, version);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void addObservedVersion(this ref Scheme s, schema.GroupVersion version) => runtime_package.addObservedVersion⁔(ref s, version);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Name(this ref Scheme s) => runtime_package.Name⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (@string, error) ToOpenAPIDefinitionName(this ref Scheme s, schema.GroupVersionKind groupVersionKind) => runtime_package.ToOpenAPIDefinitionName⁔(ref s, groupVersionKind);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (@string, error) ToOpenAPIDefinitionName(this ref Scheme s, schema.GroupVersionKind groupVersionKind) => runtime_package.ToOpenAPIDefinitionName⁔(ref s, groupVersionKind);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string OpenAPIModelName(this Scheme @in) => runtime_package.OpenAPIModelName⁔(@in);
 }
 partial class runtimeᴛSchemeBuilder {
@@ -502,7 +502,7 @@ partial class runtimeᴛUnknown {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string String(this ж<Unknown> Ꮡthis) => runtime_package.String⁔(Ꮡthis);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Unmarshal(this ref Unknown m, slice<byte> dAtA) => runtime_package.Unmarshal⁔(ref m, dAtA);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (nint, error) MarshalToWriter(this ж<Unknown> Ꮡm, io.Writer w, nint rawSize, Func<io.Writer, (nint, error)> writeRaw) => runtime_package.MarshalToWriter⁔(Ꮡm, w, rawSize, writeRaw);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (nint, error) NestedMarshalTo(this ж<Unknown> Ꮡm, slice<byte> data, ProtobufMarshaller b, uint64 size) => runtime_package.NestedMarshalTo⁔(Ꮡm, data, b, size);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (nint, error) NestedMarshalTo(this ж<Unknown> Ꮡm, slice<byte> data, ProtobufMarshaller b, uint64 size) => runtime_package.NestedMarshalTo⁔(Ꮡm, data, b, size);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void DeepCopyInto(this ж<Unknown> Ꮡin, ж<Unknown> Ꮡout) => runtime_package.DeepCopyInto⁔(Ꮡin, Ꮡout);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Unknown> DeepCopy(this ж<Unknown> Ꮡin) => runtime_package.DeepCopy⁔(Ꮡin);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Object DeepCopyObject(this ж<Unknown> Ꮡin) => runtime_package.DeepCopyObject⁔(Ꮡin);
@@ -513,23 +513,23 @@ partial class runtimeᴛWithVersionEncoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string OpenAPIModelName(this WithVersionEncoder @in) => runtime_package.OpenAPIModelName⁔(@in);
 }
 partial class runtimeᴛWithoutVersionDecoder {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (Object, ж<schema.GroupVersionKind>, error) Decode(this WithoutVersionDecoder d, slice<byte> data, ж<schema.GroupVersionKind> Ꮡdefaults, Object into) => runtime_package.Decode⁔(d, data, Ꮡdefaults, into);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (Object, ж<schema.GroupVersionKind>, error) Decode(this WithoutVersionDecoder d, slice<byte> data, ж<schema.GroupVersionKind> Ꮡdefaults, Object into) => runtime_package.Decode⁔(d, data, Ꮡdefaults, into);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string OpenAPIModelName(this WithoutVersionDecoder @in) => runtime_package.OpenAPIModelName⁔(@in);
 }
 partial class runtimeᴛbase64Serializer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Encode(this base64Serializer s, Object obj, io.Writer stream) => runtime_package.Encode⁔(s, obj, stream);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error doEncode(this base64Serializer s, Object obj, io.Writer stream) => runtime_package.doEncode⁔(s, obj, stream);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Encode(this base64Serializer s, Object obj, io.Writer stream) => runtime_package.Encode⁔(s, obj, stream);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error doEncode(this base64Serializer s, Object obj, io.Writer stream) => runtime_package.doEncode⁔(s, obj, stream);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Identifier Identifier(this base64Serializer s) => runtime_package.Identifier⁔(s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Object, ж<schema.GroupVersionKind>, error) Decode(this base64Serializer s, slice<byte> data, ж<schema.GroupVersionKind> Ꮡdefaults, Object into) => runtime_package.Decode⁔(s, data, Ꮡdefaults, into);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (Object, ж<schema.GroupVersionKind>, error) Decode(this base64Serializer s, slice<byte> data, ж<schema.GroupVersionKind> Ꮡdefaults, Object into) => runtime_package.Decode⁔(s, data, Ꮡdefaults, into);
 }
 partial class runtimeᴛbuffer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void addLine(this ref buffer b, @string line, nint indent) => runtime_package.addLine⁔(ref b, line, indent);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error flushLines(this ref buffer b, io.Writer w) => runtime_package.flushLines⁔(ref b, w);
 }
 partial class runtimeᴛclientNegotiator {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Encoder, error) Encoder(this ref clientNegotiator n, @string contentType, map<@string, @string> @params) => runtime_package.Encoder⁔(ref n, contentType, @params);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Decoder, error) Decoder(this ref clientNegotiator n, @string contentType, map<@string, @string> @params) => runtime_package.Decoder⁔(ref n, contentType, @params);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Decoder, Serializer, Framer, error) StreamDecoder(this ref clientNegotiator n, @string contentType, map<@string, @string> @params) => runtime_package.StreamDecoder⁔(ref n, contentType, @params);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (Encoder, error) Encoder(this ref clientNegotiator n, @string contentType, map<@string, @string> @params) => runtime_package.Encoder⁔(ref n, contentType, @params);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (Decoder, error) Decoder(this ref clientNegotiator n, @string contentType, map<@string, @string> @params) => runtime_package.Decoder⁔(ref n, contentType, @params);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (Decoder, Serializer, Framer, error) StreamDecoder(this ref clientNegotiator n, @string contentType, map<@string, @string> @params) => runtime_package.StreamDecoder⁔(ref n, contentType, @params);
 }
 partial class runtimeᴛdefaultFramer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static io.ReadCloser NewFrameReader(this defaultFramer _, io.ReadCloser r) => runtime_package.NewFrameReader⁔(_, r);
@@ -540,14 +540,14 @@ partial class runtimeᴛdisabledGroupVersioner {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string Identifier(this disabledGroupVersioner _) => runtime_package.Identifier⁔(_);
 }
 partial class runtimeᴛencodable {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static schema.ObjectKind GetObjectKind(this encodable e) => runtime_package.GetObjectKind⁔(e);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Object DeepCopyObject(this encodable e) => runtime_package.DeepCopyObject⁔(e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static schema.ObjectKind GetObjectKind(this encodable e) => runtime_package.GetObjectKind⁔(e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static Object DeepCopyObject(this encodable e) => runtime_package.DeepCopyObject⁔(e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error UnmarshalJSON(this encodable e, slice<byte> @in) => runtime_package.UnmarshalJSON⁔(e, @in);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, error) MarshalJSON(this encodable e) => runtime_package.MarshalJSON⁔(e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (slice<byte>, error) MarshalJSON(this encodable e) => runtime_package.MarshalJSON⁔(e);
 }
 partial class runtimeᴛencoderWithAllocator {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Encode(this ref encoderWithAllocator e, Object obj, io.Writer w) => runtime_package.Encode⁔(ref e, obj, w);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Identifier Identifier(this ref encoderWithAllocator e) => runtime_package.Identifier⁔(ref e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Encode(this ref encoderWithAllocator e, Object obj, io.Writer w) => runtime_package.Encode⁔(ref e, obj, w);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static Identifier Identifier(this ref encoderWithAllocator e) => runtime_package.Identifier⁔(ref e);
 }
 partial class runtimeᴛequivalentResourceRegistry {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<schema.GroupVersionResource> EquivalentResourcesFor(this ж<equivalentResourceRegistry> Ꮡr, schema.GroupVersionResource resource, @string subresource) => runtime_package.EquivalentResourcesFor⁔(Ꮡr, resource, subresource);
@@ -584,7 +584,7 @@ partial class runtimeᴛnotRegisteredErr {
 }
 partial class runtimeᴛparameterCodec {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error DecodeParameters(this ref parameterCodec c, url.Values parametersʗp, schema.GroupVersion from, Object into) => runtime_package.DecodeParameters⁔(ref c, parametersʗp, from, into);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (url.Values, error) EncodeParameters(this ref parameterCodec c, Object obj, schema.GroupVersion to) => runtime_package.EncodeParameters⁔(ref c, obj, to);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (url.Values, error) EncodeParameters(this ref parameterCodec c, Object obj, schema.GroupVersion to) => runtime_package.EncodeParameters⁔(ref c, obj, to);
 }
 partial class runtimeᴛsimpleNegotiatedSerializer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<SerializerInfo> SupportedMediaTypes(this ref simpleNegotiatedSerializer n) => runtime_package.SupportedMediaTypes⁔(ref n);
@@ -607,6 +607,6 @@ partial class runtimeᴛunsafeObjectConvertor {
 partial class runtimeᴛunstructuredConverter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error FromUnstructuredWithValidation(this ref unstructuredConverter c, map<@string, any> u, any obj, bool returnUnknownFields) => runtime_package.FromUnstructuredWithValidation⁔(ref c, u, obj, returnUnknownFields);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error FromUnstructured(this ref unstructuredConverter c, map<@string, any> u, any obj) => runtime_package.FromUnstructured⁔(ref c, u, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (map<@string, any>, error) ToUnstructured(this ref unstructuredConverter c, any obj) => runtime_package.ToUnstructured⁔(ref c, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (map<@string, any>, error) ToUnstructured(this ref unstructuredConverter c, any obj) => runtime_package.ToUnstructured⁔(ref c, obj);
 }
 // </MethodForwarders>

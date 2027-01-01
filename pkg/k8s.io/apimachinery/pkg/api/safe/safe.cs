@@ -28,7 +28,7 @@ public static partial R Field<V, R>(ж<V> value, Func<ж<V>, R> fn) {
 }
 
 public static T Cast<T>(any value) {
-    var (result, _) = value._<T>(ᐧ);
+    var (result, _) = value._<T>(ᐧ, []);
     return result.ΔCopy();
 }
 

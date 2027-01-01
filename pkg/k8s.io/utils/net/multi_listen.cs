@@ -117,7 +117,7 @@ internal static (net.Conn, error) Accept⁔(/*this*/ ref multiListener ml) {
 internal static error Close⁔(/*this*/ ж<multiListener> Ꮡml) {
     ref var ml = ref Ꮡml.DerefOrNull();
 
-    if (!Ꮡml.Ꮡclosed.CompareAndSwap(false, true)) {
+    if (!Ꮡml.closed.CompareAndSwap(false, true)) {
         return fmt.Errorf("use of closed network connection"u8);
     }
 

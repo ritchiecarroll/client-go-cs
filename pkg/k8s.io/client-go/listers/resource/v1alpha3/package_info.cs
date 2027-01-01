@@ -74,9 +74,9 @@ public static partial class v1alpha3_package
     internal partial struct deviceTaintRuleLister {}
     internal partial struct resourcePoolStatusRequestLister {}
     public partial interface DeviceTaintRuleLister {}
-    [GoLocalName("DeviceTaintRuleListerExpansion")] public partial interface DeviceTaintRuleListerExpansionᴅ {}
+    [GoLocalName("DeviceTaintRuleListerExpansion", Stored = typeof(object))] public partial interface DeviceTaintRuleListerExpansionᴅ {}
     public partial interface ResourcePoolStatusRequestLister {}
-    [GoLocalName("ResourcePoolStatusRequestListerExpansion")] public partial interface ResourcePoolStatusRequestListerExpansionᴅ {}
+    [GoLocalName("ResourcePoolStatusRequestListerExpansion", Stored = typeof(object))] public partial interface ResourcePoolStatusRequestListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

@@ -93,7 +93,7 @@ public static partial class v1alpha2_package
     internal partial struct leaseCandidateTypedInformerAdapter {}
     internal partial struct version {}
     public partial interface Interface {}
-    [GoLocalName("LeaseCandidateIndexInformer")] public partial interface LeaseCandidateIndexInformerᴅ {}
+    [GoLocalName("LeaseCandidateIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.coordination.v1alpha2_package.LeaseCandidate>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.coordination.v1alpha2_package.LeaseCandidate>>>))] public partial interface LeaseCandidateIndexInformerᴅ {}
     public partial interface LeaseCandidateInformer {}
     public partial interface TypedLeaseCandidateInformer {}
     // </TypeAccessibility>
@@ -137,10 +137,10 @@ public static partial class v1alpha2_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1alpha2ᴛleaseCandidateInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref leaseCandidateInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha2_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<leaseCandidateInformer> Ꮡf) => v1alpha2_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static LeaseCandidateIndexInformer TypedInformer(this ж<leaseCandidateInformer> Ꮡf) => v1alpha2_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static coordinationv1alpha2.LeaseCandidateLister Lister(this ж<leaseCandidateInformer> Ꮡf) => v1alpha2_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref leaseCandidateInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha2_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<leaseCandidateInformer> Ꮡf) => v1alpha2_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static LeaseCandidateIndexInformer TypedInformer(this ж<leaseCandidateInformer> Ꮡf) => v1alpha2_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static coordinationv1alpha2.LeaseCandidateLister Lister(this ж<leaseCandidateInformer> Ꮡf) => v1alpha2_package.Lister⁔(Ꮡf);
 }
 partial class v1alpha2ᴛleaseCandidateTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static LeaseCandidateIndexInformer TypedInformer(this ref leaseCandidateTypedInformerAdapter a) => v1alpha2_package.TypedInformer⁔(ref a);

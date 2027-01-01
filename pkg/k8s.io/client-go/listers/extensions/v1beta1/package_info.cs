@@ -124,23 +124,23 @@ public static partial class v1beta1_package
     public partial interface DaemonSetLister {}
     public partial interface DaemonSetListerExpansion {}
     public partial interface DaemonSetNamespaceLister {}
-    [GoLocalName("DaemonSetNamespaceListerExpansion")] public partial interface DaemonSetNamespaceListerExpansionᴅ {}
+    [GoLocalName("DaemonSetNamespaceListerExpansion", Stored = typeof(object))] public partial interface DaemonSetNamespaceListerExpansionᴅ {}
     public partial interface DeploymentLister {}
-    [GoLocalName("DeploymentListerExpansion")] public partial interface DeploymentListerExpansionᴅ {}
+    [GoLocalName("DeploymentListerExpansion", Stored = typeof(object))] public partial interface DeploymentListerExpansionᴅ {}
     public partial interface DeploymentNamespaceLister {}
-    [GoLocalName("DeploymentNamespaceListerExpansion")] public partial interface DeploymentNamespaceListerExpansionᴅ {}
+    [GoLocalName("DeploymentNamespaceListerExpansion", Stored = typeof(object))] public partial interface DeploymentNamespaceListerExpansionᴅ {}
     public partial interface IngressLister {}
-    [GoLocalName("IngressListerExpansion")] public partial interface IngressListerExpansionᴅ {}
+    [GoLocalName("IngressListerExpansion", Stored = typeof(object))] public partial interface IngressListerExpansionᴅ {}
     public partial interface IngressNamespaceLister {}
-    [GoLocalName("IngressNamespaceListerExpansion")] public partial interface IngressNamespaceListerExpansionᴅ {}
+    [GoLocalName("IngressNamespaceListerExpansion", Stored = typeof(object))] public partial interface IngressNamespaceListerExpansionᴅ {}
     public partial interface NetworkPolicyLister {}
-    [GoLocalName("NetworkPolicyListerExpansion")] public partial interface NetworkPolicyListerExpansionᴅ {}
+    [GoLocalName("NetworkPolicyListerExpansion", Stored = typeof(object))] public partial interface NetworkPolicyListerExpansionᴅ {}
     public partial interface NetworkPolicyNamespaceLister {}
-    [GoLocalName("NetworkPolicyNamespaceListerExpansion")] public partial interface NetworkPolicyNamespaceListerExpansionᴅ {}
+    [GoLocalName("NetworkPolicyNamespaceListerExpansion", Stored = typeof(object))] public partial interface NetworkPolicyNamespaceListerExpansionᴅ {}
     public partial interface ReplicaSetLister {}
     public partial interface ReplicaSetListerExpansion {}
     public partial interface ReplicaSetNamespaceLister {}
-    [GoLocalName("ReplicaSetNamespaceListerExpansion")] public partial interface ReplicaSetNamespaceListerExpansionᴅ {}
+    [GoLocalName("ReplicaSetNamespaceListerExpansion", Stored = typeof(object))] public partial interface ReplicaSetNamespaceListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

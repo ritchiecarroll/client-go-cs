@@ -809,7 +809,7 @@ internal static partial (watch.Interface, error) Watch⁔(/*this*/ ж<Request> �
             if (respʗ1 == nil) {
                 return (true, default);
             }
-            var result = Ꮡr.Value.transformResponse(ctx, respʗ1, reqʗ1);
+            var result = Ꮡr.transformResponse(ctx, respʗ1, reqʗ1);
             var errΔ1 = result.Error(); if (errΔ1 != nil) {
                 return (true, errΔ1);
             }
@@ -936,7 +936,7 @@ internal static partial (io.ReadCloser, error) Stream⁔(/*this*/ ж<Request> �
                 if (retryʗ1.IsNextRetry(ctx, Ꮡr, reqʗ1, respʗ1, Ꮡerr.ValueSlot, neverRetryError)) {
                     return (false, default);
                 }
-                var result = Ꮡr.Value.transformResponse(ctx, respʗ1, reqʗ1);
+                var result = Ꮡr.transformResponse(ctx, respʗ1, reqʗ1);
                 var errΔ2 = result.Error(); if (errΔ2 != nil) {
                     return (true, errΔ2);
                 }
@@ -1027,7 +1027,7 @@ internal static ж<httptrace.ClientTrace> newDNSMetricsTrace(context.Context ctx
     ));
 }
 
-internal static error request⁔(/*this*/ ж<Request> Ꮡr, context.Context ctx, Action<ж<http.Request>, ж<http.Response>> fn) { GoFrame ᒐ = default; try {
+internal static partial error request⁔(/*this*/ ж<Request> Ꮡr, context.Context ctx, Action<ж<http.Request>, ж<http.Response>> fn) { GoFrame ᒐ = default; try {
     ref var r = ref Ꮡr.DerefOrNull();
 
     ref var start = ref heap<time.Time>(time.Now(), out var Ꮡstart);
@@ -1063,8 +1063,7 @@ internal static error request⁔(/*this*/ ж<Request> Ꮡr, context.Context ctx,
     if (r.timeout > 0) {
         context.CancelFunc cancel = default;
         (ctx, cancel) = context.WithTimeout(ctx, r.timeout);
-        var cancelʗ1 = cancel;
-        defer(() => cancelʗ1(), ref ᒐ);
+        defer(ᴛ0 => ᴛ0(), cancel, ref ᒐ);
     }
 
     var isErrRetryableFunc = [GoFunc("(*Request).request.func2")] (ж<http.Request> req, error err) => {
@@ -1135,7 +1134,7 @@ internal static partial Result Do⁔(/*this*/ ж<Request> Ꮡr, context.Context 
 
     ref var result = ref heap(new Result(), out var Ꮡresult);
     var err = Ꮡr.request(ctx, [GoFunc("(*Request).Do.func1")] (ж<http.Request> req, ж<http.Response> resp) => {
-        Ꮡresult.Value = Ꮡr.Value.transformResponse(ctx, resp, req);
+        Ꮡresult.Value = Ꮡr.transformResponse(ctx, resp, req);
     });
     if (err != nil) {
         return new Result(err: err, logger: logger);
@@ -1161,7 +1160,7 @@ internal static partial (slice<byte>, error) DoRaw⁔(/*this*/ ж<Request> Ꮡr,
         (Ꮡresult.Value.body, Ꮡresult.Value.err) = io.ReadAll(resp.Body);
         logBody(loggerʗ1, 2, "Response Body", Ꮡresult.Value.body);
         if (resp.StatusCode < http.StatusOK || resp.StatusCode > http.StatusPartialContent) {
-            Ꮡresult.Value.err = Ꮡr.Value.transformUnstructuredResponseError(resp, req, Ꮡresult.Value.body);
+            Ꮡresult.Value.err = Ꮡr.transformUnstructuredResponseError(resp, req, Ꮡresult.Value.body);
         }
     });
     if (err != nil) {

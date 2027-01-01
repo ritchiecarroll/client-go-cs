@@ -68,7 +68,7 @@ using System.Runtime.CompilerServices;
 
 // <GoSourcePositionMaps>
 [assembly: GoPositionMap("k8s.io/kube-openapi@v0.0.0-20260721132016-d427ff9ee9ad/pkg/schemaconv/openapi.go", "openapi.cs", "AB1MgsqEgqaYgqaClIKCpqaCpoKmtIKUgta4goKqnO7IyKSC7KKWgqackoKmgu7MloKCgpTcsoKyAAYSgoaCzoKEhIa8uJKCpu6ykoKUgoKCgsqCgpSCgqjM", "186-214:1;233-256:1", "", "91=ptr/1/1/1,parseList/1/1/2,parseObject/1/1/3;98=parseObject/1/1/1;103=parseList/1/1/1;112=ptr/1/1/1;171=makeOpenAPIRef/1/1/2;178=Invoke/1/1/28;220=Invoke/1/1/23")]
-[assembly: GoPositionMap("k8s.io/kube-openapi@v0.0.0-20260721132016-d427ff9ee9ad/pkg/schemaconv/proto_models.go", "proto_models.cs", "ABw8gqqCuIKUgoKClKaCpoKmgoKCgrqSlKSCqIKogoKClISmpqKCgqaCgoKCgv6CgoKYlILKkoK4opKCpoLuopKCpoLcooKClLiCpg==", "", "", "105=GetDefault/1/1/3;143=makeRef/1/1/1;160=makeRef/1/1/1")]
+[assembly: GoPositionMap("k8s.io/kube-openapi@v0.0.0-20260721132016-d427ff9ee9ad/pkg/schemaconv/proto_models.go", "proto_models.cs", "ABw8gqqCuIKUgoKClKaCpoKmgoKCgrqSlKSCqIKogoKClISmpqKCgqaCgoKCgv6CgoKYlILKsoK4opKCpoLuopKCpoLcooKClLiCpg==", "", "", "105=GetDefault/1/1/3;145=makeRef/1/1/1;162=makeRef/1/1/1")]
 [assembly: GoPositionMap("k8s.io/kube-openapi@v0.0.0-20260721132016-d427ff9ee9ad/pkg/schemaconv/smd.go", "smd.cs", "ACVQggAHEJSipqLKgriElKaCgtoAFSoAEiaCgoKCgpSCgoKUgoKCgpSUgoKUuoKCgoKUlIKClLimgriCkoKUpoKCgpaCgoKClJaCgoKCgoKUzIKUuKailIKUtqSUpqCoopS0tJS2tLS05rS2poKClKSklIKmgoKmpKSClIKUgqaYpKTKqIKChKaUpKQ=", "", "", "58=Sprintf/1/1/1;82=ptr/1/1/3;104=ptr/1/1/3")]
 // </GoSourcePositionMaps>
 
@@ -139,7 +139,7 @@ partial class schemaconvᴛconvert {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static schema.TypeRef makeOpenAPIRef(this ref convert c, ж<spec.Schema> ᏑspecSchema) => schemaconv_package.makeOpenAPIRef⁔(ref c, ᏑspecSchema);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<schema.Map> parseObject(this ж<convert> Ꮡc, ж<spec.Schema> Ꮡs) => schemaconv_package.parseObject⁔(Ꮡc, Ꮡs);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<schema.List> parseList(this ж<convert> Ꮡc, ж<spec.Schema> Ꮡs) => schemaconv_package.parseList⁔(Ꮡc, Ꮡs);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static schema.TypeRef makeRef(this ref convert c, proto.Schema model, bool preserveUnknownFields) => schemaconv_package.makeRef⁔(ref c, model, preserveUnknownFields);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static schema.TypeRef makeRef(this ref convert c, proto.Schema model, bool preserveUnknownFields) => schemaconv_package.makeRef⁔(ref c, model, preserveUnknownFields);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void VisitKind(this ref convert c, ж<proto.Kind> Ꮡk) => schemaconv_package.VisitKind⁔(ref c, Ꮡk);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void VisitArray(this ref convert c, ж<proto.Array> Ꮡa) => schemaconv_package.VisitArray⁔(ref c, Ꮡa);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void VisitMap(this ref convert c, ж<proto.Map> Ꮡm) => schemaconv_package.VisitMap⁔(ref c, Ꮡm);

@@ -97,19 +97,19 @@ public static partial class v1beta2_package
     internal partial struct resourceClaimTemplates {}
     internal partial struct resourceClaims {}
     internal partial struct resourceSlices {}
-    [GoLocalName("DeviceClassExpansion")] public partial interface DeviceClassExpansionᴅ {}
+    [GoLocalName("DeviceClassExpansion", Stored = typeof(object))] public partial interface DeviceClassExpansionᴅ {}
     public partial interface DeviceClassInterface {}
     public partial interface DeviceClassesGetter {}
-    [GoLocalName("DeviceTaintRuleExpansion")] public partial interface DeviceTaintRuleExpansionᴅ {}
+    [GoLocalName("DeviceTaintRuleExpansion", Stored = typeof(object))] public partial interface DeviceTaintRuleExpansionᴅ {}
     public partial interface DeviceTaintRuleInterface {}
     public partial interface DeviceTaintRulesGetter {}
-    [GoLocalName("ResourceClaimExpansion")] public partial interface ResourceClaimExpansionᴅ {}
+    [GoLocalName("ResourceClaimExpansion", Stored = typeof(object))] public partial interface ResourceClaimExpansionᴅ {}
     public partial interface ResourceClaimInterface {}
-    [GoLocalName("ResourceClaimTemplateExpansion")] public partial interface ResourceClaimTemplateExpansionᴅ {}
+    [GoLocalName("ResourceClaimTemplateExpansion", Stored = typeof(object))] public partial interface ResourceClaimTemplateExpansionᴅ {}
     public partial interface ResourceClaimTemplateInterface {}
     public partial interface ResourceClaimTemplatesGetter {}
     public partial interface ResourceClaimsGetter {}
-    [GoLocalName("ResourceSliceExpansion")] public partial interface ResourceSliceExpansionᴅ {}
+    [GoLocalName("ResourceSliceExpansion", Stored = typeof(object))] public partial interface ResourceSliceExpansionᴅ {}
     public partial interface ResourceSliceInterface {}
     public partial interface ResourceSlicesGetter {}
     public partial interface ResourceV1beta2Interface {}

@@ -18,7 +18,7 @@ internal static Func<pointer, protoreflect.Value> getterForOpaqueNullableScalar(
     if (fd.Kind() == protoreflect.EnumKind) {
         var fsʗ1 = fs;
         return [GoFunc("getterForOpaqueNullableScalar.func1")] (pointer p) => {
-            if (p.IsNil() || !mi.Value.present(p, index)) {
+            if (p.IsNil() || !mi.present(p, index)) {
                 return conv.Zero();
             }
             var rv = p.Apply(fieldOffset).AsValueOf(fsʗ1.Type).Elem();
@@ -28,7 +28,7 @@ internal static Func<pointer, protoreflect.Value> getterForOpaqueNullableScalar(
     switch (ft.Kind()) {
     case var ᴛ when ᴛ == reflect.Bool: {
         return [GoFunc("getterForOpaqueNullableScalar.func2")] (pointer p) => {
-            if (p.IsNil() || !mi.Value.present(p, index)) {
+            if (p.IsNil() || !mi.present(p, index)) {
                 return conv.Zero();
             }
             var x = p.Apply(fieldOffset).Bool();
@@ -37,7 +37,7 @@ internal static Func<pointer, protoreflect.Value> getterForOpaqueNullableScalar(
     }
     case var ᴛ when ᴛ == reflect.Int32: {
         return [GoFunc("getterForOpaqueNullableScalar.func3")] (pointer p) => {
-            if (p.IsNil() || !mi.Value.present(p, index)) {
+            if (p.IsNil() || !mi.present(p, index)) {
                 return conv.Zero();
             }
             var x = p.Apply(fieldOffset).Int32();
@@ -46,7 +46,7 @@ internal static Func<pointer, protoreflect.Value> getterForOpaqueNullableScalar(
     }
     case var ᴛ when ᴛ == reflect.Uint32: {
         return [GoFunc("getterForOpaqueNullableScalar.func4")] (pointer p) => {
-            if (p.IsNil() || !mi.Value.present(p, index)) {
+            if (p.IsNil() || !mi.present(p, index)) {
                 return conv.Zero();
             }
             var x = p.Apply(fieldOffset).Uint32();
@@ -55,7 +55,7 @@ internal static Func<pointer, protoreflect.Value> getterForOpaqueNullableScalar(
     }
     case var ᴛ when ᴛ == reflect.Int64: {
         return [GoFunc("getterForOpaqueNullableScalar.func5")] (pointer p) => {
-            if (p.IsNil() || !mi.Value.present(p, index)) {
+            if (p.IsNil() || !mi.present(p, index)) {
                 return conv.Zero();
             }
             var x = p.Apply(fieldOffset).Int64();
@@ -64,7 +64,7 @@ internal static Func<pointer, protoreflect.Value> getterForOpaqueNullableScalar(
     }
     case var ᴛ when ᴛ == reflect.Uint64: {
         return [GoFunc("getterForOpaqueNullableScalar.func6")] (pointer p) => {
-            if (p.IsNil() || !mi.Value.present(p, index)) {
+            if (p.IsNil() || !mi.present(p, index)) {
                 return conv.Zero();
             }
             var x = p.Apply(fieldOffset).Uint64();
@@ -73,7 +73,7 @@ internal static Func<pointer, protoreflect.Value> getterForOpaqueNullableScalar(
     }
     case var ᴛ when ᴛ == reflect.Float32: {
         return [GoFunc("getterForOpaqueNullableScalar.func7")] (pointer p) => {
-            if (p.IsNil() || !mi.Value.present(p, index)) {
+            if (p.IsNil() || !mi.present(p, index)) {
                 return conv.Zero();
             }
             var x = p.Apply(fieldOffset).Float32();
@@ -82,7 +82,7 @@ internal static Func<pointer, protoreflect.Value> getterForOpaqueNullableScalar(
     }
     case var ᴛ when ᴛ == reflect.Float64: {
         return [GoFunc("getterForOpaqueNullableScalar.func8")] (pointer p) => {
-            if (p.IsNil() || !mi.Value.present(p, index)) {
+            if (p.IsNil() || !mi.present(p, index)) {
                 return conv.Zero();
             }
             var x = p.Apply(fieldOffset).Float64();
@@ -92,7 +92,7 @@ internal static Func<pointer, protoreflect.Value> getterForOpaqueNullableScalar(
     case var ᴛ when ᴛ == reflect.String: {
         if (fd.Kind() == protoreflect.BytesKind) {
             return [GoFunc("getterForOpaqueNullableScalar.func9")] (pointer p) => {
-                if (p.IsNil() || !mi.Value.present(p, index)) {
+                if (p.IsNil() || !mi.present(p, index)) {
                     return conv.Zero();
                 }
                 var x = p.Apply(fieldOffset).StringPtr();
@@ -106,7 +106,7 @@ internal static Func<pointer, protoreflect.Value> getterForOpaqueNullableScalar(
             };
         }
         return [GoFunc("getterForOpaqueNullableScalar.func10")] (pointer p) => {
-            if (p.IsNil() || !mi.Value.present(p, index)) {
+            if (p.IsNil() || !mi.present(p, index)) {
                 return conv.Zero();
             }
             var x = p.Apply(fieldOffset).StringPtr();
@@ -119,7 +119,7 @@ internal static Func<pointer, protoreflect.Value> getterForOpaqueNullableScalar(
     case var ᴛ when ᴛ == reflect.Slice: {
         if (fd.Kind() == protoreflect.StringKind) {
             return [GoFunc("getterForOpaqueNullableScalar.func11")] (pointer p) => {
-                if (p.IsNil() || !mi.Value.present(p, index)) {
+                if (p.IsNil() || !mi.present(p, index)) {
                     return conv.Zero();
                 }
                 var x = p.Apply(fieldOffset).Bytes();
@@ -127,7 +127,7 @@ internal static Func<pointer, protoreflect.Value> getterForOpaqueNullableScalar(
             };
         }
         return [GoFunc("getterForOpaqueNullableScalar.func12")] (pointer p) => {
-            if (p.IsNil() || !mi.Value.present(p, index)) {
+            if (p.IsNil() || !mi.present(p, index)) {
                 return conv.Zero();
             }
             var x = p.Apply(fieldOffset).Bytes();

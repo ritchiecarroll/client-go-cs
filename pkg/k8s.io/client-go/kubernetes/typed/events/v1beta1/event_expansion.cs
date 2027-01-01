@@ -37,9 +37,9 @@ partial interface EventExpansion {
 internal static partial (ж<v1beta1.Event>, error) CreateWithEventNamespace⁔(/*this*/ ref events e, ж<v1beta1.Event> Ꮡevent) {
     ref var @event = ref Ꮡevent.DerefOrNull();
 
-    if (e.GetNamespace() != ""u8 && @event.Namespace != e.GetNamespace()) {
-        var evalᴛ1 = e.GetNamespace();
-        return (default, fmt.Errorf("can't create an event with namespace '%v' in namespace '%v'"u8, @event.Namespace, evalᴛ1));
+    if (e.GetNamespace() != ""u8 && ((e.GetNamespace()) is var evalᴛ1 && @event.Namespace != evalᴛ1)) {
+        var evalᴛ2 = e.GetNamespace();
+        return (default, fmt.Errorf("can't create an event with namespace '%v' in namespace '%v'"u8, @event.Namespace, evalᴛ2));
     }
     var result = Ꮡ(new v1beta1.Event());
     var err = e.GetClient().Post().NamespaceIfScoped(@event.Namespace, len(@event.Namespace) > 0).Resource("events").Body(Ꮡevent.OrTypedNil()).Do(context.Background()).Into(new v1beta1.EventжObject(result));
@@ -49,9 +49,9 @@ internal static partial (ж<v1beta1.Event>, error) CreateWithEventNamespace⁔(/
 internal static partial (ж<v1beta1.Event>, error) UpdateWithEventNamespace⁔(/*this*/ ref events e, ж<v1beta1.Event> Ꮡevent) {
     ref var @event = ref Ꮡevent.DerefOrNull();
 
-    if (e.GetNamespace() != ""u8 && @event.Namespace != e.GetNamespace()) {
-        var evalᴛ1 = e.GetNamespace();
-        return (default, fmt.Errorf("can't update an event with namespace '%v' in namespace '%v'"u8, @event.Namespace, evalᴛ1));
+    if (e.GetNamespace() != ""u8 && ((e.GetNamespace()) is var evalᴛ1 && @event.Namespace != evalᴛ1)) {
+        var evalᴛ2 = e.GetNamespace();
+        return (default, fmt.Errorf("can't update an event with namespace '%v' in namespace '%v'"u8, @event.Namespace, evalᴛ2));
     }
     var result = Ꮡ(new v1beta1.Event());
     var err = e.GetClient().Put().NamespaceIfScoped(@event.Namespace, len(@event.Namespace) > 0).Resource("events").Name(@event.Name).Body(Ꮡevent.OrTypedNil()).Do(context.Background()).Into(new v1beta1.EventжObject(result));
@@ -61,9 +61,9 @@ internal static partial (ж<v1beta1.Event>, error) UpdateWithEventNamespace⁔(/
 internal static partial (ж<v1beta1.Event>, error) PatchWithEventNamespace⁔(/*this*/ ref events e, ж<v1beta1.Event> Ꮡevent, slice<byte> data) {
     ref var @event = ref Ꮡevent.DerefOrNull();
 
-    if (e.GetNamespace() != ""u8 && @event.Namespace != e.GetNamespace()) {
-        var evalᴛ1 = e.GetNamespace();
-        return (default, fmt.Errorf("can't patch an event with namespace '%v' in namespace '%v'"u8, @event.Namespace, evalᴛ1));
+    if (e.GetNamespace() != ""u8 && ((e.GetNamespace()) is var evalᴛ1 && @event.Namespace != evalᴛ1)) {
+        var evalᴛ2 = e.GetNamespace();
+        return (default, fmt.Errorf("can't patch an event with namespace '%v' in namespace '%v'"u8, @event.Namespace, evalᴛ2));
     }
     var result = Ꮡ(new v1beta1.Event());
     var err = e.GetClient().Patch(types.StrategicMergePatchType).NamespaceIfScoped(@event.Namespace, len(@event.Namespace) > 0).Resource("events").Name(@event.Name).Body(data).Do(context.Background()).Into(new v1beta1.EventжObject(result));

@@ -155,19 +155,19 @@ partial class fieldsᴛandTerm {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Selector DeepCopySelector(this andTerm t) => fields_package.DeepCopySelector⁔(t);
 }
 partial class fieldsᴛhasTerm {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Matches(this ref hasTerm t, Fields ls) => fields_package.Matches⁔(ref t, ls);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool Matches(this ref hasTerm t, Fields ls) => fields_package.Matches⁔(ref t, ls);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Empty(this ref hasTerm t) => fields_package.Empty⁔(ref t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (@string value, bool found) RequiresExactMatch(this ref hasTerm t, @string field) => fields_package.RequiresExactMatch⁔(ref t, field);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Selector, error) Transform(this ref hasTerm t, TransformFunc fn) => fields_package.Transform⁔(ref t, fn);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (Selector, error) Transform(this ref hasTerm t, TransformFunc fn) => fields_package.Transform⁔(ref t, fn);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Requirements Requirements(this ref hasTerm t) => fields_package.Requirements⁔(ref t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string String(this ref hasTerm t) => fields_package.String⁔(ref t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Selector DeepCopySelector(this ж<hasTerm> Ꮡt) => fields_package.DeepCopySelector⁔(Ꮡt);
 }
 partial class fieldsᴛnotHasTerm {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Matches(this ref notHasTerm t, Fields ls) => fields_package.Matches⁔(ref t, ls);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool Matches(this ref notHasTerm t, Fields ls) => fields_package.Matches⁔(ref t, ls);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Empty(this ref notHasTerm t) => fields_package.Empty⁔(ref t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (@string value, bool found) RequiresExactMatch(this ref notHasTerm t, @string field) => fields_package.RequiresExactMatch⁔(ref t, field);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (Selector, error) Transform(this ref notHasTerm t, TransformFunc fn) => fields_package.Transform⁔(ref t, fn);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (Selector, error) Transform(this ref notHasTerm t, TransformFunc fn) => fields_package.Transform⁔(ref t, fn);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Requirements Requirements(this ref notHasTerm t) => fields_package.Requirements⁔(ref t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string String(this ref notHasTerm t) => fields_package.String⁔(ref t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Selector DeepCopySelector(this ж<notHasTerm> Ꮡt) => fields_package.DeepCopySelector⁔(Ꮡt);

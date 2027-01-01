@@ -158,11 +158,11 @@ public static partial class v1_package
     internal partial struct validatingWebhookConfigurationTypedInformerAdapter {}
     internal partial struct version {}
     public partial interface Interface {}
-    [GoLocalName("MutatingAdmissionPolicyBindingIndexInformer")] public partial interface MutatingAdmissionPolicyBindingIndexInformerᴅ {}
+    [GoLocalName("MutatingAdmissionPolicyBindingIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.admissionregistration.v1_package.MutatingAdmissionPolicyBinding>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.admissionregistration.v1_package.MutatingAdmissionPolicyBinding>>>))] public partial interface MutatingAdmissionPolicyBindingIndexInformerᴅ {}
     public partial interface MutatingAdmissionPolicyBindingInformer {}
-    [GoLocalName("MutatingAdmissionPolicyIndexInformer")] public partial interface MutatingAdmissionPolicyIndexInformerᴅ {}
+    [GoLocalName("MutatingAdmissionPolicyIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.admissionregistration.v1_package.MutatingAdmissionPolicy>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.admissionregistration.v1_package.MutatingAdmissionPolicy>>>))] public partial interface MutatingAdmissionPolicyIndexInformerᴅ {}
     public partial interface MutatingAdmissionPolicyInformer {}
-    [GoLocalName("MutatingWebhookConfigurationIndexInformer")] public partial interface MutatingWebhookConfigurationIndexInformerᴅ {}
+    [GoLocalName("MutatingWebhookConfigurationIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.admissionregistration.v1_package.MutatingWebhookConfiguration>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.admissionregistration.v1_package.MutatingWebhookConfiguration>>>))] public partial interface MutatingWebhookConfigurationIndexInformerᴅ {}
     public partial interface MutatingWebhookConfigurationInformer {}
     public partial interface TypedMutatingAdmissionPolicyBindingInformer {}
     public partial interface TypedMutatingAdmissionPolicyInformer {}
@@ -170,11 +170,11 @@ public static partial class v1_package
     public partial interface TypedValidatingAdmissionPolicyBindingInformer {}
     public partial interface TypedValidatingAdmissionPolicyInformer {}
     public partial interface TypedValidatingWebhookConfigurationInformer {}
-    [GoLocalName("ValidatingAdmissionPolicyBindingIndexInformer")] public partial interface ValidatingAdmissionPolicyBindingIndexInformerᴅ {}
+    [GoLocalName("ValidatingAdmissionPolicyBindingIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.admissionregistration.v1_package.ValidatingAdmissionPolicyBinding>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.admissionregistration.v1_package.ValidatingAdmissionPolicyBinding>>>))] public partial interface ValidatingAdmissionPolicyBindingIndexInformerᴅ {}
     public partial interface ValidatingAdmissionPolicyBindingInformer {}
-    [GoLocalName("ValidatingAdmissionPolicyIndexInformer")] public partial interface ValidatingAdmissionPolicyIndexInformerᴅ {}
+    [GoLocalName("ValidatingAdmissionPolicyIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.admissionregistration.v1_package.ValidatingAdmissionPolicy>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.admissionregistration.v1_package.ValidatingAdmissionPolicy>>>))] public partial interface ValidatingAdmissionPolicyIndexInformerᴅ {}
     public partial interface ValidatingAdmissionPolicyInformer {}
-    [GoLocalName("ValidatingWebhookConfigurationIndexInformer")] public partial interface ValidatingWebhookConfigurationIndexInformerᴅ {}
+    [GoLocalName("ValidatingWebhookConfigurationIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.admissionregistration.v1_package.ValidatingWebhookConfiguration>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.admissionregistration.v1_package.ValidatingWebhookConfiguration>>>))] public partial interface ValidatingWebhookConfigurationIndexInformerᴅ {}
     public partial interface ValidatingWebhookConfigurationInformer {}
     // </TypeAccessibility>
 
@@ -227,55 +227,55 @@ public static partial class v1_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1ᴛmutatingAdmissionPolicyBindingInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref mutatingAdmissionPolicyBindingInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<mutatingAdmissionPolicyBindingInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static MutatingAdmissionPolicyBindingIndexInformer TypedInformer(this ж<mutatingAdmissionPolicyBindingInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static admissionregistrationv1.MutatingAdmissionPolicyBindingLister Lister(this ж<mutatingAdmissionPolicyBindingInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref mutatingAdmissionPolicyBindingInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<mutatingAdmissionPolicyBindingInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static MutatingAdmissionPolicyBindingIndexInformer TypedInformer(this ж<mutatingAdmissionPolicyBindingInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static admissionregistrationv1.MutatingAdmissionPolicyBindingLister Lister(this ж<mutatingAdmissionPolicyBindingInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
 }
 partial class v1ᴛmutatingAdmissionPolicyBindingTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static MutatingAdmissionPolicyBindingIndexInformer TypedInformer(this ref mutatingAdmissionPolicyBindingTypedInformerAdapter a) => v1_package.TypedInformer⁔(ref a);
 }
 partial class v1ᴛmutatingAdmissionPolicyInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref mutatingAdmissionPolicyInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<mutatingAdmissionPolicyInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static MutatingAdmissionPolicyIndexInformer TypedInformer(this ж<mutatingAdmissionPolicyInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static admissionregistrationv1.MutatingAdmissionPolicyLister Lister(this ж<mutatingAdmissionPolicyInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref mutatingAdmissionPolicyInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<mutatingAdmissionPolicyInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static MutatingAdmissionPolicyIndexInformer TypedInformer(this ж<mutatingAdmissionPolicyInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static admissionregistrationv1.MutatingAdmissionPolicyLister Lister(this ж<mutatingAdmissionPolicyInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
 }
 partial class v1ᴛmutatingAdmissionPolicyTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static MutatingAdmissionPolicyIndexInformer TypedInformer(this ref mutatingAdmissionPolicyTypedInformerAdapter a) => v1_package.TypedInformer⁔(ref a);
 }
 partial class v1ᴛmutatingWebhookConfigurationInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref mutatingWebhookConfigurationInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<mutatingWebhookConfigurationInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static MutatingWebhookConfigurationIndexInformer TypedInformer(this ж<mutatingWebhookConfigurationInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static admissionregistrationv1.MutatingWebhookConfigurationLister Lister(this ж<mutatingWebhookConfigurationInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref mutatingWebhookConfigurationInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<mutatingWebhookConfigurationInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static MutatingWebhookConfigurationIndexInformer TypedInformer(this ж<mutatingWebhookConfigurationInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static admissionregistrationv1.MutatingWebhookConfigurationLister Lister(this ж<mutatingWebhookConfigurationInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
 }
 partial class v1ᴛmutatingWebhookConfigurationTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static MutatingWebhookConfigurationIndexInformer TypedInformer(this ref mutatingWebhookConfigurationTypedInformerAdapter a) => v1_package.TypedInformer⁔(ref a);
 }
 partial class v1ᴛvalidatingAdmissionPolicyBindingInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref validatingAdmissionPolicyBindingInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<validatingAdmissionPolicyBindingInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ValidatingAdmissionPolicyBindingIndexInformer TypedInformer(this ж<validatingAdmissionPolicyBindingInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static admissionregistrationv1.ValidatingAdmissionPolicyBindingLister Lister(this ж<validatingAdmissionPolicyBindingInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref validatingAdmissionPolicyBindingInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<validatingAdmissionPolicyBindingInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ValidatingAdmissionPolicyBindingIndexInformer TypedInformer(this ж<validatingAdmissionPolicyBindingInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static admissionregistrationv1.ValidatingAdmissionPolicyBindingLister Lister(this ж<validatingAdmissionPolicyBindingInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
 }
 partial class v1ᴛvalidatingAdmissionPolicyBindingTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ValidatingAdmissionPolicyBindingIndexInformer TypedInformer(this ref validatingAdmissionPolicyBindingTypedInformerAdapter a) => v1_package.TypedInformer⁔(ref a);
 }
 partial class v1ᴛvalidatingAdmissionPolicyInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref validatingAdmissionPolicyInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<validatingAdmissionPolicyInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ValidatingAdmissionPolicyIndexInformer TypedInformer(this ж<validatingAdmissionPolicyInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static admissionregistrationv1.ValidatingAdmissionPolicyLister Lister(this ж<validatingAdmissionPolicyInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref validatingAdmissionPolicyInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<validatingAdmissionPolicyInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ValidatingAdmissionPolicyIndexInformer TypedInformer(this ж<validatingAdmissionPolicyInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static admissionregistrationv1.ValidatingAdmissionPolicyLister Lister(this ж<validatingAdmissionPolicyInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
 }
 partial class v1ᴛvalidatingAdmissionPolicyTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ValidatingAdmissionPolicyIndexInformer TypedInformer(this ref validatingAdmissionPolicyTypedInformerAdapter a) => v1_package.TypedInformer⁔(ref a);
 }
 partial class v1ᴛvalidatingWebhookConfigurationInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref validatingWebhookConfigurationInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<validatingWebhookConfigurationInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ValidatingWebhookConfigurationIndexInformer TypedInformer(this ж<validatingWebhookConfigurationInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static admissionregistrationv1.ValidatingWebhookConfigurationLister Lister(this ж<validatingWebhookConfigurationInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref validatingWebhookConfigurationInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<validatingWebhookConfigurationInformer> Ꮡf) => v1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ValidatingWebhookConfigurationIndexInformer TypedInformer(this ж<validatingWebhookConfigurationInformer> Ꮡf) => v1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static admissionregistrationv1.ValidatingWebhookConfigurationLister Lister(this ж<validatingWebhookConfigurationInformer> Ꮡf) => v1_package.Lister⁔(Ꮡf);
 }
 partial class v1ᴛvalidatingWebhookConfigurationTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ValidatingWebhookConfigurationIndexInformer TypedInformer(this ref validatingWebhookConfigurationTypedInformerAdapter a) => v1_package.TypedInformer⁔(ref a);

@@ -336,14 +336,14 @@ partial struct typeReflectCache {
 
 internal static ж<typeReflectCache> newReflectCache() {
     var cache = Ꮡ(new typeReflectCache());
-    cache.Ꮡvalue.Store(new reflectCacheMap(0));
+    cache.value.Store(new reflectCacheMap(0));
     return cache;
 }
 
 partial struct reflectCacheMap /*map[reflect.Type, ж<TypeReflectCacheEntry>]*/;
 
 internal static reflectCacheMap get⁔(/*this*/ ж<typeReflectCache> Ꮡc) {
-    return Ꮡc.Ꮡvalue.Load()._<reflectCacheMap>();
+    return Ꮡc.value.Load()._<reflectCacheMap>();
 }
 
 internal static void update⁔(/*this*/ ж<typeReflectCache> Ꮡc, reflectCacheMap updates) { GoFrame ᒐ = default; bool ᒐd1 = false; try {
@@ -352,7 +352,7 @@ internal static void update⁔(/*this*/ ж<typeReflectCache> Ꮡc, reflectCacheM
     c.mu.Lock();
     /* defer c.mu.Unlock() */ ᒐd1 = true;
 
-    var currentCacheMap = Ꮡc.Ꮡvalue.Load()._<reflectCacheMap>();
+    var currentCacheMap = Ꮡc.value.Load()._<reflectCacheMap>();
 
     var hasNewEntries = false;
     foreach (var (t, _) in updates) {
@@ -372,7 +372,7 @@ internal static void update⁔(/*this*/ ж<typeReflectCache> Ꮡc, reflectCacheM
     foreach (var (t, update) in updates) {
         newCacheMap[t] = update;
     }
-    Ꮡc.Ꮡvalue.Store(newCacheMap);
+    Ꮡc.value.Store(newCacheMap);
 } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); } finally { if (ᒐd1) Ꮡc.DerefOrNull().mu.Unlock(); ᒐ.Run(); } }
 
 internal static UntypedInt maxDepth => 10000;

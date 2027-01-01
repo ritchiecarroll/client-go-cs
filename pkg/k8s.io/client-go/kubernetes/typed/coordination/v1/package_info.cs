@@ -78,7 +78,7 @@ public static partial class v1_package
     // <TypeAccessibility>
     internal partial struct leases {}
     public partial interface CoordinationV1Interface {}
-    [GoLocalName("LeaseExpansion")] public partial interface LeaseExpansionᴅ {}
+    [GoLocalName("LeaseExpansion", Stored = typeof(object))] public partial interface LeaseExpansionᴅ {}
     public partial interface LeaseInterface {}
     public partial interface LeasesGetter {}
     public partial struct CoordinationV1Client {}

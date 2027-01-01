@@ -160,7 +160,7 @@ partial class spewᴛConfigState {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<any> /*formatters*/ convertArgs(this ж<ConfigState> Ꮡc, slice<any> args) => spew_package.convertArgs⁔(Ꮡc, args);
 }
 partial class spewᴛdumpState {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void indent(this ref dumpState d) => spew_package.indent⁔(ref d);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void indent(this ref dumpState d) => spew_package.indent⁔(ref d);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static reflect.Value unpackValue(this ref dumpState d, reflect.Value v) => spew_package.unpackValue⁔(ref d, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void dumpPtr(this ref dumpState d, reflect.Value v) => spew_package.dumpPtr⁔(ref d, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void dumpSlice(this ref dumpState d, reflect.Value v) => spew_package.dumpSlice⁔(ref d, v);
@@ -172,7 +172,7 @@ partial class spewᴛformatState {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static reflect.Value unpackValue(this ref formatState f, reflect.Value v) => spew_package.unpackValue⁔(ref f, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void formatPtr(this ref formatState f, reflect.Value v) => spew_package.formatPtr⁔(ref f, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void format(this ref formatState f, reflect.Value v) => spew_package.format⁔(ref f, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Format(this ref formatState f, fmt.State fs, rune verb) => spew_package.Format⁔(ref f, fs, verb);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Format(this ref formatState f, fmt.State fs, rune verb) => spew_package.Format⁔(ref f, fs, verb);
 }
 partial class spewᴛvaluesSorter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint Len(this ref valuesSorter s) => spew_package.Len⁔(ref s);

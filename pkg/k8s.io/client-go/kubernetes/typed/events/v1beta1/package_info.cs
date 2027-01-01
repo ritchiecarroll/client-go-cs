@@ -127,8 +127,8 @@ partial class v1beta1ᴛEventsV1beta1Client {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static rest.Interface RESTClient(this ж<EventsV1beta1Client> Ꮡc) => v1beta1_package.RESTClient⁔(Ꮡc);
 }
 partial class v1beta1ᴛevents {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<v1beta1.Event>, error) CreateWithEventNamespace(this ref events e, ж<v1beta1.Event> Ꮡevent) => v1beta1_package.CreateWithEventNamespace⁔(ref e, Ꮡevent);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<v1beta1.Event>, error) UpdateWithEventNamespace(this ref events e, ж<v1beta1.Event> Ꮡevent) => v1beta1_package.UpdateWithEventNamespace⁔(ref e, Ꮡevent);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<v1beta1.Event>, error) PatchWithEventNamespace(this ref events e, ж<v1beta1.Event> Ꮡevent, slice<byte> data) => v1beta1_package.PatchWithEventNamespace⁔(ref e, Ꮡevent, data);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<v1beta1.Event>, error) CreateWithEventNamespace(this ref events e, ж<v1beta1.Event> Ꮡevent) => v1beta1_package.CreateWithEventNamespace⁔(ref e, Ꮡevent);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<v1beta1.Event>, error) UpdateWithEventNamespace(this ref events e, ж<v1beta1.Event> Ꮡevent) => v1beta1_package.UpdateWithEventNamespace⁔(ref e, Ꮡevent);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<v1beta1.Event>, error) PatchWithEventNamespace(this ref events e, ж<v1beta1.Event> Ꮡevent, slice<byte> data) => v1beta1_package.PatchWithEventNamespace⁔(ref e, Ꮡevent, data);
 }
 // </MethodForwarders>

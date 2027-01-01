@@ -248,7 +248,7 @@ internal static partial (io.ReadCloser, error) ReadStream⁔(/*this*/ ж<Diskv> 
             goǃ([GoFunc("(*Diskv).ReadStream.func1")] () => { GoFrame ᒐ = default; try {
                 Ꮡd.Ꮡmu.Lock();
                 defer(Ꮡd.Ꮡmu.Unlock, ref ᒐ);
-                Ꮡd.Value.uncacheWithLock(key, (uint64)len(valʗ1));
+                Ꮡd.uncacheWithLock(key, (uint64)len(valʗ1));
             } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); } finally { ᒐ.Run(); } });
         }
     }

@@ -116,9 +116,9 @@ public static partial class streaming_package
 // <MethodForwarders>
 partial class streamingᴛdecoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Object, ж<schema.GroupVersionKind>, error) Decode(this ref decoder d, ж<schema.GroupVersionKind> Ꮡdefaults, runtime.Object into) => streaming_package.Decode⁔(ref d, Ꮡdefaults, into);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Close(this ref decoder d) => streaming_package.Close⁔(ref d);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Close(this ref decoder d) => streaming_package.Close⁔(ref d);
 }
 partial class streamingᴛencoder {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Encode(this ref encoder e, runtime.Object obj) => streaming_package.Encode⁔(ref e, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Encode(this ref encoder e, runtime.Object obj) => streaming_package.Encode⁔(ref e, obj);
 }
 // </MethodForwarders>

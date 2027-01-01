@@ -135,7 +135,7 @@ partial class internalversionᴛList {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static runtime.Object DeepCopyObject(this ж<List> Ꮡin) => internalversion_package.DeepCopyObject⁔(Ꮡin);
 }
 partial class internalversionᴛListOptions {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void DeepCopyInto(this ж<ListOptions> Ꮡin, ж<ListOptions> Ꮡout) => internalversion_package.DeepCopyInto⁔(Ꮡin, Ꮡout);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void DeepCopyInto(this ж<ListOptions> Ꮡin, ж<ListOptions> Ꮡout) => internalversion_package.DeepCopyInto⁔(Ꮡin, Ꮡout);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<ListOptions> DeepCopy(this ж<ListOptions> Ꮡin) => internalversion_package.DeepCopy⁔(Ꮡin);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static runtime.Object DeepCopyObject(this ж<ListOptions> Ꮡin) => internalversion_package.DeepCopyObject⁔(Ꮡin);
 }

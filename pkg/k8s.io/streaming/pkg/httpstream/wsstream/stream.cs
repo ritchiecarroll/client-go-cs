@@ -93,7 +93,7 @@ internal static partial error Copy⁔(/*this*/ ж<Reader> Ꮡr, http.ResponseWri
     ref var r = ref Ꮡr.DerefOrNull();
 
     goǃ([GoFunc("(*Reader).Copy.func1")] () => { GoFrame ᒐ = default; try {
-        var evalᴛ1 = req.Value.Context();
+        var evalᴛ1 = req.Context();
         defer((ᴛ0, ᴛ1) => ᴛ0(ᴛ1), Ꮡr.Value.handleCrash, evalᴛ1, ref ᒐ);
         new websocket.Server(Handshake: Ꮡr.handshake, Handler: new websocket.Handler(Ꮡr.handle)).ServeHTTP(w, req);
     } catch (Exception ᒐe) when (ᒐ.Is(ᒐe)) { ᒐ.Capture(); } finally { ᒐ.Run(); } });
@@ -108,7 +108,7 @@ internal static partial void handle⁔(/*this*/ ж<Reader> Ꮡr, ж<websocket.Co
     var closeConnOnceʗ1 = closeConnOnce;
     [GoFunc("(*Reader).handle.func1")] void closeConn() {
         closeConnOnceʗ1.Do([MethodImpl(MethodImplOptions.NoInlining), GoFunc("(*Reader).handle.func1.1")] () => {
-            Ꮡws.Value.Close();
+            Ꮡws.Close();
         });
     }
 

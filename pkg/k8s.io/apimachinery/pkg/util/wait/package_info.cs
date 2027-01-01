@@ -74,9 +74,9 @@ using System.Runtime.CompilerServices;
 [assembly: GoPositionMap("k8s.io/apimachinery@v0.37.0/pkg/util/wait/delay.go", "delay.cs", "ABxAgqqCuoKCgoKC", "46-50:1", "39=k8s.io/utils/clock.RealClock.NewTimer")]
 [assembly: GoPositionMap("k8s.io/apimachinery@v0.37.0/pkg/util/wait/error.go", "error.cs", "ABc4AAEwgpikAAgagpikzpSCgoKElA==")]
 [assembly: GoPositionMap("k8s.io/apimachinery@v0.37.0/pkg/util/wait/loop.go", "loop.cs", "ABlKgpSClIKsgoCCgpTIgqaGtAAFFICCtoKUgIKClKSC", "51-54:1;85-88:2", "", "38=Invoke/1/1/3;72=Invoke/1/1/3", "39:29,73:29")]
-[assembly: GoPositionMap("k8s.io/apimachinery@v0.37.0/pkg/util/wait/poll.go", "poll.cs", "ABhAggACGIKCkgACIoIAAiSCAAIYggACGIIAAhqCAAIaggACIoIAAiKCAAIWggACGIIAAhqCAAIcggACHIKCgoKUgriopAADIIKClJKUgqSCiIKCtoLIAAoKpMo=", "277-314:1;280-311:1.1", "", "", "32:17,111:25,122:29")]
+[assembly: GoPositionMap("k8s.io/apimachinery@v0.37.0/pkg/util/wait/poll.go", "poll.cs", "ABhAggACGIKCggACIoIAAiSCAAIYggACGIIAAhqCAAIaggACIoIAAiKCAAIWggACGIIAAhqCAAIcggACHIKCgoKUgriopAADIIKClJKUgqSCiIKCtoLIAAoKpMo=", "277-314:1;280-311:1.1", "", "", "31:17,110:25,121:29")]
 [assembly: GoPositionMap("k8s.io/apimachinery@v0.37.0/pkg/util/wait/timer.go", "timer.cs", "ACJkgoKCpoKUggAHEIKCgpSUgoKUgpSCgpSCAAgSgoKUlJaCgpSCypo=")]
-[assembly: GoPositionMap("k8s.io/apimachinery@v0.37.0/pkg/util/wait/wait.go", "wait.cs", "AB9Q7oKqgpK8goK6goKCgoKsgqqegoKUggAGHIKCvoKmAAUQgoKkpKaCmoSCroKCAAQWggAERIKCkoKCtIKClIKUgso=", "54-56:1;62-64:1;70-73:1;112-114:1;171-173:1", "", "", "113:17,118:17,133:17")]
+[assembly: GoPositionMap("k8s.io/apimachinery@v0.37.0/pkg/util/wait/wait.go", "wait.cs", "AB9Q7oKqgpK8goK6goKCgoKsgqqegoKUggAGHIKCvoKmAAUQgoKkpKaCmoSCroKCAAQWggAERIKCgoKCtIKClIKUgso=", "54-56:1;62-64:1;70-73:1;112-114:1;171-173:1", "", "", "113:17,118:17,132:17")]
 // </GoSourcePositionMaps>
 
 namespace go.k8s.io.apimachinery.pkg.util;
@@ -166,7 +166,7 @@ partial class waitᴛBackoff {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static time.Duration Step(this ж<Backoff> Ꮡb) => wait_package.Step⁔(Ꮡb);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static DelayFunc DelayFunc(this Backoff b) => wait_package.DelayFunc⁔(b);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Timer Timer(this Backoff b) => wait_package.Timer⁔(b);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static DelayFunc DelayWithReset(this Backoff b, clock.Clock c, time.Duration resetInterval) => wait_package.DelayWithReset⁔(b, c, resetInterval);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static DelayFunc DelayWithReset(this Backoff b, clock.Clock c, time.Duration resetInterval) => wait_package.DelayWithReset⁔(b, c, resetInterval);
 }
 partial class waitᴛConditionFunc {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ConditionWithContextFunc WithContext(this ConditionFunc cf) => wait_package.WithContext⁔(cf);
@@ -180,7 +180,7 @@ partial class waitᴛGroup {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Wait(this ж<Group> Ꮡg) => wait_package.Wait⁔(Ꮡg);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void StartWithChannel(this ж<Group> Ꮡg, /*<-*/channel<EmptyStruct> stopCh, Action</*<-*/channel<EmptyStruct>> f) => wait_package.StartWithChannel⁔(Ꮡg, stopCh, f);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void StartWithContext(this ж<Group> Ꮡg, context.Context ctx, Action<context.Context> f) => wait_package.StartWithContext⁔(Ꮡg, ctx, f);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Start(this ж<Group> Ꮡg, Action f) => wait_package.Start⁔(Ꮡg, f);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Start(this ж<Group> Ꮡg, Action f) => wait_package.Start⁔(Ꮡg, f);
 }
 partial class waitᴛbackoffManager {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static time.Duration Step(this ж<backoffManager> Ꮡb) => wait_package.Step⁔(Ꮡb);
@@ -196,20 +196,20 @@ partial class waitᴛchannelContext {
 partial class waitᴛerrInterrupted {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Unwrap(this errInterrupted e) => wait_package.Unwrap⁔(e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Is(this errInterrupted e, error target) => wait_package.Is⁔(e, target);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string Error(this errInterrupted e) => wait_package.Error⁔(e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static @string Error(this errInterrupted e) => wait_package.Error⁔(e);
 }
 partial class waitᴛexponentialBackoffManagerImpl {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static time.Duration getNextBackoff(this ref exponentialBackoffManagerImpl b) => wait_package.getNextBackoff⁔(ref b);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static clock.Timer Backoff(this ref exponentialBackoffManagerImpl b) => wait_package.Backoff⁔(ref b);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static time.Duration getNextBackoff(this ref exponentialBackoffManagerImpl b) => wait_package.getNextBackoff⁔(ref b);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static clock.Timer Backoff(this ref exponentialBackoffManagerImpl b) => wait_package.Backoff⁔(ref b);
 }
 partial class waitᴛfixedTimer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static /*<-*/channel<time.Time> C(this ref fixedTimer t) => wait_package.C⁔(ref t);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static /*<-*/channel<time.Time> C(this ref fixedTimer t) => wait_package.C⁔(ref t);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Next(this ref fixedTimer t) => wait_package.Next⁔(ref t);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Stop(this ref fixedTimer t) => wait_package.Stop⁔(ref t);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Stop(this ref fixedTimer t) => wait_package.Stop⁔(ref t);
 }
 partial class waitᴛjitteredBackoffManagerImpl {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static time.Duration getNextBackoff(this ref jitteredBackoffManagerImpl j) => wait_package.getNextBackoff⁔(ref j);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static clock.Timer Backoff(this ref jitteredBackoffManagerImpl j) => wait_package.Backoff⁔(ref j);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static clock.Timer Backoff(this ref jitteredBackoffManagerImpl j) => wait_package.Backoff⁔(ref j);
 }
 partial class waitᴛnoopTimer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static /*<-*/channel<time.Time> C(this noopTimer t) => wait_package.C⁔(t);
@@ -217,9 +217,9 @@ partial class waitᴛnoopTimer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Stop(this noopTimer _) => wait_package.Stop⁔(_);
 }
 partial class waitᴛvariableTimer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static /*<-*/channel<time.Time> C(this ref variableTimer t) => wait_package.C⁔(ref t);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Next(this ref variableTimer t) => wait_package.Next⁔(ref t);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Stop(this ref variableTimer t) => wait_package.Stop⁔(ref t);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static /*<-*/channel<time.Time> C(this ref variableTimer t) => wait_package.C⁔(ref t);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Next(this ref variableTimer t) => wait_package.Next⁔(ref t);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Stop(this ref variableTimer t) => wait_package.Stop⁔(ref t);
 }
 partial class waitᴛwaitFunc {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static waitWithContextFunc WithContext(this waitFunc w) => wait_package.WithContext⁔(w);

@@ -349,7 +349,7 @@ internal static protoreflect.SourceLocation ByPath⁔(/*this*/ ж<SourceLocation
 internal static protoreflect.SourceLocation ByDescriptor⁔(/*this*/ ж<SourceLocations> Ꮡp, protoreflect.Descriptor desc) {
     ref var p = ref Ꮡp.DerefOrNull();
 
-    if (p.File != nil && desc != nil && !AreEqual(p.File, desc.ParentFile())) {
+    if (p.File != nil && desc != nil && ((desc.ParentFile()) is var evalᴛ1 && !AreEqual(p.File, evalᴛ1))) {
         return new protoreflect.SourceLocation();
     }
     array<int32> pathArr = new(16);

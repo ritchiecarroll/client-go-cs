@@ -82,7 +82,7 @@ using System.Runtime.CompilerServices;
 // <GoSourcePositionMaps>
 [assembly: GoPositionMap("github.com/modern-go/reflect2@v1.0.3-0.20250322232337-35a7c28c31ee/go_above_118.go", "go_above_118.cs", "AAYatIKCgg==")]
 [assembly: GoPositionMap("github.com/modern-go/reflect2@v1.0.3-0.20250322232337-35a7c28c31ee/go_above_19.go", "go_above_19.cs", "AAYUlrSC")]
-[assembly: GoPositionMap("github.com/modern-go/reflect2@v1.0.3-0.20250322232337-35a7c28c31ee/reflect2.go", "reflect2.cs", "AH+CAoLugtyigoKClKaigpSCgoKUgoKmooKUgpSkgpSkgpSkgpSkgpSkgpSClKSClMiCpoKmgoKUpoKmgqaCpoKClKaClKSmgpSkpoKClIKClJSCgpSUAAISgoKmooKCgoKCgoI=")]
+[assembly: GoPositionMap("github.com/modern-go/reflect2@v1.0.3-0.20250322232337-35a7c28c31ee/reflect2.go", "reflect2.cs", "AH+CAoLugtyigoKClKaigpSCgoKUgoKmooKUgpSkgpSkgpSkgpSkgpSkgpSClKSClMiCpoKmgoKUpoKmgqaCpoKClKaClKSmgpSkpoKClIKClJSCgpSUAAIShKaigoKCgoKCgg==")]
 [assembly: GoPositionMap("github.com/modern-go/reflect2@v1.0.3-0.20250322232337-35a7c28c31ee/reflect2_kind.go", "reflect2_kind.cs", "AAcSgrY=", "", "", "13=TypeOf/1/16/1,TypeOf/2/16/2,TypeOf/3/16/3,TypeOf/4/16/4,TypeOf/5/16/5,TypeOf/6/16/6,TypeOf/7/16/7,TypeOf/8/16/8,TypeOf/9/16/9,TypeOf/10/16/10,TypeOf/11/16/11,TypeOf/12/16/12,TypeOf/13/16/13,TypeOf/14/16/14,TypeOf/15/16/15,TypeOf/16/16/16")]
 [assembly: GoPositionMap("github.com/modern-go/reflect2@v1.0.3-0.20250322232337-35a7c28c31ee/safe_field.go", "safe_field.cs", "AAsYgqaCpoKmgqaCpoKmgqaCgqaCpoKCgoKmgg==")]
 [assembly: GoPositionMap("github.com/modern-go/reflect2@v1.0.3-0.20250322232337-35a7c28c31ee/safe_map.go", "safe_map.cs", "AAsYgraCgoKmgqaCgoKCpoKmgoKClIKClKaCgoKCgoKUgoKmgqaCgtyCAAgSgqaCgoKCgoKCgqaC", "", "", "69=MapKeys/1/1/2")]
@@ -242,7 +242,7 @@ partial class reflect2ᴛUnsafeMapType {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool LikePtr(this ref UnsafeMapType type2) => reflect2_package.LikePtr⁔(ref type2);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static any Indirect(this ref UnsafeMapType type2, any obj) => reflect2_package.Indirect⁔(ref type2, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static any UnsafeIndirect(this ref UnsafeMapType type2, unsafe_package.Pointer ptr) => reflect2_package.UnsafeIndirect⁔(ref type2, ptr);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Type Key(this ref UnsafeMapType type2) => reflect2_package.Key⁔(ref type2);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static Type Key(this ref UnsafeMapType type2) => reflect2_package.Key⁔(ref type2);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static any MakeMap(this ref UnsafeMapType type2, nint cap) => reflect2_package.MakeMap⁔(ref type2, cap);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static unsafe_package.Pointer UnsafeMakeMap(this ref UnsafeMapType type2, nint cap) => reflect2_package.UnsafeMakeMap⁔(ref type2, cap);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void SetIndex(this ref UnsafeMapType type2, any obj, any key, any elem) => reflect2_package.SetIndex⁔(ref type2, obj, key, elem);
@@ -298,10 +298,10 @@ partial class reflect2ᴛUnsafeStructType {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool LikePtr(this ref UnsafeStructType type2) => reflect2_package.LikePtr⁔(ref type2);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static any Indirect(this ref UnsafeStructType type2, any obj) => reflect2_package.Indirect⁔(ref type2, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static any UnsafeIndirect(this ref UnsafeStructType type2, unsafe_package.Pointer ptr) => reflect2_package.UnsafeIndirect⁔(ref type2, ptr);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static StructField FieldByName(this ж<UnsafeStructType> Ꮡtype2, @string name) => reflect2_package.FieldByName⁔(Ꮡtype2, name);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static StructField Field(this ж<UnsafeStructType> Ꮡtype2, nint i) => reflect2_package.Field⁔(Ꮡtype2, i);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static StructField FieldByIndex(this ж<UnsafeStructType> Ꮡtype2, slice<nint> index) => reflect2_package.FieldByIndex⁔(Ꮡtype2, index);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static StructField FieldByNameFunc(this ж<UnsafeStructType> Ꮡtype2, Func<@string, bool> match) => reflect2_package.FieldByNameFunc⁔(Ꮡtype2, match);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static StructField FieldByName(this ж<UnsafeStructType> Ꮡtype2, @string name) => reflect2_package.FieldByName⁔(Ꮡtype2, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static StructField Field(this ж<UnsafeStructType> Ꮡtype2, nint i) => reflect2_package.Field⁔(Ꮡtype2, i);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static StructField FieldByIndex(this ж<UnsafeStructType> Ꮡtype2, slice<nint> index) => reflect2_package.FieldByIndex⁔(Ꮡtype2, index);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static StructField FieldByNameFunc(this ж<UnsafeStructType> Ꮡtype2, Func<@string, bool> match) => reflect2_package.FieldByNameFunc⁔(Ꮡtype2, match);
 }
 partial class reflect2ᴛfrozenConfig {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Type TypeOf(this ж<frozenConfig> Ꮡcfg, any obj) => reflect2_package.TypeOf⁔(Ꮡcfg, obj);
@@ -327,13 +327,13 @@ partial class reflect2ᴛsafeMapIterator {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (unsafe_package.Pointer, unsafe_package.Pointer) UnsafeNext(this ref safeMapIterator iter) => reflect2_package.UnsafeNext⁔(ref iter);
 }
 partial class reflect2ᴛsafeMapType {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Type Key(this ref safeMapType type2) => reflect2_package.Key⁔(ref type2);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static Type Key(this ref safeMapType type2) => reflect2_package.Key⁔(ref type2);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static any MakeMap(this ref safeMapType type2, nint cap) => reflect2_package.MakeMap⁔(ref type2, cap);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static unsafe_package.Pointer UnsafeMakeMap(this ref safeMapType type2, nint cap) => reflect2_package.UnsafeMakeMap⁔(ref type2, cap);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void SetIndex(this ref safeMapType type2, any obj, any key, any elem) => reflect2_package.SetIndex⁔(ref type2, obj, key, elem);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void UnsafeSetIndex(this ref safeMapType type2, unsafe_package.Pointer obj, unsafe_package.Pointer key, unsafe_package.Pointer elem) => reflect2_package.UnsafeSetIndex⁔(ref type2, obj, key, elem);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (any, bool) TryGetIndex(this ref safeMapType type2, any obj, any key) => reflect2_package.TryGetIndex⁔(ref type2, obj, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static any GetIndex(this ref safeMapType type2, any obj, any key) => reflect2_package.GetIndex⁔(ref type2, obj, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (any, bool) TryGetIndex(this ref safeMapType type2, any obj, any key) => reflect2_package.TryGetIndex⁔(ref type2, obj, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static any GetIndex(this ref safeMapType type2, any obj, any key) => reflect2_package.GetIndex⁔(ref type2, obj, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static unsafe_package.Pointer UnsafeGetIndex(this ref safeMapType type2, unsafe_package.Pointer obj, unsafe_package.Pointer key) => reflect2_package.UnsafeGetIndex⁔(ref type2, obj, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static MapIterator Iterate(this ref safeMapType type2, any obj) => reflect2_package.Iterate⁔(ref type2, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static MapIterator UnsafeIterate(this ref safeMapType type2, unsafe_package.Pointer obj) => reflect2_package.UnsafeIterate⁔(ref type2, obj);
@@ -357,22 +357,22 @@ partial class reflect2ᴛsafeSliceType {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint UnsafeCap(this ref safeSliceType type2, unsafe_package.Pointer ptr) => reflect2_package.UnsafeCap⁔(ref type2, ptr);
 }
 partial class reflect2ᴛsafeStructType {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static StructField FieldByName(this ref safeStructType type2, @string name) => reflect2_package.FieldByName⁔(ref type2, name);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static StructField Field(this ref safeStructType type2, nint i) => reflect2_package.Field⁔(ref type2, i);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static StructField FieldByIndex(this ref safeStructType type2, slice<nint> index) => reflect2_package.FieldByIndex⁔(ref type2, index);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static StructField FieldByNameFunc(this ref safeStructType type2, Func<@string, bool> match) => reflect2_package.FieldByNameFunc⁔(ref type2, match);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static StructField FieldByName(this ref safeStructType type2, @string name) => reflect2_package.FieldByName⁔(ref type2, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static StructField Field(this ref safeStructType type2, nint i) => reflect2_package.Field⁔(ref type2, i);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static StructField FieldByIndex(this ref safeStructType type2, slice<nint> index) => reflect2_package.FieldByIndex⁔(ref type2, index);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static StructField FieldByNameFunc(this ref safeStructType type2, Func<@string, bool> match) => reflect2_package.FieldByNameFunc⁔(ref type2, match);
 }
 partial class reflect2ᴛsafeType {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static any New(this ref safeType type2) => reflect2_package.New⁔(ref type2);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static unsafe_package.Pointer UnsafeNew(this ref safeType type2) => reflect2_package.UnsafeNew⁔(ref type2);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static reflect.Kind Kind(this ref safeType type2) => reflect2_package.Kind⁔(ref type2);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint Len(this ref safeType type2) => reflect2_package.Len⁔(ref type2);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint NumField(this ref safeType type2) => reflect2_package.NumField⁔(ref type2);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string String(this ref safeType type2) => reflect2_package.String⁔(ref type2);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Type Elem(this ref safeType type2) => reflect2_package.Elem⁔(ref type2);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static reflect.Kind Kind(this ref safeType type2) => reflect2_package.Kind⁔(ref type2);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static nint Len(this ref safeType type2) => reflect2_package.Len⁔(ref type2);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static nint NumField(this ref safeType type2) => reflect2_package.NumField⁔(ref type2);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static @string String(this ref safeType type2) => reflect2_package.String⁔(ref type2);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static Type Elem(this ref safeType type2) => reflect2_package.Elem⁔(ref type2);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static reflect.Type Type1(this ref safeType type2) => reflect2_package.Type1⁔(ref type2);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static any PackEFace(this ref safeType type2, unsafe_package.Pointer ptr) => reflect2_package.PackEFace⁔(ref type2, ptr);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Implements(this ref safeType type2, Type thatType) => reflect2_package.Implements⁔(ref type2, thatType);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool Implements(this ref safeType type2, Type thatType) => reflect2_package.Implements⁔(ref type2, thatType);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static uintptr RType(this ref safeType type2) => reflect2_package.RType⁔(ref type2);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static any Indirect(this ref safeType type2, any obj) => reflect2_package.Indirect⁔(ref type2, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static any UnsafeIndirect(this ref safeType type2, unsafe_package.Pointer ptr) => reflect2_package.UnsafeIndirect⁔(ref type2, ptr);
@@ -382,7 +382,7 @@ partial class reflect2ᴛsafeType {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool UnsafeIsNil(this ref safeType type2, unsafe_package.Pointer ptr) => reflect2_package.UnsafeIsNil⁔(ref type2, ptr);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Set(this ref safeType type2, any obj, any val) => reflect2_package.Set⁔(ref type2, obj, val);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void UnsafeSet(this ref safeType type2, unsafe_package.Pointer ptr, unsafe_package.Pointer val) => reflect2_package.UnsafeSet⁔(ref type2, ptr, val);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool AssignableTo(this ref safeType type2, Type anotherType) => reflect2_package.AssignableTo⁔(ref type2, anotherType);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool AssignableTo(this ref safeType type2, Type anotherType) => reflect2_package.AssignableTo⁔(ref type2, anotherType);
 }
 partial class reflect2ᴛunsafeType {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Set(this ref unsafeType type2, any obj, any val) => reflect2_package.Set⁔(ref type2, obj, val);

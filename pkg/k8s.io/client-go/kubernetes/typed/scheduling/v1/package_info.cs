@@ -77,7 +77,7 @@ public static partial class v1_package
 
     // <TypeAccessibility>
     internal partial struct priorityClasses {}
-    [GoLocalName("PriorityClassExpansion")] public partial interface PriorityClassExpansionᴅ {}
+    [GoLocalName("PriorityClassExpansion", Stored = typeof(object))] public partial interface PriorityClassExpansionᴅ {}
     public partial interface PriorityClassInterface {}
     public partial interface PriorityClassesGetter {}
     public partial interface SchedulingV1Interface {}

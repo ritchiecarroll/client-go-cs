@@ -31,7 +31,7 @@ clause. That module's notice is its `LICENSE` file in [LICENSES/](LICENSES/).
 | `github.com/google/btree` v1.1.3 | Apache-2.0 | `LICENSE` |
 | `github.com/google/gnostic-models` v0.7.0 | Apache-2.0 | `LICENSE` |
 | `github.com/google/go-cmp` v0.7.0 | BSD-3-Clause | `LICENSE` |
-| `github.com/google/uuid` v1.6.0 (referenced as a package, not converted here) | BSD-3-Clause | `LICENSE` |
+| `github.com/google/uuid` v1.6.0 | BSD-3-Clause | `LICENSE` |
 | `github.com/gorilla/websocket` v1.5.4-0.20250319132907-e064f32e3674 | BSD-2-Clause | `AUTHORS`<br>`LICENSE` |
 | `github.com/json-iterator/go` v1.1.12 | MIT | `LICENSE` |
 | `github.com/moby/spdystream` v0.5.1 | Apache-2.0, BSD-3-Clause | `LICENSE`<br>`NOTICE`<br>`spdy-LICENSE`<br>`spdy-PATENTS` |

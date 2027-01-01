@@ -93,25 +93,25 @@ partial struct fastLookup {
 
 internal static (int32 @base, int32 exponent, Format format, bool ok) interpret⁔(/*this*/ fastLookup l, suffix s) {
     switch (ᐧ) {
-    case {} when s == (suffix)(""u8): {
+    case {} when s == ""u8: {
         return (10, 0, DecimalSI, true);
     }
-    case {} when s == (suffix)("n"u8): {
+    case {} when s == "n"u8: {
         return (10, -9, DecimalSI, true);
     }
-    case {} when s == (suffix)("u"u8): {
+    case {} when s == "u"u8: {
         return (10, -6, DecimalSI, true);
     }
-    case {} when s == (suffix)("m"u8): {
+    case {} when s == "m"u8: {
         return (10, -3, DecimalSI, true);
     }
-    case {} when s == (suffix)("k"u8): {
+    case {} when s == "k"u8: {
         return (10, 3, DecimalSI, true);
     }
-    case {} when s == (suffix)("M"u8): {
+    case {} when s == "M"u8: {
         return (10, 6, DecimalSI, true);
     }
-    case {} when s == (suffix)("G"u8): {
+    case {} when s == "G"u8: {
         return (10, 9, DecimalSI, true);
     }}
 

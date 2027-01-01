@@ -97,10 +97,10 @@ public static partial class v1beta1_package
     public partial interface CertificateSigningRequestInterface {}
     public partial interface CertificateSigningRequestsGetter {}
     public partial interface CertificatesV1beta1Interface {}
-    [GoLocalName("ClusterTrustBundleExpansion")] public partial interface ClusterTrustBundleExpansionᴅ {}
+    [GoLocalName("ClusterTrustBundleExpansion", Stored = typeof(object))] public partial interface ClusterTrustBundleExpansionᴅ {}
     public partial interface ClusterTrustBundleInterface {}
     public partial interface ClusterTrustBundlesGetter {}
-    [GoLocalName("PodCertificateRequestExpansion")] public partial interface PodCertificateRequestExpansionᴅ {}
+    [GoLocalName("PodCertificateRequestExpansion", Stored = typeof(object))] public partial interface PodCertificateRequestExpansionᴅ {}
     public partial interface PodCertificateRequestInterface {}
     public partial interface PodCertificateRequestsGetter {}
     public partial struct CertificatesV1beta1Client {}
@@ -148,6 +148,6 @@ partial class v1beta1ᴛCertificatesV1beta1Client {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static rest.Interface RESTClient(this ж<CertificatesV1beta1Client> Ꮡc) => v1beta1_package.RESTClient⁔(Ꮡc);
 }
 partial class v1beta1ᴛcertificateSigningRequests {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<certificates.CertificateSigningRequest> result, error err) UpdateApproval(this ref certificateSigningRequests c, context.Context ctx, ж<certificates.CertificateSigningRequest> ᏑcertificateSigningRequest, metav1.UpdateOptions optsʗp) => v1beta1_package.UpdateApproval⁔(ref c, ctx, ᏑcertificateSigningRequest, optsʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<certificates.CertificateSigningRequest> result, error err) UpdateApproval(this ref certificateSigningRequests c, context.Context ctx, ж<certificates.CertificateSigningRequest> ᏑcertificateSigningRequest, metav1.UpdateOptions optsʗp) => v1beta1_package.UpdateApproval⁔(ref c, ctx, ᏑcertificateSigningRequest, optsʗp);
 }
 // </MethodForwarders>

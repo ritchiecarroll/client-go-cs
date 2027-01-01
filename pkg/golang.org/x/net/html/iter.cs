@@ -11,7 +11,7 @@ partial class html_package {
 internal static iter.Seq<ж<Node>> Ancestors⁔(/*this*/ ж<Node> Ꮡn) {
     ref var n = ref Ꮡn.DerefOrNull();
 
-    _ = n.Parent;
+    _ = builtin.nonnil(ref n).Parent;
 
     return [GoFunc("(*Node).Ancestors.func1")] (Func<ж<Node>, bool> yield) => {
         for (var p = Ꮡn.Value.Parent; p != nil && yield(p); p = p.Parent) {
@@ -22,7 +22,7 @@ internal static iter.Seq<ж<Node>> Ancestors⁔(/*this*/ ж<Node> Ꮡn) {
 internal static iter.Seq<ж<Node>> ChildNodes⁔(/*this*/ ж<Node> Ꮡn) {
     ref var n = ref Ꮡn.DerefOrNull();
 
-    _ = n.FirstChild;
+    _ = builtin.nonnil(ref n).FirstChild;
 
     return [GoFunc("(*Node).ChildNodes.func1")] (Func<ж<Node>, bool> yield) => {
         for (var c = Ꮡn.Value.FirstChild; c != nil && yield(c); c = c.NextSibling) {
@@ -33,7 +33,7 @@ internal static iter.Seq<ж<Node>> ChildNodes⁔(/*this*/ ж<Node> Ꮡn) {
 internal static iter.Seq<ж<Node>> Descendants⁔(/*this*/ ж<Node> Ꮡn) {
     ref var n = ref Ꮡn.DerefOrNull();
 
-    _ = n.FirstChild;
+    _ = builtin.nonnil(ref n).FirstChild;
 
     return [GoFunc("(*Node).Descendants.func1")] (Func<ж<Node>, bool> yield) => {
         Ꮡn.descendants(yield);

@@ -95,6 +95,7 @@ internal static void unregisterConn⁔(/*this*/ ж<serverInternalState> Ꮡs, ж
 }
 
 internal static void startGracefulShutdown⁔(/*this*/ ж<serverInternalState> Ꮡs) {
+    GoFrame.TakeDeferredCall(); // Go: a recover further down is not the deferred call's
     ref var s = ref Ꮡs.DerefOrNull();
 
     if (Ꮡs == nil) {
@@ -114,9 +115,9 @@ internal static ref sync.Pool errChanPool => ref ((StaticBox<sync.Pool>)ᏑerrCh
 
 internal static channel<error> getErrChan⁔(/*this*/ ж<serverInternalState> Ꮡs) {
     if (Ꮡs == nil) {
-        return ᏑerrChanPool.Get()._ᶜʰ<channel<error>>(GoChanDir.Both);
+        return ᏑerrChanPool.Get().AsGoType(typeof(channel<error>))._ᶜʰ<channel<error>>(GoChanDir.Both);
     }
-    return Ꮡs.ᏑerrChanPool.Get()._ᶜʰ<channel<error>>(GoChanDir.Both);
+    return Ꮡs.ᏑerrChanPool.Get().AsGoType(typeof(channel<error>))._ᶜʰ<channel<error>>(GoChanDir.Both);
 }
 
 internal static void putErrChan⁔(/*this*/ ж<serverInternalState> Ꮡs, channel<error> ch) {
@@ -884,10 +885,29 @@ internal static ж<serverMessage> shutdownTimerMsg = @new<serverMessage>();
 internal static ж<serverMessage> gracefulShutdownMsg = @new<serverMessage>();
 internal static ж<serverMessage> handlerDoneMsg = @new<serverMessage>();
 
-internal static void onSettingsTimer⁔(/*this*/ ref serverConn sc) { sc.sendServeMsg(settingsTimerMsg.OrTypedNil()); }
-internal static void onIdleTimer⁔(/*this*/ ref serverConn sc) { sc.sendServeMsg(idleTimerMsg.OrTypedNil()); }
-internal static void onReadIdleTimer⁔(/*this*/ ref serverConn sc) { sc.sendServeMsg(readIdleTimerMsg.OrTypedNil()); }
-internal static void onShutdownTimer⁔(/*this*/ ref serverConn sc) { sc.sendServeMsg(shutdownTimerMsg.OrTypedNil()); }
+internal static void onSettingsTimer⁔(/*this*/ ref serverConn sc) {
+    GoFrame.TakeDeferredCall(); // Go: a recover further down is not the deferred call's
+
+    sc.sendServeMsg(settingsTimerMsg.OrTypedNil());
+}
+
+internal static void onIdleTimer⁔(/*this*/ ref serverConn sc) {
+    GoFrame.TakeDeferredCall(); // Go: a recover further down is not the deferred call's
+
+    sc.sendServeMsg(idleTimerMsg.OrTypedNil());
+}
+
+internal static void onReadIdleTimer⁔(/*this*/ ref serverConn sc) {
+    GoFrame.TakeDeferredCall(); // Go: a recover further down is not the deferred call's
+
+    sc.sendServeMsg(readIdleTimerMsg.OrTypedNil());
+}
+
+internal static void onShutdownTimer⁔(/*this*/ ref serverConn sc) {
+    GoFrame.TakeDeferredCall(); // Go: a recover further down is not the deferred call's
+
+    sc.sendServeMsg(shutdownTimerMsg.OrTypedNil());
+}
 
 internal static void sendServeMsg⁔(/*this*/ ref serverConn sc, any msg) {
     sc.serveG.checkNotOn();
@@ -1206,7 +1226,7 @@ internal static void startGracefulShutdown⁔(/*this*/ ж<serverConn> Ꮡsc) {
 
     sc.serveG.checkNotOn();
     Ꮡsc.ᏑshutdownOnce.Do([GoFunc("(*serverConn).startGracefulShutdown.func1")] () => {
-        Ꮡsc.Value.sendServeMsg(gracefulShutdownMsg.OrTypedNil());
+        Ꮡsc.sendServeMsg(gracefulShutdownMsg.OrTypedNil());
     });
 }
 
@@ -1674,6 +1694,8 @@ internal static void endStream⁔(/*this*/ ж<stream> Ꮡst) {
 }
 
 internal static void copyTrailersToHandlerRequest⁔(/*this*/ ref stream st) {
+    GoFrame.TakeDeferredCall(); // Go: a recover further down is not the deferred call's
+
     foreach (var (k, vv) in st.trailer) {
         var (_, ok) = st.reqTrailer[k, ꟷ]; if (ok) {
             st.reqTrailer[k] = vv;
@@ -1682,6 +1704,8 @@ internal static void copyTrailersToHandlerRequest⁔(/*this*/ ref stream st) {
 }
 
 internal static void onReadTimeout⁔(/*this*/ ref stream st) {
+    GoFrame.TakeDeferredCall(); // Go: a recover further down is not the deferred call's
+
     if (st.body != nil) {
         var evalᴛ1 = fmt.Errorf("%w"u8, os.ErrDeadlineExceeded);
         st.body.CloseWithError(evalᴛ1);
@@ -1689,6 +1713,8 @@ internal static void onReadTimeout⁔(/*this*/ ref stream st) {
 }
 
 internal static void onWriteTimeout⁔(/*this*/ ref stream st) {
+    GoFrame.TakeDeferredCall(); // Go: a recover further down is not the deferred call's
+
     st.sc.writeFrameFromHandler(new FrameWriteRequest(write: new StreamError(
         StreamID: st.id,
         Code: ErrCodeInternal,
@@ -2088,7 +2114,7 @@ internal static void runHandler⁔(/*this*/ ж<serverConn> Ꮡsc, ж<responseWri
         }
         if (didPanic) {
             var e = recover();
-            Ꮡsc.Value.writeFrameFromHandler(new FrameWriteRequest(
+            Ꮡsc.writeFrameFromHandler(new FrameWriteRequest(
                 write: new handlerPanicRST(rw.Value.rws.stream.id),
                 stream: rw.Value.rws.stream
             ));
@@ -2096,11 +2122,11 @@ internal static void runHandler⁔(/*this*/ ж<serverConn> Ꮡsc, ж<responseWri
                 const nint size = /* 64 << 10 */ 65536;
                 var buf = new slice<byte>(size);
                 buf = buf.slice(0, runtime.Stack(buf, false));
-                Ꮡsc.Value.logf("http2: panic serving %v: %v\n%s", Ꮡsc.Value.conn.RemoteAddr(), e, buf);
+                Ꮡsc.logf("http2: panic serving %v: %v\n%s", Ꮡsc.Value.conn.RemoteAddr(), e, buf);
             }
             return;
         }
-        rw.Value.handlerDone();
+        rw.handlerDone();
     }, ref ᒐ);
     handler(new responseWriterжResponseWriter(rw), req);
     didPanic = false;

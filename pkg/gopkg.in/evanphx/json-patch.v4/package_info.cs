@@ -147,12 +147,12 @@ partial class jsonpatchᴛOperation {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (any, error) ValueInterface(this Operation o) => jsonpatch_package.ValueInterface⁔(o);
 }
 partial class jsonpatchᴛPatch {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error add(this Patch p, ж<container> Ꮡdoc, Operation op) => jsonpatch_package.add⁔(p, Ꮡdoc, op);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error remove(this Patch p, ж<container> Ꮡdoc, Operation op) => jsonpatch_package.remove⁔(p, Ꮡdoc, op);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error add(this Patch p, ж<container> Ꮡdoc, Operation op) => jsonpatch_package.add⁔(p, Ꮡdoc, op);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error remove(this Patch p, ж<container> Ꮡdoc, Operation op) => jsonpatch_package.remove⁔(p, Ꮡdoc, op);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error replace(this Patch p, ж<container> Ꮡdoc, Operation op) => jsonpatch_package.replace⁔(p, Ꮡdoc, op);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error move(this Patch p, ж<container> Ꮡdoc, Operation op) => jsonpatch_package.move⁔(p, Ꮡdoc, op);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error move(this Patch p, ж<container> Ꮡdoc, Operation op) => jsonpatch_package.move⁔(p, Ꮡdoc, op);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error test(this Patch p, ж<container> Ꮡdoc, Operation op) => jsonpatch_package.test⁔(p, Ꮡdoc, op);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error copy(this Patch p, ж<container> Ꮡdoc, Operation op, ж<int64> ᏑaccumulatedCopySize) => jsonpatch_package.copy⁔(p, Ꮡdoc, op, ᏑaccumulatedCopySize);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error copy(this Patch p, ж<container> Ꮡdoc, Operation op, ж<int64> ᏑaccumulatedCopySize) => jsonpatch_package.copy⁔(p, Ꮡdoc, op, ᏑaccumulatedCopySize);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) Apply(this Patch p, slice<byte> doc) => jsonpatch_package.Apply⁔(p, doc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) ApplyIndent(this Patch p, slice<byte> doc, @string indent) => jsonpatch_package.ApplyIndent⁔(p, doc, indent);
 }

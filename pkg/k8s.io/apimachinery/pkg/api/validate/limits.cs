@@ -44,7 +44,7 @@ public static field.ErrorList MaxLength<T>(context.Context _Δp0, operation.Oper
         return default;
     }
 
-    nint minimum = (nint)math.Ceil((float64)byteLength / 4.0D);
+    nint minimum = trunc<nint>(math.Ceil((float64)byteLength / 4.0D));
     if (minimum > max || utf8.RuneCountInString(value.ToGoString()) > max) {
         return new field.ErrorList(new ж<field.Error>[]{field.TooLongCharacters(fldPath, value, max).WithOrigin("maxLength")}.slice());
     }
@@ -140,7 +140,7 @@ public static field.ErrorList MinLength<T>(context.Context _Δp0, operation.Oper
 
     nint byteLength = len(value);
 
-    if ((nint)math.Ceil((float64)byteLength / 4.0D) >= min) {
+    if (trunc<nint>(math.Ceil((float64)byteLength / 4.0D)) >= min) {
         return default;
     }
 

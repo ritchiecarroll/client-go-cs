@@ -433,15 +433,15 @@ partial class implᴛExport {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.Enum EnumOf(this Export _, @enum e) => impl_package.EnumOf⁔(_, e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.EnumDescriptor EnumDescriptorOf(this Export _, @enum e) => impl_package.EnumDescriptorOf⁔(_, e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.EnumType EnumTypeOf(this Export _, @enum e) => impl_package.EnumTypeOf⁔(_, e);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string EnumStringOf(this Export _, protoreflect.EnumDescriptor ed, protoreflect.EnumNumber n) => impl_package.EnumStringOf⁔(_, ed, n);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string EnumStringOf(this Export _, protoreflect.EnumDescriptor ed, protoreflect.EnumNumber n) => impl_package.EnumStringOf⁔(_, ed, n);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoiface.MessageV1 ProtoMessageV1Of(this Export _, message m) => impl_package.ProtoMessageV1Of⁔(_, m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.ProtoMessage protoMessageV2Of(this Export _, message m) => impl_package.protoMessageV2Of⁔(_, m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.ProtoMessage ProtoMessageV2Of(this Export _, message m) => impl_package.ProtoMessageV2Of⁔(_, m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.Message MessageOf(this Export _, message m) => impl_package.MessageOf⁔(_, m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.MessageDescriptor MessageDescriptorOf(this Export _, message m) => impl_package.MessageDescriptorOf⁔(_, m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.MessageType MessageTypeOf(this Export _, message m) => impl_package.MessageTypeOf⁔(_, m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string MessageStringOf(this Export _, protoreflect.ProtoMessage m) => impl_package.MessageStringOf⁔(_, m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void UnmarshalField(this Export _, any msg, int32 fieldNum) => impl_package.UnmarshalField⁔(_, msg, fieldNum);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.ProtoMessage ProtoMessageV2Of(this Export _, message m) => impl_package.ProtoMessageV2Of⁔(_, m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.Message MessageOf(this Export _, message m) => impl_package.MessageOf⁔(_, m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.MessageDescriptor MessageDescriptorOf(this Export _, message m) => impl_package.MessageDescriptorOf⁔(_, m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.MessageType MessageTypeOf(this Export _, message m) => impl_package.MessageTypeOf⁔(_, m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string MessageStringOf(this Export _, protoreflect.ProtoMessage m) => impl_package.MessageStringOf⁔(_, m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void UnmarshalField(this Export _, any msg, int32 fieldNum) => impl_package.UnmarshalField⁔(_, msg, fieldNum);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Present(this Export _, ж<uint32> Ꮡpart, uint32 num) => impl_package.Present⁔(_, Ꮡpart, num);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void SetPresent(this Export _, ж<uint32> Ꮡpart, uint32 num, uint32 size) => impl_package.SetPresent⁔(_, Ꮡpart, num, size);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void SetPresentNonAtomic(this Export _, ж<uint32> Ꮡpart, uint32 num, uint32 size) => impl_package.SetPresentNonAtomic⁔(_, Ꮡpart, num, size);
@@ -450,10 +450,10 @@ partial class implᴛExport {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void AtomicSetPointer(this Export _, any dstPtrʗp, any valPtrʗp) => impl_package.AtomicSetPointer⁔(_, dstPtrʗp, valPtrʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void AtomicLoadPointer(this Export _, Pointer ptr, Pointer dst) => impl_package.AtomicLoadPointer⁔(_, ptr, dst);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void AtomicInitializePointer(this Export _, Pointer ptr, Pointer dst) => impl_package.AtomicInitializePointer⁔(_, ptr, dst);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string MessageFieldStringOf(this Export _, protoreflect.MessageDescriptor md, protowire.Number n) => impl_package.MessageFieldStringOf⁔(_, md, n);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string LegacyEnumName(this Export _, protoreflect.EnumDescriptor ed) => impl_package.LegacyEnumName⁔(_, ed);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.MessageType LegacyMessageTypeOf(this Export _, protoiface.MessageV1 m, protoreflect.FullName name) => impl_package.LegacyMessageTypeOf⁔(_, m, name);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (protoreflect.EnumNumber, error) UnmarshalJSONEnum(this Export _, protoreflect.EnumDescriptor ed, slice<byte> b) => impl_package.UnmarshalJSONEnum⁔(_, ed, b);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string MessageFieldStringOf(this Export _, protoreflect.MessageDescriptor md, protowire.Number n) => impl_package.MessageFieldStringOf⁔(_, md, n);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string LegacyEnumName(this Export _, protoreflect.EnumDescriptor ed) => impl_package.LegacyEnumName⁔(_, ed);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.MessageType LegacyMessageTypeOf(this Export _, protoiface.MessageV1 m, protoreflect.FullName name) => impl_package.LegacyMessageTypeOf⁔(_, m, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (protoreflect.EnumNumber, error) UnmarshalJSONEnum(this Export _, protoreflect.EnumDescriptor ed, slice<byte> b) => impl_package.UnmarshalJSONEnum⁔(_, ed, b);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<byte> /*out*/ CompressGZIP(this Export _, slice<byte> @in) => impl_package.CompressGZIP⁔(_, @in);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<messageState> MessageStateOf(this Export _, Pointer p) => impl_package.MessageStateOf⁔(_, p);
 }
@@ -469,12 +469,12 @@ partial class implᴛExtensionField {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsSet(this ExtensionField f) => impl_package.IsSet⁔(f);
 }
 partial class implᴛExtensionInfo {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.Value New(this ж<ExtensionInfo> Ꮡxi) => impl_package.New⁔(Ꮡxi);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.Value Zero(this ж<ExtensionInfo> Ꮡxi) => impl_package.Zero⁔(Ꮡxi);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.Value ValueOf(this ж<ExtensionInfo> Ꮡxi, any v) => impl_package.ValueOf⁔(Ꮡxi, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static any InterfaceOf(this ж<ExtensionInfo> Ꮡxi, protoreflect.Value v) => impl_package.InterfaceOf⁔(Ꮡxi, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsValidValue(this ж<ExtensionInfo> Ꮡxi, protoreflect.Value v) => impl_package.IsValidValue⁔(Ꮡxi, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsValidInterface(this ж<ExtensionInfo> Ꮡxi, any v) => impl_package.IsValidInterface⁔(Ꮡxi, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.Value New(this ж<ExtensionInfo> Ꮡxi) => impl_package.New⁔(Ꮡxi);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.Value Zero(this ж<ExtensionInfo> Ꮡxi) => impl_package.Zero⁔(Ꮡxi);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.Value ValueOf(this ж<ExtensionInfo> Ꮡxi, any v) => impl_package.ValueOf⁔(Ꮡxi, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static any InterfaceOf(this ж<ExtensionInfo> Ꮡxi, protoreflect.Value v) => impl_package.InterfaceOf⁔(Ꮡxi, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool IsValidValue(this ж<ExtensionInfo> Ꮡxi, protoreflect.Value v) => impl_package.IsValidValue⁔(Ꮡxi, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool IsValidInterface(this ж<ExtensionInfo> Ꮡxi, any v) => impl_package.IsValidInterface⁔(Ꮡxi, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.ExtensionTypeDescriptor TypeDescriptor(this ж<ExtensionInfo> Ꮡxi) => impl_package.TypeDescriptor⁔(Ꮡxi);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Converter lazyInit(this ж<ExtensionInfo> Ꮡxi) => impl_package.lazyInit⁔(Ꮡxi);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void lazyInitSlow(this ж<ExtensionInfo> Ꮡxi) => impl_package.lazyInitSlow⁔(Ꮡxi);
@@ -511,10 +511,10 @@ partial class implᴛMessageInfo {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void initOnce(this ж<MessageInfo> Ꮡmi) => impl_package.initOnce⁔(Ꮡmi);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (pointer p, bool ok) getPointer(this ж<MessageInfo> Ꮡmi, protoreflect.Message m) => impl_package.getPointer⁔(Ꮡmi, m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static structInfo makeStructInfo(this ref MessageInfo mi, reflect.Type t) => impl_package.makeStructInfo⁔(ref mi, t);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.Message New(this ж<MessageInfo> Ꮡmi) => impl_package.New⁔(Ꮡmi);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.Message New(this ж<MessageInfo> Ꮡmi) => impl_package.New⁔(Ꮡmi);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.Message Zero(this ж<MessageInfo> Ꮡmi) => impl_package.Zero⁔(Ꮡmi);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.MessageDescriptor Descriptor(this ref MessageInfo mi) => impl_package.Descriptor⁔(ref mi);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.EnumType Enum(this ж<MessageInfo> Ꮡmi, nint i) => impl_package.Enum⁔(Ꮡmi, i);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.EnumType Enum(this ж<MessageInfo> Ꮡmi, nint i) => impl_package.Enum⁔(Ꮡmi, i);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.MessageType Message(this ж<MessageInfo> Ꮡmi, nint i) => impl_package.Message⁔(Ꮡmi, i);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static fieldInfo fieldInfoForMapOpaque(this ref MessageInfo mi, opaqueStructInfo si, protoreflect.FieldDescriptor fd, reflect.StructField fs) => impl_package.fieldInfoForMapOpaque⁔(ref mi, si, fd, fs);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static fieldInfo fieldInfoForScalarListOpaque(this ж<MessageInfo> Ꮡmi, opaqueStructInfo si, protoreflect.FieldDescriptor fd, reflect.StructField fs) => impl_package.fieldInfoForScalarListOpaque⁔(Ꮡmi, si, fd, fs);
@@ -531,27 +531,27 @@ partial class implᴛMessageInfo {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void makeExtensionFieldsFunc(this ref MessageInfo mi, reflect.Type t, structInfo si) => impl_package.makeExtensionFieldsFunc⁔(ref mi, t, si);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void makeFieldTypes(this ref MessageInfo mi, structInfo si) => impl_package.makeFieldTypes⁔(ref mi, si);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.Message MessageOf(this ж<MessageInfo> Ꮡmi, any m) => impl_package.MessageOf⁔(Ꮡmi, m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<fieldInfo>, protoreflect.ExtensionTypeDescriptor) checkField(this ref MessageInfo mi, protoreflect.FieldDescriptor fd) => impl_package.checkField⁔(ref mi, fd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<fieldInfo>, protoreflect.ExtensionTypeDescriptor) checkField(this ref MessageInfo mi, protoreflect.FieldDescriptor fd) => impl_package.checkField⁔(ref mi, fd);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (unmarshalOutput @out, ValidationStatus result) validate(this ж<MessageInfo> Ꮡmi, slice<byte> b, protowire.Number groupTag, unmarshalOptions opts) => impl_package.validate⁔(Ꮡmi, b, groupTag, opts);
 }
 partial class implᴛValidationStatus {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string String(this ValidationStatus v) => impl_package.String⁔(v);
 }
 partial class implᴛaberrantMessage {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Reset(this aberrantMessage m) => impl_package.Reset⁔(m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Reset(this aberrantMessage m) => impl_package.Reset⁔(m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Message ProtoReflect(this aberrantMessage m) => impl_package.ProtoReflect⁔(m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.MessageDescriptor Descriptor(this aberrantMessage m) => impl_package.Descriptor⁔(m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.MessageType Type(this aberrantMessage m) => impl_package.Type⁔(m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Message New(this aberrantMessage m) => impl_package.New⁔(m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Message New(this aberrantMessage m) => impl_package.New⁔(m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.ProtoMessage Interface(this aberrantMessage m) => impl_package.Interface⁔(m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Range(this aberrantMessage m, Func<protoreflect.FieldDescriptor, protoreflect.Value, bool> f) => impl_package.Range⁔(m, f);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Has(this aberrantMessage m, protoreflect.FieldDescriptor _) => impl_package.Has⁔(m, _);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Clear(this aberrantMessage m, protoreflect.FieldDescriptor _) => impl_package.Clear⁔(m, _);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value Get(this aberrantMessage m, protoreflect.FieldDescriptor fd) => impl_package.Get⁔(m, fd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Set(this aberrantMessage m, protoreflect.FieldDescriptor _Δp1, protoreflect.Value _Δp2) => impl_package.Set⁔(m, _Δp1, _Δp2);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value Mutable(this aberrantMessage m, protoreflect.FieldDescriptor _) => impl_package.Mutable⁔(m, _);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value NewField(this aberrantMessage m, protoreflect.FieldDescriptor _) => impl_package.NewField⁔(m, _);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.FieldDescriptor WhichOneof(this aberrantMessage m, protoreflect.OneofDescriptor _) => impl_package.WhichOneof⁔(m, _);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Clear(this aberrantMessage m, protoreflect.FieldDescriptor _) => impl_package.Clear⁔(m, _);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value Get(this aberrantMessage m, protoreflect.FieldDescriptor fd) => impl_package.Get⁔(m, fd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Set(this aberrantMessage m, protoreflect.FieldDescriptor _Δp1, protoreflect.Value _Δp2) => impl_package.Set⁔(m, _Δp1, _Δp2);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value Mutable(this aberrantMessage m, protoreflect.FieldDescriptor _) => impl_package.Mutable⁔(m, _);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value NewField(this aberrantMessage m, protoreflect.FieldDescriptor _) => impl_package.NewField⁔(m, _);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.FieldDescriptor WhichOneof(this aberrantMessage m, protoreflect.OneofDescriptor _) => impl_package.WhichOneof⁔(m, _);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.RawFields GetUnknown(this aberrantMessage m) => impl_package.GetUnknown⁔(m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void SetUnknown(this aberrantMessage m, protoreflect.RawFields _) => impl_package.SetUnknown⁔(m, _);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValid(this aberrantMessage m) => impl_package.IsValid⁔(m);
@@ -559,7 +559,7 @@ partial class implᴛaberrantMessage {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static any protoUnwrap(this aberrantMessage m) => impl_package.protoUnwrap⁔(m);
 }
 partial class implᴛaberrantMessageType {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Message New(this aberrantMessageType mt) => impl_package.New⁔(mt);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Message New(this aberrantMessageType mt) => impl_package.New⁔(mt);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Message Zero(this aberrantMessageType mt) => impl_package.Zero⁔(mt);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static reflect.Type ΔGoType(this aberrantMessageType mt) => impl_package.ΔGoType⁔(mt);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.MessageDescriptor Descriptor(this aberrantMessageType mt) => impl_package.Descriptor⁔(mt);
@@ -580,7 +580,7 @@ partial class implᴛboolConverter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value Zero(this ref boolConverter c) => impl_package.Zero⁔(ref c);
 }
 partial class implᴛbytesConverter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value PBValueOf(this ref bytesConverter c, reflect.Value v) => impl_package.PBValueOf⁔(ref c, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value PBValueOf(this ref bytesConverter c, reflect.Value v) => impl_package.PBValueOf⁔(ref c, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static reflect.Value GoValueOf(this ref bytesConverter c, protoreflect.Value v) => impl_package.GoValueOf⁔(ref c, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValidPB(this ref bytesConverter c, protoreflect.Value v) => impl_package.IsValidPB⁔(ref c, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValidGo(this ref bytesConverter c, reflect.Value v) => impl_package.IsValidGo⁔(ref c, v);
@@ -603,10 +603,10 @@ partial class implᴛerrInvalidUTF8 {
 partial class implᴛextensionMap {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Range(this ж<extensionMap> Ꮡm, Func<protoreflect.FieldDescriptor, protoreflect.Value, bool> f) => impl_package.Range⁔(Ꮡm, f);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool /*ok*/ Has(this ж<extensionMap> Ꮡm, protoreflect.ExtensionTypeDescriptor xd) => impl_package.Has⁔(Ꮡm, xd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Clear(this ref extensionMap m, protoreflect.ExtensionTypeDescriptor xd) => impl_package.Clear⁔(ref m, xd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value Get(this ж<extensionMap> Ꮡm, protoreflect.ExtensionTypeDescriptor xd) => impl_package.Get⁔(Ꮡm, xd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Clear(this ref extensionMap m, protoreflect.ExtensionTypeDescriptor xd) => impl_package.Clear⁔(ref m, xd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value Get(this ж<extensionMap> Ꮡm, protoreflect.ExtensionTypeDescriptor xd) => impl_package.Get⁔(Ꮡm, xd);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Set(this ref extensionMap m, protoreflect.ExtensionTypeDescriptor xd, protoreflect.Value v) => impl_package.Set⁔(ref m, xd, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value Mutable(this ref extensionMap m, protoreflect.ExtensionTypeDescriptor xd) => impl_package.Mutable⁔(ref m, xd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value Mutable(this ref extensionMap m, protoreflect.ExtensionTypeDescriptor xd) => impl_package.Mutable⁔(ref m, xd);
 }
 partial class implᴛextensionTypeDescriptor {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.ExtensionType Type(this ref extensionTypeDescriptor xtd) => impl_package.Type⁔(ref xtd);
@@ -649,21 +649,21 @@ partial class implᴛlegacyEnumType {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.EnumDescriptor Descriptor(this ref legacyEnumType t) => impl_package.Descriptor⁔(ref t);
 }
 partial class implᴛlegacyEnumWrapper {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.EnumDescriptor Descriptor(this ref legacyEnumWrapper e) => impl_package.Descriptor⁔(ref e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.EnumDescriptor Descriptor(this ref legacyEnumWrapper e) => impl_package.Descriptor⁔(ref e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.EnumType Type(this ref legacyEnumWrapper e) => impl_package.Type⁔(ref e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.EnumNumber Number(this ref legacyEnumWrapper e) => impl_package.Number⁔(ref e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Enum ProtoReflect(this ж<legacyEnumWrapper> Ꮡe) => impl_package.ProtoReflect⁔(Ꮡe);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static any protoUnwrap(this ref legacyEnumWrapper e) => impl_package.protoUnwrap⁔(ref e);
 }
 partial class implᴛlegacyMessageWrapper {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Reset(this legacyMessageWrapper m) => impl_package.Reset⁔(m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string String(this legacyMessageWrapper m) => impl_package.String⁔(m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Reset(this legacyMessageWrapper m) => impl_package.Reset⁔(m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static @string String(this legacyMessageWrapper m) => impl_package.String⁔(m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void ProtoMessage(this legacyMessageWrapper m) => impl_package.ProtoMessage⁔(m);
 }
 partial class implᴛlistConverter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value PBValueOf(this ref listConverter c, reflect.Value v) => impl_package.PBValueOf⁔(ref c, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static reflect.Value GoValueOf(this ref listConverter c, protoreflect.Value v) => impl_package.GoValueOf⁔(ref c, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValidPB(this ref listConverter c, protoreflect.Value v) => impl_package.IsValidPB⁔(ref c, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool IsValidPB(this ref listConverter c, protoreflect.Value v) => impl_package.IsValidPB⁔(ref c, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValidGo(this ref listConverter c, reflect.Value v) => impl_package.IsValidGo⁔(ref c, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value New(this ref listConverter c) => impl_package.New⁔(ref c);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value Zero(this ref listConverter c) => impl_package.Zero⁔(ref c);
@@ -673,17 +673,17 @@ partial class implᴛlistPtrConverter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static reflect.Value GoValueOf(this ref listPtrConverter c, protoreflect.Value v) => impl_package.GoValueOf⁔(ref c, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValidPB(this ref listPtrConverter c, protoreflect.Value v) => impl_package.IsValidPB⁔(ref c, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValidGo(this ref listPtrConverter c, reflect.Value v) => impl_package.IsValidGo⁔(ref c, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value New(this ref listPtrConverter c) => impl_package.New⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value New(this ref listPtrConverter c) => impl_package.New⁔(ref c);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value Zero(this ref listPtrConverter c) => impl_package.Zero⁔(ref c);
 }
 partial class implᴛlistReflect {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint Len(this ref listReflect ls) => impl_package.Len⁔(ref ls);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value Get(this ref listReflect ls, nint i) => impl_package.Get⁔(ref ls, i);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Set(this ref listReflect ls, nint i, protoreflect.Value v) => impl_package.Set⁔(ref ls, i, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Append(this ref listReflect ls, protoreflect.Value v) => impl_package.Append⁔(ref ls, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value Get(this ref listReflect ls, nint i) => impl_package.Get⁔(ref ls, i);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Set(this ref listReflect ls, nint i, protoreflect.Value v) => impl_package.Set⁔(ref ls, i, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Append(this ref listReflect ls, protoreflect.Value v) => impl_package.Append⁔(ref ls, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value AppendMutable(this ref listReflect ls) => impl_package.AppendMutable⁔(ref ls);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Truncate(this ref listReflect ls, nint i) => impl_package.Truncate⁔(ref ls, i);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value NewElement(this ref listReflect ls) => impl_package.NewElement⁔(ref ls);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value NewElement(this ref listReflect ls) => impl_package.NewElement⁔(ref ls);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValid(this ref listReflect ls) => impl_package.IsValid⁔(ref ls);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static any protoUnwrap(this ref listReflect ls) => impl_package.protoUnwrap⁔(ref ls);
 }
@@ -699,18 +699,18 @@ partial class implᴛmapEntryType {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Message New(this mapEntryType mt) => impl_package.New⁔(mt);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Message Zero(this mapEntryType mt) => impl_package.Zero⁔(mt);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.MessageDescriptor Descriptor(this mapEntryType mt) => impl_package.Descriptor⁔(mt);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.EnumType Enum(this mapEntryType mt, nint i) => impl_package.Enum⁔(mt, i);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.MessageType Message(this mapEntryType mt, nint i) => impl_package.Message⁔(mt, i);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.EnumType Enum(this mapEntryType mt, nint i) => impl_package.Enum⁔(mt, i);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.MessageType Message(this mapEntryType mt, nint i) => impl_package.Message⁔(mt, i);
 }
 partial class implᴛmapReflect {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint Len(this ref mapReflect ms) => impl_package.Len⁔(ref ms);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Has(this ref mapReflect ms, protoreflect.MapKey k) => impl_package.Has⁔(ref ms, k);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value Get(this ref mapReflect ms, protoreflect.MapKey k) => impl_package.Get⁔(ref ms, k);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Set(this ref mapReflect ms, protoreflect.MapKey k, protoreflect.Value v) => impl_package.Set⁔(ref ms, k, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Clear(this ref mapReflect ms, protoreflect.MapKey k) => impl_package.Clear⁔(ref ms, k);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool Has(this ref mapReflect ms, protoreflect.MapKey k) => impl_package.Has⁔(ref ms, k);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value Get(this ref mapReflect ms, protoreflect.MapKey k) => impl_package.Get⁔(ref ms, k);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Set(this ref mapReflect ms, protoreflect.MapKey k, protoreflect.Value v) => impl_package.Set⁔(ref ms, k, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Clear(this ref mapReflect ms, protoreflect.MapKey k) => impl_package.Clear⁔(ref ms, k);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value Mutable(this ref mapReflect ms, protoreflect.MapKey k) => impl_package.Mutable⁔(ref ms, k);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Range(this ref mapReflect ms, Func<protoreflect.MapKey, protoreflect.Value, bool> f) => impl_package.Range⁔(ref ms, f);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value NewValue(this ref mapReflect ms) => impl_package.NewValue⁔(ref ms);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value NewValue(this ref mapReflect ms) => impl_package.NewValue⁔(ref ms);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValid(this ref mapReflect ms) => impl_package.IsValid⁔(ref ms);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static any protoUnwrap(this ref mapReflect ms) => impl_package.protoUnwrap⁔(ref ms);
 }
@@ -720,62 +720,62 @@ partial class implᴛmarshalOptions {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool UseCachedSize(this marshalOptions o) => impl_package.UseCachedSize⁔(o);
 }
 partial class implᴛmergeOptions {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Merge(this mergeOptions o, protoreflect.ProtoMessage dst, protoreflect.ProtoMessage src) => impl_package.Merge⁔(o, dst, src);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Merge(this mergeOptions o, protoreflect.ProtoMessage dst, protoreflect.ProtoMessage src) => impl_package.Merge⁔(o, dst, src);
 }
 partial class implᴛmessageConverter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value PBValueOf(this ref messageConverter c, reflect.Value v) => impl_package.PBValueOf⁔(ref c, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static reflect.Value GoValueOf(this ref messageConverter c, protoreflect.Value v) => impl_package.GoValueOf⁔(ref c, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValidPB(this ref messageConverter c, protoreflect.Value v) => impl_package.IsValidPB⁔(ref c, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value PBValueOf(this ref messageConverter c, reflect.Value v) => impl_package.PBValueOf⁔(ref c, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static reflect.Value GoValueOf(this ref messageConverter c, protoreflect.Value v) => impl_package.GoValueOf⁔(ref c, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool IsValidPB(this ref messageConverter c, protoreflect.Value v) => impl_package.IsValidPB⁔(ref c, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValidGo(this ref messageConverter c, reflect.Value v) => impl_package.IsValidGo⁔(ref c, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value New(this ref messageConverter c) => impl_package.New⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value Zero(this ref messageConverter c) => impl_package.Zero⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool isNonPointer(this ref messageConverter c) => impl_package.isNonPointer⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value New(this ref messageConverter c) => impl_package.New⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value Zero(this ref messageConverter c) => impl_package.Zero⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool isNonPointer(this ref messageConverter c) => impl_package.isNonPointer⁔(ref c);
 }
 partial class implᴛmessageIfaceWrapper {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Reset(this ref messageIfaceWrapper m) => impl_package.Reset⁔(ref m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Reset(this ref messageIfaceWrapper m) => impl_package.Reset⁔(ref m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Message ProtoReflect(this ж<messageIfaceWrapper> Ꮡm) => impl_package.ProtoReflect⁔(Ꮡm);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static any protoUnwrap(this ref messageIfaceWrapper m) => impl_package.protoUnwrap⁔(ref m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static any protoUnwrap(this ref messageIfaceWrapper m) => impl_package.protoUnwrap⁔(ref m);
 }
 partial class implᴛmessageReflectWrapper {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static pointer pointer(this ref messageReflectWrapper m) => impl_package.pointer⁔(ref m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<MessageInfo> messageInfo(this ref messageReflectWrapper m) => impl_package.messageInfo⁔(ref m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.MessageDescriptor Descriptor(this ref messageReflectWrapper m) => impl_package.Descriptor⁔(ref m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.MessageType Type(this ref messageReflectWrapper m) => impl_package.Type⁔(ref m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Message New(this ref messageReflectWrapper m) => impl_package.New⁔(ref m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Message New(this ref messageReflectWrapper m) => impl_package.New⁔(ref m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.ProtoMessage Interface(this ж<messageReflectWrapper> Ꮡm) => impl_package.Interface⁔(Ꮡm);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static any protoUnwrap(this ref messageReflectWrapper m) => impl_package.protoUnwrap⁔(ref m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static any protoUnwrap(this ref messageReflectWrapper m) => impl_package.protoUnwrap⁔(ref m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<protoifaceꓸMethods> ProtoMethods(this ref messageReflectWrapper m) => impl_package.ProtoMethods⁔(ref m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<MessageInfo> ProtoMessageInfo(this ref messageReflectWrapper m) => impl_package.ProtoMessageInfo⁔(ref m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Range(this ref messageReflectWrapper m, Func<protoreflect.FieldDescriptor, protoreflect.Value, bool> f) => impl_package.Range⁔(ref m, f);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Has(this ref messageReflectWrapper m, protoreflect.FieldDescriptor fd) => impl_package.Has⁔(ref m, fd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Clear(this ref messageReflectWrapper m, protoreflect.FieldDescriptor fd) => impl_package.Clear⁔(ref m, fd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value Get(this ref messageReflectWrapper m, protoreflect.FieldDescriptor fd) => impl_package.Get⁔(ref m, fd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Set(this ref messageReflectWrapper m, protoreflect.FieldDescriptor fd, protoreflect.Value v) => impl_package.Set⁔(ref m, fd, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value Mutable(this ref messageReflectWrapper m, protoreflect.FieldDescriptor fd) => impl_package.Mutable⁔(ref m, fd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value NewField(this ref messageReflectWrapper m, protoreflect.FieldDescriptor fd) => impl_package.NewField⁔(ref m, fd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.FieldDescriptor WhichOneof(this ref messageReflectWrapper m, protoreflect.OneofDescriptor od) => impl_package.WhichOneof⁔(ref m, od);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.RawFields GetUnknown(this ref messageReflectWrapper m) => impl_package.GetUnknown⁔(ref m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void SetUnknown(this ref messageReflectWrapper m, protoreflect.RawFields b) => impl_package.SetUnknown⁔(ref m, b);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool Has(this ref messageReflectWrapper m, protoreflect.FieldDescriptor fd) => impl_package.Has⁔(ref m, fd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Clear(this ref messageReflectWrapper m, protoreflect.FieldDescriptor fd) => impl_package.Clear⁔(ref m, fd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value Get(this ref messageReflectWrapper m, protoreflect.FieldDescriptor fd) => impl_package.Get⁔(ref m, fd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Set(this ref messageReflectWrapper m, protoreflect.FieldDescriptor fd, protoreflect.Value v) => impl_package.Set⁔(ref m, fd, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value Mutable(this ref messageReflectWrapper m, protoreflect.FieldDescriptor fd) => impl_package.Mutable⁔(ref m, fd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.Value NewField(this ref messageReflectWrapper m, protoreflect.FieldDescriptor fd) => impl_package.NewField⁔(ref m, fd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.FieldDescriptor WhichOneof(this ref messageReflectWrapper m, protoreflect.OneofDescriptor od) => impl_package.WhichOneof⁔(ref m, od);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static protoreflect.RawFields GetUnknown(this ref messageReflectWrapper m) => impl_package.GetUnknown⁔(ref m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void SetUnknown(this ref messageReflectWrapper m, protoreflect.RawFields b) => impl_package.SetUnknown⁔(ref m, b);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValid(this ref messageReflectWrapper m) => impl_package.IsValid⁔(ref m);
 }
 partial class implᴛmessageState {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.MessageDescriptor Descriptor(this ж<messageState> Ꮡm) => impl_package.Descriptor⁔(Ꮡm);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.MessageType Type(this ж<messageState> Ꮡm) => impl_package.Type⁔(Ꮡm);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.Message New(this ж<messageState> Ꮡm) => impl_package.New⁔(Ꮡm);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.Message New(this ж<messageState> Ꮡm) => impl_package.New⁔(Ꮡm);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.ProtoMessage Interface(this ж<messageState> Ꮡm) => impl_package.Interface⁔(Ꮡm);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static any protoUnwrap(this ж<messageState> Ꮡm) => impl_package.protoUnwrap⁔(Ꮡm);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static any protoUnwrap(this ж<messageState> Ꮡm) => impl_package.protoUnwrap⁔(Ꮡm);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<protoifaceꓸMethods> ProtoMethods(this ж<messageState> Ꮡm) => impl_package.ProtoMethods⁔(Ꮡm);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<MessageInfo> ProtoMessageInfo(this ж<messageState> Ꮡm) => impl_package.ProtoMessageInfo⁔(Ꮡm);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Range(this ж<messageState> Ꮡm, Func<protoreflect.FieldDescriptor, protoreflect.Value, bool> f) => impl_package.Range⁔(Ꮡm, f);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Has(this ж<messageState> Ꮡm, protoreflect.FieldDescriptor fd) => impl_package.Has⁔(Ꮡm, fd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Clear(this ж<messageState> Ꮡm, protoreflect.FieldDescriptor fd) => impl_package.Clear⁔(Ꮡm, fd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.Value Get(this ж<messageState> Ꮡm, protoreflect.FieldDescriptor fd) => impl_package.Get⁔(Ꮡm, fd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Set(this ж<messageState> Ꮡm, protoreflect.FieldDescriptor fd, protoreflect.Value v) => impl_package.Set⁔(Ꮡm, fd, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.Value Mutable(this ж<messageState> Ꮡm, protoreflect.FieldDescriptor fd) => impl_package.Mutable⁔(Ꮡm, fd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.Value NewField(this ж<messageState> Ꮡm, protoreflect.FieldDescriptor fd) => impl_package.NewField⁔(Ꮡm, fd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.FieldDescriptor WhichOneof(this ж<messageState> Ꮡm, protoreflect.OneofDescriptor od) => impl_package.WhichOneof⁔(Ꮡm, od);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static protoreflect.RawFields GetUnknown(this ж<messageState> Ꮡm) => impl_package.GetUnknown⁔(Ꮡm);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void SetUnknown(this ж<messageState> Ꮡm, protoreflect.RawFields b) => impl_package.SetUnknown⁔(Ꮡm, b);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool Has(this ж<messageState> Ꮡm, protoreflect.FieldDescriptor fd) => impl_package.Has⁔(Ꮡm, fd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Clear(this ж<messageState> Ꮡm, protoreflect.FieldDescriptor fd) => impl_package.Clear⁔(Ꮡm, fd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.Value Get(this ж<messageState> Ꮡm, protoreflect.FieldDescriptor fd) => impl_package.Get⁔(Ꮡm, fd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Set(this ж<messageState> Ꮡm, protoreflect.FieldDescriptor fd, protoreflect.Value v) => impl_package.Set⁔(Ꮡm, fd, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.Value Mutable(this ж<messageState> Ꮡm, protoreflect.FieldDescriptor fd) => impl_package.Mutable⁔(Ꮡm, fd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.Value NewField(this ж<messageState> Ꮡm, protoreflect.FieldDescriptor fd) => impl_package.NewField⁔(Ꮡm, fd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.FieldDescriptor WhichOneof(this ж<messageState> Ꮡm, protoreflect.OneofDescriptor od) => impl_package.WhichOneof⁔(Ꮡm, od);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static protoreflect.RawFields GetUnknown(this ж<messageState> Ꮡm) => impl_package.GetUnknown⁔(Ꮡm);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void SetUnknown(this ж<messageState> Ꮡm, protoreflect.RawFields b) => impl_package.SetUnknown⁔(Ꮡm, b);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsValid(this ж<messageState> Ꮡm) => impl_package.IsValid⁔(Ꮡm);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static pointer pointer(this ж<messageState> Ꮡms) => impl_package.pointer⁔(Ꮡms);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<MessageInfo> messageInfo(this ж<messageState> Ꮡms) => impl_package.messageInfo⁔(Ꮡms);
@@ -892,8 +892,8 @@ partial class implᴛpresence {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<RaceDetectHookData> toRaceDetectData(this presence p) => impl_package.toRaceDetectData⁔(p);
 }
 partial class implᴛpresenceList {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Append(this presenceList list, protoreflect.Value v) => impl_package.Append⁔(list, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Truncate(this presenceList list, nint i) => impl_package.Truncate⁔(list, i);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Append(this presenceList list, protoreflect.Value v) => impl_package.Append⁔(list, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Truncate(this presenceList list, nint i) => impl_package.Truncate⁔(list, i);
 }
 partial class implᴛresolverOnly {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (protoreflect.FileDescriptor, error) FindFileByPath(this resolverOnly r, @string path) => impl_package.FindFileByPath⁔(r, path);
@@ -902,7 +902,7 @@ partial class implᴛresolverOnly {
 }
 partial class implᴛstringConverter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value PBValueOf(this ref stringConverter c, reflect.Value v) => impl_package.PBValueOf⁔(ref c, v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static reflect.Value GoValueOf(this ref stringConverter c, protoreflect.Value v) => impl_package.GoValueOf⁔(ref c, v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static reflect.Value GoValueOf(this ref stringConverter c, protoreflect.Value v) => impl_package.GoValueOf⁔(ref c, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValidPB(this ref stringConverter c, protoreflect.Value v) => impl_package.IsValidPB⁔(ref c, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsValidGo(this ref stringConverter c, reflect.Value v) => impl_package.IsValidGo⁔(ref c, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static protoreflect.Value New(this ref stringConverter c) => impl_package.New⁔(ref c);

@@ -152,7 +152,7 @@ partial class randfillᴛFiller {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void fillWithContext(this ж<Filler> Ꮡf, reflect.Value v, uint64 flags) => randfill_package.fillWithContext⁔(Ꮡf, v, flags);
 }
 partial class randfillᴛUnicodeRange {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static rune choose(this UnicodeRange ur, int63nPicker r) => randfill_package.choose⁔(ur, r);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static rune choose(this UnicodeRange ur, int63nPicker r) => randfill_package.choose⁔(ur, r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Action<ж<@string>, Continue> CustomStringFillFunc(this UnicodeRange ur, nint n) => randfill_package.CustomStringFillFunc⁔(ur, n);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void check(this UnicodeRange ur) => randfill_package.check⁔(ur);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string randString(this UnicodeRange ur, ж<rand.Rand> Ꮡr, nint max) => randfill_package.randString⁔(ur, Ꮡr, max);

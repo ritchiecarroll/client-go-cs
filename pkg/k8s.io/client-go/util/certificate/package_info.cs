@@ -75,7 +75,7 @@ using System.Runtime.CompilerServices;
 // or has none - golib, the BCL and hand-written conversions - and reports its own C# position.
 
 // <GoSourcePositionMaps>
-[assembly: GoPositionMap("k8s.io/client-go@v0.37.0/util/certificate/certificate_manager.go", "certificate_manager.cs", "ADloAAQcAAMUgpSkxgAEHAADFIKUpAAzsAIAGVSkgoKmgpSClIKClJQADR6CgpSCgpS02oKClJTKgpSWkoKGkoKmlK6igoKCgpSqooKCqIKogtqiiIKClJSClIKigoCClIKk6IKElNqCptyAgoKklIKSgoKUgqSUhoSUAAoMgpKCgpSUjIKEgqaCuIKmkoKUgqaCgpSClJSCpqaigoKCrKIAAhKigpSCgoKClKiCgoKClKaCgpSGgoKCgpSmgqaYgoKCgpSmgoKCgpSmgtYACRSCgqaCgoKmgoKCgoKmgoKUgoKUgoKCpoKCgoKCuKaigoLspIKCpoKUgqaCgqSCAAIWnLKCgoKCgq6igoKWuLi0ppSCttKCgpaCgpSClIKClIKClIKClKaigoKmooKCgoKUgoKCpqqCmJSAguiAgtg=", "311-311:1;324-324:2;378-381:3;437-473:1;476-479:2;482-498:3;500-503:4", "", "716=Params/1/1/1", "309:29,479:17")]
+[assembly: GoPositionMap("k8s.io/client-go@v0.37.0/util/certificate/certificate_manager.go", "certificate_manager.cs", "ADloAAQcAAMUgpSkxgAEHAADFIKUpAAzsAIAGVSkgoKmgpSClIKClJQADR6CgpSCgpS02oKClJTKgpSWkoKGkoKmlK6igoKCgpSqooKCqIKogtqiiIKClJSClIKigoCClIKk6IKElNqCptyAgoKklIKSgoKUgqSUhoSUAAoMgpKCgpSUjIKEgqaCuIKmkoKUgqaCgpSClJSCpqaigoKCrKIAAhKigpSCgoKClKiCgoKClKaCgpSGgoKCgpSmgpaYgoKCgpSmgoKCgpSmgtYACRSCgqaCgoKmgoKCgoKmgoKUgoKUgoKCpoKCgoKCuKaigoLspIKCpoKUgqaCgqSCAAIWnLKCgoKCgq6igoKWuLi0ppSCttKCgpaCgpSClIKClIKClIKClKaigoKmooKCgoKUgoKCpqqCmJSAguiAgtg=", "311-311:1;324-324:2;378-381:3;437-473:1;476-479:2;482-498:3;500-503:4", "", "715=Params/1/1/1", "309:29,478:17")]
 [assembly: GoPositionMap("k8s.io/client-go@v0.37.0/util/certificate/certificate_store.go", "certificate_store.cs", "ADySAYysAAAQAAcQgpSogrqEkoCCgoK6koCCgpSCgriAgqT2gpKCgoKCpoKClIKClIKCpoKCgoKUgoKUgoKm3qaGkoKUgoKUgqaigpSClJSCgpSmgoKUgqaCgpSWgqaCgqaClKyGkoKAgoKUgpS6koCCgpSClILMgoKCqoKCqIKogoKmgpSmgqaCkoKUgoKUgqiCgoKClA==", "", "", "160=Sprintf/1/1/1", "199:17")]
 // </GoSourcePositionMaps>
 
@@ -169,18 +169,18 @@ partial class certificateᴛNoCertKeyError {
 }
 partial class certificateᴛfileStore {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string CurrentPath(this ref fileStore s) => certificate_package.CurrentPath⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error recover(this ref fileStore s) => certificate_package.recover⁔(ref s);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error recover(this ref fileStore s) => certificate_package.recover⁔(ref s);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<tls.Certificate>, error) Current(this ref fileStore s) => certificate_package.Current⁔(ref s);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<tls.Certificate>, error) Update(this ж<fileStore> Ꮡs, slice<byte> certData, slice<byte> keyData) => certificate_package.Update⁔(Ꮡs, certData, keyData);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error updateSymlink(this ref fileStore s, @string filename) => certificate_package.updateSymlink⁔(ref s, filename);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error updateSymlink(this ref fileStore s, @string filename) => certificate_package.updateSymlink⁔(ref s, filename);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string filename(this ref fileStore s, @string qualifier) => certificate_package.filename⁔(ref s, qualifier);
 }
 partial class certificateᴛmanager {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<tls.Certificate> Current(this ж<manager> Ꮡm) => certificate_package.Current⁔(Ꮡm);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool ServerHealthy(this ж<manager> Ꮡm) => certificate_package.ServerHealthy⁔(Ꮡm);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Stop(this ref manager m) => certificate_package.Stop⁔(ref m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Start(this ж<manager> Ꮡm) => certificate_package.Start⁔(Ꮡm);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void run(this ж<manager> Ꮡm) => certificate_package.run⁔(Ꮡm);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Stop(this ref manager m) => certificate_package.Stop⁔(ref m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Start(this ж<manager> Ꮡm) => certificate_package.Start⁔(Ꮡm);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void run(this ж<manager> Ꮡm) => certificate_package.run⁔(Ꮡm);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (clientset.Interface, error) getClientset(this ж<manager> Ꮡm) => certificate_package.getClientset⁔(Ꮡm);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (bool, error) RotateCerts(this ж<manager> Ꮡm) => certificate_package.RotateCerts⁔(Ꮡm);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (bool, error) rotateCerts(this ж<manager> Ꮡm, context.Context ctx) => certificate_package.rotateCerts⁔(Ꮡm, ctx);
@@ -189,7 +189,7 @@ partial class certificateᴛmanager {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static time.Time nextRotationDeadline(this ж<manager> Ꮡm, logr.Logger logger) => certificate_package.nextRotationDeadline⁔(Ꮡm, logger);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<tls.Certificate> updateCached(this ж<manager> Ꮡm, ж<tls.Certificate> Ꮡcert) => certificate_package.updateCached⁔(Ꮡm, Ꮡcert);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error updateServerError(this ж<manager> Ꮡm, error err) => certificate_package.updateServerError⁔(Ꮡm, err);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<x509.CertificateRequest> template, slice<byte> csrPEM, slice<byte> keyPEM, any key, error err) generateCSR(this ref manager m) => certificate_package.generateCSR⁔(ref m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<x509.CertificateRequest> template, slice<byte> csrPEM, slice<byte> keyPEM, any key, error err) generateCSR(this ref manager m) => certificate_package.generateCSR⁔(ref m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (context.CancelFunc, ж<x509.CertificateRequest>) getLastRequest(this ж<manager> Ꮡm) => certificate_package.getLastRequest⁔(Ꮡm);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void setLastRequest(this ж<manager> Ꮡm, context.CancelFunc cancel, ж<x509.CertificateRequest> Ꮡr) => certificate_package.setLastRequest⁔(Ꮡm, cancel, Ꮡr);
 }

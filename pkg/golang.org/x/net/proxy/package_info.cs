@@ -133,8 +133,8 @@ public static partial class proxy_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class proxyᴛPerHost {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (net.Conn c, error err) Dial(this ref PerHost p, @string network, @string addr) => proxy_package.Dial⁔(ref p, network, addr);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (net.Conn c, error err) DialContext(this ref PerHost p, context.Context ctx, @string network, @string addr) => proxy_package.DialContext⁔(ref p, ctx, network, addr);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (net.Conn c, error err) Dial(this ref PerHost p, @string network, @string addr) => proxy_package.Dial⁔(ref p, network, addr);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (net.Conn c, error err) DialContext(this ref PerHost p, context.Context ctx, @string network, @string addr) => proxy_package.DialContext⁔(ref p, ctx, network, addr);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Dialer dialerForRequest(this ref PerHost p, @string host) => proxy_package.dialerForRequest⁔(ref p, host);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void AddFromString(this ref PerHost p, @string s) => proxy_package.AddFromString⁔(ref p, s);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void AddIP(this ref PerHost p, net.IP ip) => proxy_package.AddIP⁔(ref p, ip);

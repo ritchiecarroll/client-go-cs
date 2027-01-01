@@ -64,7 +64,7 @@ using System.Runtime.CompilerServices;
 
 // <GoSourcePositionMaps>
 [assembly: GoPositionMap("google.golang.org/protobuf@v1.36.12-0.20260120151049-f2248ac996af/encoding/prototext/decode.go", "decode.cs", "AB42ggAQRIKClKyClIKmgoKUgpQABxKigoKogqiigoKmloKCpoKCpoKmgoKCpoK4goKUhIKClNiClKSClKiCgoKClJSCuMaCgoKkgoLYgoKCxILIgoKClMgAABDGlIKCtoKCyIKCyIKCuIKCgsSmgoLGgpTYqoKCgpSCtLSClKqCgoKmgqaClICC2ICC2ICC2ICC2ICC2ICC2ICC2ICCgqTYgILYgISCtoCC2LbKgoKCppSUgoKCgqaUgqSCkpS06oKSlILYlIKCgoKmlIKkgoKUtOqCgpSC2KqCgqyClJKCkpTGktiCgpSUpoKCgpSUpILG6syCgoKChIKClJSCgrSCyLSmpIKkgqSSgpS2goK2gqSCgsiCpPiClIKYtMaCqoKCgoKClIKCgqaCuIKGgoKUgoKClIKUppaCtqSCpIKkgoKUgoKCtLaCpIKkgoKUgoK0graCAAkKgqSCpIKCkoKUtoIACgqCgpSClKaCgoKYgoKWuIKUrIKCgpaUpoKCgpSUpIIACxKqgoKCgpSUpII=", "464-470:1;472-474:2", "", "815=Interface/1/1/3,Marshal/1/1/3")]
-[assembly: GoPositionMap("google.golang.org/protobuf@v1.36.12-0.20260120151049-f2248ac996af/encoding/prototext/encode.go", "encode.cs", "ACBCgq6CABNkgoKUgoKCgq6CqoKsgpSClIKmgoKqgqaCkoKUgoKUgpQABxKCgoKmgoK4goK8gpKSlJSCqIK2qIKUtLSCzIKClLaCgpS6uLi4traCgpbItrSogoKCgpKmqIKCkoKCpIKigqaCkoKUlKqCgoKCgoKUlIKCtIKCtIKCtIKCtIKCgoK0tryEgoKCgoKUloKCyIKqloKSgoKU", "183-188:1;282-299:1", "", "331=Bytes/1/1/3,Unmarshal/1/1/3")]
+[assembly: GoPositionMap("google.golang.org/protobuf@v1.36.12-0.20260120151049-f2248ac996af/encoding/prototext/encode.go", "encode.cs", "ACBCgq6CABNkgoKUgoKCgq6CqoKsgpSClIKmgoKqgqaCkoKUgoKUgpQABxKCgoKmgoK4goK8gpKSlJSCqIK2qIKUtLSCzIKClMaCgpS6yMjIxsaCgqbItrSogoKCgpKmqIKCkoKCpIKigqaCkoKUlKqCgoKCgoKklIKCtIKCxIKCxIKCtIKCgoK0tryEgoKCgoKUloKCyIKqloKSgoKU", "183-188:1;282-299:1", "", "341=Bytes/1/1/3,Unmarshal/1/1/3")]
 // </GoSourcePositionMaps>
 
 namespace go.google.golang.org.protobuf.encoding;
@@ -143,14 +143,14 @@ public static partial class prototext_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class prototextᴛMarshalOptions {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Format(this MarshalOptions o, protoreflect.ProtoMessage m) => prototext_package.Format⁔(o, m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) Marshal(this MarshalOptions o, protoreflect.ProtoMessage m) => prototext_package.Marshal⁔(o, m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) MarshalAppend(this MarshalOptions o, slice<byte> b, protoreflect.ProtoMessage m) => prototext_package.MarshalAppend⁔(o, b, m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, error) marshal(this MarshalOptions o, slice<byte> b, protoreflect.ProtoMessage m) => prototext_package.marshal⁔(o, b, m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Format(this MarshalOptions o, protoreflect.ProtoMessage m) => prototext_package.Format⁔(o, m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (slice<byte>, error) Marshal(this MarshalOptions o, protoreflect.ProtoMessage m) => prototext_package.Marshal⁔(o, m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (slice<byte>, error) MarshalAppend(this MarshalOptions o, slice<byte> b, protoreflect.ProtoMessage m) => prototext_package.MarshalAppend⁔(o, b, m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (slice<byte>, error) marshal(this MarshalOptions o, slice<byte> b, protoreflect.ProtoMessage m) => prototext_package.marshal⁔(o, b, m);
 }
 partial class prototextᴛUnmarshalOptions {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Unmarshal(this UnmarshalOptions o, slice<byte> b, protoreflect.ProtoMessage m) => prototext_package.Unmarshal⁔(o, b, m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error unmarshal(this UnmarshalOptions o, slice<byte> b, protoreflect.ProtoMessage m) => prototext_package.unmarshal⁔(o, b, m);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error unmarshal(this UnmarshalOptions o, slice<byte> b, protoreflect.ProtoMessage m) => prototext_package.unmarshal⁔(o, b, m);
 }
 partial class prototextᴛdecoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error newError(this decoder d, nint pos, @string f, params ꓸꓸꓸany xʗp) => prototext_package.newError⁔(d, pos, f, xʗp);
@@ -163,7 +163,7 @@ partial class prototextᴛdecoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error unmarshalMap(this decoder d, protoreflect.FieldDescriptor fd, protoreflect.Map mmap) => prototext_package.unmarshalMap⁔(d, fd, mmap);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error unmarshalMapEntry(this decoder d, protoreflect.FieldDescriptor fd, protoreflect.Map mmap, Func<(protoreflect.Value, error)> unmarshalMapValue) => prototext_package.unmarshalMapEntry⁔(d, fd, mmap, unmarshalMapValue);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error unmarshalAny(this decoder d, protoreflect.Message m, bool checkDelims) => prototext_package.unmarshalAny⁔(d, m, checkDelims);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, error) unmarshalExpandedAny(this decoder d, @string typeURL, nint pos) => prototext_package.unmarshalExpandedAny⁔(d, typeURL, pos);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (slice<byte>, error) unmarshalExpandedAny(this decoder d, @string typeURL, nint pos) => prototext_package.unmarshalExpandedAny⁔(d, typeURL, pos);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error skipValue(this decoder d) => prototext_package.skipValue⁔(d);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error skipMessageValue(this decoder d) => prototext_package.skipMessageValue⁔(d);
 }
@@ -174,6 +174,6 @@ partial class prototextᴛencoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error marshalList(this encoder e, @string name, protoreflect.List list, protoreflect.FieldDescriptor fd) => prototext_package.marshalList⁔(e, name, list, fd);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error marshalMap(this encoder e, @string name, protoreflect.Map mmap, protoreflect.FieldDescriptor fd) => prototext_package.marshalMap⁔(e, name, mmap, fd);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void marshalUnknown(this encoder e, slice<byte> b) => prototext_package.marshalUnknown⁔(e, b);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool marshalAny(this encoder e, protoreflect.Message any) => prototext_package.marshalAny⁔(e, any);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool marshalAny(this encoder e, protoreflect.Message any) => prototext_package.marshalAny⁔(e, any);
 }
 // </MethodForwarders>

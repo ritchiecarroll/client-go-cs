@@ -212,7 +212,7 @@ internal static partial (ClientContentConfig, bool) GetClientContentConfig⁔(/*
         config.ContentType = "application/cbor";
     }
 
-    var sawUnsupportedMediaTypeForCBOR = Ꮡp.ᏑsawUnsupportedMediaTypeForCBOR.Load(); if (!sawUnsupportedMediaTypeForCBOR) {
+    var sawUnsupportedMediaTypeForCBOR = Ꮡp.sawUnsupportedMediaTypeForCBOR.Load(); if (!sawUnsupportedMediaTypeForCBOR) {
         return (config, defaulted);
     }
 
@@ -232,7 +232,7 @@ internal static void UnsupportedMediaType⁔(/*this*/ ж<requestClientContentCon
     (requestContentType, _, _) = mime.ParseMediaType(requestContentType);
     switch (ᐧ) {
     case {} when requestContentType == runtime.ContentTypeCBOR || requestContentType == ((@string)types.ApplyCBORPatchType): {
-        Ꮡp.ᏑsawUnsupportedMediaTypeForCBOR.Store(true);
+        Ꮡp.sawUnsupportedMediaTypeForCBOR.Store(true);
         break;
     }}
 

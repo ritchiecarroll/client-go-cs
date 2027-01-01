@@ -222,7 +222,7 @@ internal static partial error Encode⁔(/*this*/ base64Serializer s, Object obj,
         var (co, ok) = obj._<CacheableObject>(ᐧ); if (ok) {
             var evalᴛ1 = s.Identifier();
             var sʗ1 = s;
-            return co.CacheEncode(evalᴛ1, (Object p1, io.Writer p2) => sʗ1.doEncode(p1, p2), stream);
+            return co.CacheEncode(evalᴛ1, [GoWrapper("base64Serializer.doEncode-fm")] (Object p1, io.Writer p2) => sʗ1.doEncode(p1, p2), stream);
         }
     }
     return s.doEncode(obj, stream);

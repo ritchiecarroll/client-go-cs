@@ -190,7 +190,7 @@ partial class apiᴛContext {
 partial class apiᴛExecConfig {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GoString(this ExecConfig c) => api_package.GoString⁔(c);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string String(this ExecConfig c) => api_package.String⁔(c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void DeepCopyInto(this ж<ExecConfig> Ꮡin, ж<ExecConfig> Ꮡout) => api_package.DeepCopyInto⁔(Ꮡin, Ꮡout);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void DeepCopyInto(this ж<ExecConfig> Ꮡin, ж<ExecConfig> Ꮡout) => api_package.DeepCopyInto⁔(Ꮡin, Ꮡout);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<ExecConfig> DeepCopy(this ж<ExecConfig> Ꮡin) => api_package.DeepCopy⁔(Ꮡin);
 }
 partial class apiᴛExecEnvVar {

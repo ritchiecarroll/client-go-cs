@@ -34,6 +34,7 @@
     <Project Path="../../../github.com/google/gnostic-models/jsonschema/github.com.google.gnostic-models.jsonschema.csproj" />
     <Project Path="../../../github.com/google/gnostic-models/openapiv2/github.com.google.gnostic-models.openapiv2.csproj" />
     <Project Path="../../../github.com/google/gnostic-models/openapiv3/github.com.google.gnostic-models.openapiv3.csproj" />
+    <Project Path="../../../github.com/google/uuid/github.com.google.uuid.csproj" />
     <Project Path="../../../github.com/json-iterator/go/github.com.json-iterator.go.csproj" />
     <Project Path="../../../github.com/modern-go/concurrent/github.com.modern-go.concurrent.csproj" />
     <Project Path="../../../github.com/modern-go/reflect2/github.com.modern-go.reflect2.csproj" />

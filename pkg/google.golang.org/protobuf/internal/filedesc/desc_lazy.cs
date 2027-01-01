@@ -220,7 +220,7 @@ internal static void unmarshalFull⁔(/*this*/ ж<File> Ꮡfd, slice<byte> b) { 
         }}
 
     }
-    var evalᴛ2 = Ꮡfd.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡ(descopts.File), rawOptions);
+    var evalᴛ2 = Ꮡfd.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡvar(static () => ref descopts.File), rawOptions);
     fd.L2.Options = evalᴛ2;
     if (len(optionImports) > 0) {
         ref var imps = ref heap<FileImports>(out var Ꮡimps);
@@ -294,7 +294,7 @@ internal static void unmarshalFull⁔(/*this*/ ж<Enum> Ꮡed, slice<byte> b, ж
             ed.L2.Values.List[i].unmarshalFull(bΔ1, Ꮡsb, ed.L0.ParentFile, new EnumжDescriptor(Ꮡed), i);
         }
     }
-    var evalᴛ3 = ed.L0.ParentFile.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡ(descopts.Enum), rawOptions);
+    var evalᴛ3 = ed.L0.ParentFile.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡvar(static () => ref descopts.Enum), rawOptions);
     ed.L2.Options = evalᴛ3;
 }
 
@@ -373,7 +373,7 @@ internal static void unmarshalFull⁔(/*this*/ ref EnumValue vd, slice<byte> b, 
         }}
 
     }
-    vd.L1.Options = pf.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡ(descopts.EnumValue), rawOptions);
+    vd.L1.Options = pf.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡvar(static () => ref descopts.EnumValue), rawOptions);
 }
 
 internal static void unmarshalFull⁔(/*this*/ ж<Message> Ꮡmd, slice<byte> b, ж<strs.Builder> Ꮡsb) {
@@ -412,7 +412,7 @@ internal static void unmarshalFull⁔(/*this*/ ж<Message> Ꮡmd, slice<byte> b,
             }
             case var ᴛ2 when ᴛ2 == genid.DescriptorProto_ExtensionRange_field_number: {
                 var (r, rawOptionsΔ4) = unmarshalMessageExtensionRange(v);
-                var opts = md.L0.ParentFile.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡ(descopts.ExtensionRange), rawOptionsΔ4);
+                var opts = md.L0.ParentFile.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡvar(static () => ref descopts.ExtensionRange), rawOptionsΔ4);
                 md.L2.ExtensionRanges.List = append(md.L2.ExtensionRanges.List, r.Clone());
                 md.L2.ExtensionRangeOptions = append(md.L2.ExtensionRangeOptions, opts);
                 break;
@@ -461,7 +461,7 @@ internal static void unmarshalFull⁔(/*this*/ ж<Message> Ꮡmd, slice<byte> b,
             od.unmarshalFull(bΔ2, Ꮡsb, md.L0.ParentFile, new MessageжDescriptor(Ꮡmd), i);
         }
     }
-    var evalᴛ3 = md.L0.ParentFile.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡ(descopts.Message), rawOptions);
+    var evalᴛ3 = md.L0.ParentFile.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡvar(static () => ref descopts.Message), rawOptions);
     md.L2.Options = evalᴛ3;
 }
 
@@ -642,7 +642,7 @@ internal static void unmarshalFull⁔(/*this*/ ж<Field> Ꮡfd, slice<byte> b, �
         }}
 
     }
-    fd.L1.Options = pf.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡ(descopts.Field), rawOptions);
+    fd.L1.Options = pf.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡvar(static () => ref descopts.Field), rawOptions);
 }
 
 internal static void unmarshalOptions⁔(/*this*/ ref Field fd, slice<byte> b) {
@@ -723,7 +723,7 @@ internal static void unmarshalFull⁔(/*this*/ ref Oneof od, slice<byte> b, ж<s
         }}
 
     }
-    od.L1.Options = pf.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡ(descopts.Oneof), rawOptions);
+    od.L1.Options = pf.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡvar(static () => ref descopts.Oneof), rawOptions);
 }
 
 internal static void unmarshalFull⁔(/*this*/ ref Extension xd, slice<byte> b, ж<strs.Builder> Ꮡsb) {
@@ -793,7 +793,7 @@ internal static void unmarshalFull⁔(/*this*/ ref Extension xd, slice<byte> b, 
         }}
 
     }
-    var evalᴛ4 = xd.L0.ParentFile.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡ(descopts.Field), rawOptions);
+    var evalᴛ4 = xd.L0.ParentFile.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡvar(static () => ref descopts.Field), rawOptions);
     xd.L2.Options = evalᴛ4;
 }
 
@@ -835,7 +835,7 @@ internal static void unmarshalFull⁔(/*this*/ ж<Service> Ꮡsd, slice<byte> b,
             sd.L2.Methods.List[i].unmarshalFull(bΔ1, sb, sd.L0.ParentFile, new ServiceжDescriptor(Ꮡsd), i);
         }
     }
-    var evalᴛ1 = sd.L0.ParentFile.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡ(descopts.Service), rawOptions);
+    var evalᴛ1 = sd.L0.ParentFile.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡvar(static () => ref descopts.Service), rawOptions);
     sd.L2.Options = evalᴛ1;
 }
 
@@ -894,7 +894,7 @@ internal static void unmarshalFull⁔(/*this*/ ref Method md, slice<byte> b, ж<
         }}
 
     }
-    md.L1.Options = pf.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡ(descopts.Method), rawOptions);
+    md.L1.Options = pf.of(File.Ꮡbuilder).optionsUnmarshaler(Ꮡvar(static () => ref descopts.Method), rawOptions);
 }
 
 internal static slice<byte> appendOptions(slice<byte> dst, slice<byte> src) {

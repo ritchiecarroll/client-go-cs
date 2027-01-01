@@ -92,15 +92,15 @@ public static partial class v1beta1_package
     internal partial struct ingressNamespaceLister {}
     internal partial struct serviceCIDRLister {}
     public partial interface IPAddressLister {}
-    [GoLocalName("IPAddressListerExpansion")] public partial interface IPAddressListerExpansionᴅ {}
+    [GoLocalName("IPAddressListerExpansion", Stored = typeof(object))] public partial interface IPAddressListerExpansionᴅ {}
     public partial interface IngressClassLister {}
-    [GoLocalName("IngressClassListerExpansion")] public partial interface IngressClassListerExpansionᴅ {}
+    [GoLocalName("IngressClassListerExpansion", Stored = typeof(object))] public partial interface IngressClassListerExpansionᴅ {}
     public partial interface IngressLister {}
-    [GoLocalName("IngressListerExpansion")] public partial interface IngressListerExpansionᴅ {}
+    [GoLocalName("IngressListerExpansion", Stored = typeof(object))] public partial interface IngressListerExpansionᴅ {}
     public partial interface IngressNamespaceLister {}
-    [GoLocalName("IngressNamespaceListerExpansion")] public partial interface IngressNamespaceListerExpansionᴅ {}
+    [GoLocalName("IngressNamespaceListerExpansion", Stored = typeof(object))] public partial interface IngressNamespaceListerExpansionᴅ {}
     public partial interface ServiceCIDRLister {}
-    [GoLocalName("ServiceCIDRListerExpansion")] public partial interface ServiceCIDRListerExpansionᴅ {}
+    [GoLocalName("ServiceCIDRListerExpansion", Stored = typeof(object))] public partial interface ServiceCIDRListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

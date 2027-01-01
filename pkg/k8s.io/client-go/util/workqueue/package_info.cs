@@ -139,14 +139,14 @@ public static partial class workqueue_package
     [GoValueClone("data")] internal partial struct waitFor<T> {}
     internal partial struct waitForPriorityQueue<T> {}
     public partial interface CounterMetric {}
-    [GoLocalName("DelayingInterface")] public partial interface DelayingInterfaceᴅ {}
+    [GoLocalName("DelayingInterface", Stored = typeof(go.k8s.io.client_go.util.workqueue_package.TypedDelayingInterface<object>))] public partial interface DelayingInterfaceᴅ {}
     public partial interface GaugeMetric {}
     public partial interface HistogramMetric {}
-    [GoLocalName("Interface")] public partial interface Interfaceᴅ {}
+    [GoLocalName("Interface", Stored = typeof(go.k8s.io.client_go.util.workqueue_package.TypedInterface<object>))] public partial interface Interfaceᴅ {}
     public partial interface MetricsProvider {}
     public partial interface Queue<T> {}
-    [GoLocalName("RateLimiter")] public partial interface RateLimiterᴅ {}
-    [GoLocalName("RateLimitingInterface")] public partial interface RateLimitingInterfaceᴅ {}
+    [GoLocalName("RateLimiter", Stored = typeof(go.k8s.io.client_go.util.workqueue_package.TypedRateLimiter<object>))] public partial interface RateLimiterᴅ {}
+    [GoLocalName("RateLimitingInterface", Stored = typeof(go.k8s.io.client_go.util.workqueue_package.TypedRateLimitingInterface<object>))] public partial interface RateLimitingInterfaceᴅ {}
     public partial interface SettableGaugeMetric {}
     public partial interface SummaryMetric {}
     public partial interface TypedDelayingInterface<T> {}
@@ -246,19 +246,19 @@ partial class workqueueᴛTypedMaxOfRateLimiter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Forget<T>(this ref TypedMaxOfRateLimiter<T> r, T item) => workqueue_package.Forget⁔<T>(ref r, item);
 }
 partial class workqueueᴛTypedWithMaxWaitRateLimiter {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static time.Duration When<T>(this TypedWithMaxWaitRateLimiter<T> w, T item) => workqueue_package.When⁔<T>(w, item);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Forget<T>(this TypedWithMaxWaitRateLimiter<T> w, T item) => workqueue_package.Forget⁔<T>(w, item);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static nint NumRequeues<T>(this TypedWithMaxWaitRateLimiter<T> w, T item) => workqueue_package.NumRequeues⁔<T>(w, item);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static time.Duration When<T>(this TypedWithMaxWaitRateLimiter<T> w, T item) => workqueue_package.When⁔<T>(w, item);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Forget<T>(this TypedWithMaxWaitRateLimiter<T> w, T item) => workqueue_package.Forget⁔<T>(w, item);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static nint NumRequeues<T>(this TypedWithMaxWaitRateLimiter<T> w, T item) => workqueue_package.NumRequeues⁔<T>(w, item);
 }
 partial class workqueueᴛdefaultQueueMetrics {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void add<T>(this ж<defaultQueueMetrics<T>> Ꮡm, T item) => workqueue_package.add⁔<T>(Ꮡm, item);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void get<T>(this ж<defaultQueueMetrics<T>> Ꮡm, T item) => workqueue_package.get⁔<T>(Ꮡm, item);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void done<T>(this ж<defaultQueueMetrics<T>> Ꮡm, T item) => workqueue_package.done⁔<T>(Ꮡm, item);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void add<T>(this ж<defaultQueueMetrics<T>> Ꮡm, T item) => workqueue_package.add⁔<T>(Ꮡm, item);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void get<T>(this ж<defaultQueueMetrics<T>> Ꮡm, T item) => workqueue_package.get⁔<T>(Ꮡm, item);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void done<T>(this ж<defaultQueueMetrics<T>> Ꮡm, T item) => workqueue_package.done⁔<T>(Ꮡm, item);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void updateUnfinishedWork<T>(this ref defaultQueueMetrics<T> m) => workqueue_package.updateUnfinishedWork⁔<T>(ref m);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static float64 sinceInSeconds<T>(this ref defaultQueueMetrics<T> m, time.Time start) => workqueue_package.sinceInSeconds⁔<T>(ref m, start);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static float64 sinceInSeconds<T>(this ref defaultQueueMetrics<T> m, time.Time start) => workqueue_package.sinceInSeconds⁔<T>(ref m, start);
 }
 partial class workqueueᴛdefaultRetryMetrics {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void retry(this ж<defaultRetryMetrics> Ꮡm) => workqueue_package.retry⁔(Ꮡm);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void retry(this ж<defaultRetryMetrics> Ꮡm) => workqueue_package.retry⁔(Ꮡm);
 }
 partial class workqueueᴛdelayingType {
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Add<T>(this delayingType<T> recvᴛ, T item) => workqueue_package.Add⁔<T>(recvᴛ, item);
@@ -307,9 +307,9 @@ partial class workqueueᴛrateLimitingType {
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void ShutDown<T>(this rateLimitingType<T> recvᴛ) => workqueue_package.ShutDown⁔<T>(recvᴛ);
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void ShutDownWithDrain<T>(this rateLimitingType<T> recvᴛ) => workqueue_package.ShutDownWithDrain⁔<T>(recvᴛ);
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool ShuttingDown<T>(this rateLimitingType<T> recvᴛ) => workqueue_package.ShuttingDown⁔<T>(recvᴛ);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void AddRateLimited<T>(this ref rateLimitingType<T> q, T item) => workqueue_package.AddRateLimited⁔<T>(ref q, item);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint NumRequeues<T>(this ref rateLimitingType<T> q, T item) => workqueue_package.NumRequeues⁔<T>(ref q, item);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Forget<T>(this ref rateLimitingType<T> q, T item) => workqueue_package.Forget⁔<T>(ref q, item);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void AddRateLimited<T>(this ref rateLimitingType<T> q, T item) => workqueue_package.AddRateLimited⁔<T>(ref q, item);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static nint NumRequeues<T>(this ref rateLimitingType<T> q, T item) => workqueue_package.NumRequeues⁔<T>(ref q, item);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Forget<T>(this ref rateLimitingType<T> q, T item) => workqueue_package.Forget⁔<T>(ref q, item);
 }
 partial class workqueueᴛwaitForPriorityQueue {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint Len<T>(this waitForPriorityQueue<T> pq) => workqueue_package.Len⁔<T>(pq);

@@ -88,13 +88,13 @@ public static partial class v1beta1_package
     internal partial struct deployments {}
     internal partial struct statefulSets {}
     public partial interface AppsV1beta1Interface {}
-    [GoLocalName("ControllerRevisionExpansion")] public partial interface ControllerRevisionExpansionᴅ {}
+    [GoLocalName("ControllerRevisionExpansion", Stored = typeof(object))] public partial interface ControllerRevisionExpansionᴅ {}
     public partial interface ControllerRevisionInterface {}
     public partial interface ControllerRevisionsGetter {}
-    [GoLocalName("DeploymentExpansion")] public partial interface DeploymentExpansionᴅ {}
+    [GoLocalName("DeploymentExpansion", Stored = typeof(object))] public partial interface DeploymentExpansionᴅ {}
     public partial interface DeploymentInterface {}
     public partial interface DeploymentsGetter {}
-    [GoLocalName("StatefulSetExpansion")] public partial interface StatefulSetExpansionᴅ {}
+    [GoLocalName("StatefulSetExpansion", Stored = typeof(object))] public partial interface StatefulSetExpansionᴅ {}
     public partial interface StatefulSetInterface {}
     public partial interface StatefulSetsGetter {}
     public partial struct AppsV1beta1Client {}

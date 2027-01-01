@@ -118,15 +118,15 @@ public static partial class v1alpha3_package
     internal partial struct version {}
     internal partial struct workloadInformer {}
     internal partial struct workloadTypedInformerAdapter {}
-    [GoLocalName("CompositePodGroupIndexInformer")] public partial interface CompositePodGroupIndexInformerᴅ {}
+    [GoLocalName("CompositePodGroupIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.scheduling.v1alpha3_package.CompositePodGroup>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.scheduling.v1alpha3_package.CompositePodGroup>>>))] public partial interface CompositePodGroupIndexInformerᴅ {}
     public partial interface CompositePodGroupInformer {}
     public partial interface Interface {}
-    [GoLocalName("PodGroupIndexInformer")] public partial interface PodGroupIndexInformerᴅ {}
+    [GoLocalName("PodGroupIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.scheduling.v1alpha3_package.PodGroup>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.scheduling.v1alpha3_package.PodGroup>>>))] public partial interface PodGroupIndexInformerᴅ {}
     public partial interface PodGroupInformer {}
     public partial interface TypedCompositePodGroupInformer {}
     public partial interface TypedPodGroupInformer {}
     public partial interface TypedWorkloadInformer {}
-    [GoLocalName("WorkloadIndexInformer")] public partial interface WorkloadIndexInformerᴅ {}
+    [GoLocalName("WorkloadIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.scheduling.v1alpha3_package.Workload>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.scheduling.v1alpha3_package.Workload>>>))] public partial interface WorkloadIndexInformerᴅ {}
     public partial interface WorkloadInformer {}
     // </TypeAccessibility>
 
@@ -173,19 +173,19 @@ public static partial class v1alpha3_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1alpha3ᴛcompositePodGroupInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref compositePodGroupInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha3_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<compositePodGroupInformer> Ꮡf) => v1alpha3_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static CompositePodGroupIndexInformer TypedInformer(this ж<compositePodGroupInformer> Ꮡf) => v1alpha3_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static schedulingv1alpha3.CompositePodGroupLister Lister(this ж<compositePodGroupInformer> Ꮡf) => v1alpha3_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref compositePodGroupInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha3_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<compositePodGroupInformer> Ꮡf) => v1alpha3_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static CompositePodGroupIndexInformer TypedInformer(this ж<compositePodGroupInformer> Ꮡf) => v1alpha3_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static schedulingv1alpha3.CompositePodGroupLister Lister(this ж<compositePodGroupInformer> Ꮡf) => v1alpha3_package.Lister⁔(Ꮡf);
 }
 partial class v1alpha3ᴛcompositePodGroupTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static CompositePodGroupIndexInformer TypedInformer(this ref compositePodGroupTypedInformerAdapter a) => v1alpha3_package.TypedInformer⁔(ref a);
 }
 partial class v1alpha3ᴛpodGroupInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref podGroupInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha3_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<podGroupInformer> Ꮡf) => v1alpha3_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static PodGroupIndexInformer TypedInformer(this ж<podGroupInformer> Ꮡf) => v1alpha3_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static schedulingv1alpha3.PodGroupLister Lister(this ж<podGroupInformer> Ꮡf) => v1alpha3_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref podGroupInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha3_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<podGroupInformer> Ꮡf) => v1alpha3_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static PodGroupIndexInformer TypedInformer(this ж<podGroupInformer> Ꮡf) => v1alpha3_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static schedulingv1alpha3.PodGroupLister Lister(this ж<podGroupInformer> Ꮡf) => v1alpha3_package.Lister⁔(Ꮡf);
 }
 partial class v1alpha3ᴛpodGroupTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static PodGroupIndexInformer TypedInformer(this ref podGroupTypedInformerAdapter a) => v1alpha3_package.TypedInformer⁔(ref a);
@@ -196,10 +196,10 @@ partial class v1alpha3ᴛversion {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static TypedWorkloadInformer Workloads(this ref version v) => v1alpha3_package.Workloads⁔(ref v);
 }
 partial class v1alpha3ᴛworkloadInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref workloadInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha3_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<workloadInformer> Ꮡf) => v1alpha3_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static WorkloadIndexInformer TypedInformer(this ж<workloadInformer> Ꮡf) => v1alpha3_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static schedulingv1alpha3.WorkloadLister Lister(this ж<workloadInformer> Ꮡf) => v1alpha3_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref workloadInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha3_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<workloadInformer> Ꮡf) => v1alpha3_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static WorkloadIndexInformer TypedInformer(this ж<workloadInformer> Ꮡf) => v1alpha3_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static schedulingv1alpha3.WorkloadLister Lister(this ж<workloadInformer> Ꮡf) => v1alpha3_package.Lister⁔(Ꮡf);
 }
 partial class v1alpha3ᴛworkloadTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static WorkloadIndexInformer TypedInformer(this ref workloadTypedInformerAdapter a) => v1alpha3_package.TypedInformer⁔(ref a);

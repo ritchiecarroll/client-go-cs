@@ -79,7 +79,7 @@ public static partial class pools_package
     // via declarations below.
 
     // <TypeAccessibility>
-    [GoBoxViews] internal partial struct redeemable<T> {}
+    internal partial struct redeemable<T> {}
     internal partial struct tracker<T> {}
     public partial interface Resettable {}
     public partial interface TB {}

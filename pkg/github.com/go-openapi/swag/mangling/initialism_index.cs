@@ -105,7 +105,8 @@ internal static slice<@string> sorted⁔(/*this*/ ref indexOfInitialisms m) {
 internal static void buildCache⁔(/*this*/ ж<indexOfInitialisms> Ꮡm) {
     ref var m = ref Ꮡm.DerefOrNull();
 
-    Ꮡm.of(indexOfInitialisms.ᏑinitialismsCache).build(m.sorted(), Ꮡm.pluralForm);
+    var evalᴛ1 = m.sorted();
+    Ꮡm.of(indexOfInitialisms.ᏑinitialismsCache).build(evalᴛ1, Ꮡm.pluralForm);
 }
 
 partial struct initialismsCache {

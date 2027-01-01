@@ -69,7 +69,7 @@ public static partial class v1alpha1_package
     // <TypeAccessibility>
     internal partial struct runtimeClassLister {}
     public partial interface RuntimeClassLister {}
-    [GoLocalName("RuntimeClassListerExpansion")] public partial interface RuntimeClassListerExpansionᴅ {}
+    [GoLocalName("RuntimeClassListerExpansion", Stored = typeof(object))] public partial interface RuntimeClassListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

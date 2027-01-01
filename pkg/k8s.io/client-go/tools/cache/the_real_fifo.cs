@@ -291,7 +291,7 @@ internal static (any, error) Pop⁔(/*this*/ ж<RealFIFO> Ꮡf, PopProcessFunc p
     defer([GoFunc("(*RealFIFO).Pop.func1")] () => {
         if (Ꮡf.Value.initialPopulationCount > 0) {
             Ꮡf.Value.initialPopulationCount--;
-            Ꮡf.Value.checkSynced_locked();
+            Ꮡf.checkSynced_locked();
         }
     }, ref ᒐ);
 
@@ -390,7 +390,7 @@ internal static error PopBatch⁔(/*this*/ ж<RealFIFO> Ꮡf, ProcessBatchFunc p
     defer([GoFunc("(*RealFIFO).PopBatch.func2")] () => {
         if (Ꮡf.Value.initialPopulationCount > 0) {
             Ꮡf.Value.initialPopulationCount -= len(Ꮡdeltas.ValueSlot);
-            Ꮡf.Value.checkSynced_locked();
+            Ꮡf.checkSynced_locked();
         }
     }, ref ᒐ);
 

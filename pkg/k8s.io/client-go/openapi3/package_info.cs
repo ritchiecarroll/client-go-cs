@@ -121,6 +121,6 @@ partial class openapi3ᴛroot {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<schema.GroupVersion>, error) GroupVersions(this ref root r) => openapi3_package.GroupVersions⁔(ref r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<spec3.OpenAPI>, error) GVSpec(this ref root r, schema.GroupVersion gv) => openapi3_package.GVSpec⁔(ref r, gv);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (map<@string, any>, error) GVSpecAsMap(this ref root r, schema.GroupVersion gv) => openapi3_package.GVSpecAsMap⁔(ref r, gv);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<byte>, error) retrieveGVBytes(this ref root r, schema.GroupVersion gv) => openapi3_package.retrieveGVBytes⁔(ref r, gv);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (slice<byte>, error) retrieveGVBytes(this ref root r, schema.GroupVersion gv) => openapi3_package.retrieveGVBytes⁔(ref r, gv);
 }
 // </MethodForwarders>

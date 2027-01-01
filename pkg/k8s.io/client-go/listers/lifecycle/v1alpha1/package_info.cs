@@ -85,13 +85,13 @@ public static partial class v1alpha1_package
     internal partial struct evictionRequestLister {}
     internal partial struct evictionRequestNamespaceLister {}
     public partial interface EvictionLister {}
-    [GoLocalName("EvictionListerExpansion")] public partial interface EvictionListerExpansionᴅ {}
+    [GoLocalName("EvictionListerExpansion", Stored = typeof(object))] public partial interface EvictionListerExpansionᴅ {}
     public partial interface EvictionNamespaceLister {}
-    [GoLocalName("EvictionNamespaceListerExpansion")] public partial interface EvictionNamespaceListerExpansionᴅ {}
+    [GoLocalName("EvictionNamespaceListerExpansion", Stored = typeof(object))] public partial interface EvictionNamespaceListerExpansionᴅ {}
     public partial interface EvictionRequestLister {}
-    [GoLocalName("EvictionRequestListerExpansion")] public partial interface EvictionRequestListerExpansionᴅ {}
+    [GoLocalName("EvictionRequestListerExpansion", Stored = typeof(object))] public partial interface EvictionRequestListerExpansionᴅ {}
     public partial interface EvictionRequestNamespaceLister {}
-    [GoLocalName("EvictionRequestNamespaceListerExpansion")] public partial interface EvictionRequestNamespaceListerExpansionᴅ {}
+    [GoLocalName("EvictionRequestNamespaceListerExpansion", Stored = typeof(object))] public partial interface EvictionRequestNamespaceListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

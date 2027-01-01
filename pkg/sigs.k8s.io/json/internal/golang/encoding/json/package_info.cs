@@ -89,7 +89,7 @@ using System.Runtime.CompilerServices;
 
 // <GoSourcePositionMaps>
 [assembly: GoPositionMap("sigs.k8s.io/json@v0.0.0-20250730193827-2d320260d730/internal/golang/encoding/json/decode.go", "decode.cs", "ABbAAaiUgqaCgqaCAAZ8ooKCpoKGgoKUgpSClAAYZIIABBCigoKCgoSWgqqCgrqCgpSCgoKUtqiiooKCgoKCgoLMooKClIK8oqKCgoKCgoK4ggACFqKSgpSClLSC+ILI+LS0xIKUlKyilLaCgqaUtoKCppS4gpSCktgABRKilLaCtoKk1gACEAAAGIKagoKUhoKCgoKCuIKmgqyCgpSClIKAgqSCgsqCgpSmqqSCgoKClIKCgpSWpISCgpakgoK0toKEpoKEgoKogoKUgriChIKogqiCloKUgpSCuIKCgqamgpSmgpikgoKCgpSCgoKUgpaCgoKmgpyYyoKCgsaCpoKCgoKUgpTslIKEgoKClLqCkoKUgpQABxCCgqaCgoKUlISChJSCqIKCkoKCqIKUgoKClJSCgpSUgoKkgoKUgoKClIKCjIKGgoKUlJSC2pSCgoKCuoKUgpSUgqSAgtaAgua2gryCgoKCgoKUlJSCtIKCgoKUgrSCgoKClIK0xoK6gpSIgpaCgpSCpqqCgqqCgriCgpSmnoSEgpSCgoKUgoKCgpSClLS0gpSCgoKUlKaUqIKClJTohoKClJSClMa0gpT6goKClJSUtIKClIKCgoKUtIKClLSClPqCgpSUlIaClIKUtIKCgpSCgpS2goKilLaCgqKUtqKCopTmAAIQspS0grSCtLSoooKEpoKEgoKmgoSWgpSClIKmqKKChKaChIKElIKogoKSgoKogpSClJSCgrqChJaClIKUgqaspIKUpKSmpoKClKaClIKClMyCgpSCopS0tLSklKqygoKmsoKUmoKCgoKUgoKUgoKUlIKmgoKIgoKClKSCgpSUpIKCtIKCtIKCtIKCtIKCtIKCtIKCgpSCgoKEgoKWlOqogoK4goLG", "563-566:1;685-694:1;704-710:2;714-723:3;1148-1151:1;1183-1186:1", "", "638=Type/1/1/2,Field/1/1/2", "", "411:56,412:9,1017:65,1018:9,1049:66,1050:9")]
-[assembly: GoPositionMap("sigs.k8s.io/json@v0.0.0-20250730193827-2d320260d730/internal/golang/encoding/json/encode.go", "encode.cs", "ABnUAoKClIKClJSsgoKClIKCgpQACh6CAAcUggAGGoIACBaCgoKUrAAOKoKCgoKClIKUAAYQgoKCkpS4gqiCpoKUrKSmggAMHIKClKaCgq6YgoKClIKogoKCuJKaioKUgpSClIKmlKSkpKSkpKSkpKSkpMiCpqKCgpSCgoKUgoKCgoKUgriigoKClIKCgoKCgpSCuKKCgpSCgoKUgoKUpqKCgoKUgoKClKaCgoKCgqaCgoKCgqaCgoKCgsqigoIAAhCCgoKEgoKmgoSCgoKmgriSlqKChoKUgpSCgoKCgpSCgpS6ioKogoKCupSmtoKCyoKCgryCgoKCgqaCuqaCgoKUpqIADBqCgoKCloKCgoKUlKaElIKCgpSUgrSClLiCgv6igoKUgIaCgpSCpJaqgoKUlJiCgpSCgpSCgpSCyoLGgraCgoKmgoKCgoIACxCigoKUgIqIgpSCpIKClISCgoKmgv6CgoKCgpSUpoKC/qKCgpSAhoKClIKkgoKUgoL+goKUvIKCtoKClILMtqaCgoKUlAAHEIKClIKClIKUlKSkpqKCgoKCgoKUgpS0tLS0tL60goKcgoKUgoKCgoKCAAESgoKCgoKUlIKCABc4moSClpaWlpSCgpSCgpSWgoKCgoKUhJiElIKClIKClIKClIKEqIKCnNqCgoKUAAgSloKClIKElAADELq4goSCgpTqgoqUqIKC3IiAgqSAgqSCgpSUAAISgoaCgoKCgqaCgpSCgriCmIKClIKCgoKEgqYAAhKIgpTcgoKUgqaCgpQ=", "299-307:1;367-370:1;763-765:1;1173-1179:1;1181-1184:2;1186-1188:3;1190-1198:4;1222-1239:5;1270-1272:6", "727=sigs.k8s.io/json/internal/golang/encoding/json.structEncoder.encode;790=sigs.k8s.io/json/internal/golang/encoding/json.mapEncoder.encode;845=sigs.k8s.io/json/internal/golang/encoding/json.sliceEncoder.encode;866=sigs.k8s.io/json/internal/golang/encoding/json.arrayEncoder.encode;894=sigs.k8s.io/json/internal/golang/encoding/json.ptrEncoder.encode;913=sigs.k8s.io/json/internal/golang/encoding/json.condAddrEncoder.encode", "92=String/1/1/1,Error/1/1/2;525=IsZero/1/1/1,Invoke/1/1/1;648=UnsafePointer/1/1/3,Len/1/1/3;959=Contains/1/2/5,Contains/2/2/6", "571:31,653:31,712:31", "128:58,129:9")]
+[assembly: GoPositionMap("sigs.k8s.io/json@v0.0.0-20250730193827-2d320260d730/internal/golang/encoding/json/encode.go", "encode.cs", "ABnUAoKClIKClJSsgoKClIKCgpQACh6CAAcUggAGGoIACBaCgoKUrAAOKoKCgoKClIKUAAYQgoKCkpS4gqiCpoKUrKSmggAMHIKClKaCgq6YgoKClIKogoKCuJKaioKUgpSClIKmlKSkpKSkpKSkpKSkpMiCpqKCgpSCgoKUgoKCgoKUgriigoKClIKCgoKCgpSCuKKCgpSCgoKUgoKUxqKCgoKUgoKClMaCgoKCgqaCgoKCgqaCgoKCgsqigoIAAhCCgoKEgoKmgoSCgoKmgriSlqKChoKUgpSCgoKCgpSCgrTqioKogoKCupSmtoKCyoKCgryCgoKCgqaCuqaCgoKUpqIADBqCgoKCloKCgoKUlKaElIKCgpSUgrSClLiCgv6igoKUgIaCgpSCpJaqgoKUlJiCgpSCgpSCgpSCyoLGgraCgoKmgoKCgoIACxCigoKUgIqIgpSCpIKClISCgoKmgv6CgoKCgpSUpoKC/qKCgpSAhoKClIKkgoKUgoL+goKUvIKCtoKClILMtqaCgoKUlAAHEIKClIKClIKUlKSkpqKCgoKCgoKUgpS0tLS0tL60goKcgoKUgoKCgoKCAAESgoKCgoKUlIKCABc4moSClpaWlpSCgpSCgpSWgoKCgoKUhJiElIKClIKClIKClIKEqIKCnNqCgoKUAAgSloKClIKElAADELq4goSCgpTqgoqUqIKC3IiAgqSAgqSCgpSUAAISgoaCgoKCgqaCgpSCgriCmIKClIKCgoKEgqYAAhKIgpTcgoKUgqaCgpQ=", "299-307:1;367-370:1;763-765:1;1173-1179:1;1181-1184:2;1186-1188:3;1190-1198:4;1222-1239:5;1270-1272:6", "727=sigs.k8s.io/json/internal/golang/encoding/json.structEncoder.encode;790=sigs.k8s.io/json/internal/golang/encoding/json.mapEncoder.encode;845=sigs.k8s.io/json/internal/golang/encoding/json.sliceEncoder.encode;866=sigs.k8s.io/json/internal/golang/encoding/json.arrayEncoder.encode;894=sigs.k8s.io/json/internal/golang/encoding/json.ptrEncoder.encode;913=sigs.k8s.io/json/internal/golang/encoding/json.condAddrEncoder.encode", "92=String/1/1/1,Error/1/1/2;534=IsZero/1/1/1,Invoke/1/1/1;657=UnsafePointer/1/1/3,Len/1/1/3;968=Contains/1/2/5,Contains/2/2/6", "580:31,662:31,721:31", "128:58,129:9")]
 [assembly: GoPositionMap("sigs.k8s.io/json@v0.0.0-20250730193827-2d320260d730/internal/golang/encoding/json/fold.go", "fold.cs", "AAwchIKmgoSCgpSCgpaCgpSogoKCgpQ=")]
 [assembly: GoPositionMap("sigs.k8s.io/json@v0.0.0-20250730193827-2d320260d730/internal/golang/encoding/json/indent.go", "indent.cs", "AAocooKmhoKCgoKCloKCgqaqooKCgoKmgoKCgoKCgoKUgpaCgpSClIKCgpSClKaClIKUpoKCgoKUAAQsooKCgoKmgoKCgoKCgoKCgpSClIKCgqqCgqiWgrSCtLSElIKUtMaClA==")]
 [assembly: GoPositionMap("sigs.k8s.io/json@v0.0.0-20250730193827-2d320260d730/internal/golang/encoding/json/kubernetes_patch.go", "kubernetes_patch.cs", "ACJKopSiqqKUggACEKKUgqiilIKmgoLKAAYSpIKWgpSCqIKmgoKUgpS4goKUAA0kgraCpoIABhKCgoKCgpSU", "", "", "75=Join/1/1/2")]
@@ -224,7 +224,7 @@ partial class jsonᴛDecoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Decode(this ж<Decoder> Ꮡdec, any v) => json_package.Decode⁔(Ꮡdec, v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static io.Reader Buffered(this ref Decoder dec) => json_package.Buffered⁔(ref dec);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) readValue(this ж<Decoder> Ꮡdec) => json_package.readValue⁔(Ꮡdec);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error refill(this ref Decoder dec) => json_package.refill⁔(ref dec);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error refill(this ref Decoder dec) => json_package.refill⁔(ref dec);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error tokenPrepareForDecode(this ref Decoder dec) => json_package.tokenPrepareForDecode⁔(ref dec);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool tokenValueAllowed(this ref Decoder dec) => json_package.tokenValueAllowed⁔(ref dec);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void tokenValueEnd(this ref Decoder dec) => json_package.tokenValueEnd⁔(ref dec);
@@ -243,7 +243,7 @@ partial class jsonᴛInvalidUTF8Error {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this ref InvalidUTF8Error e) => json_package.Error⁔(ref e);
 }
 partial class jsonᴛMarshalerError {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this ref MarshalerError e) => json_package.Error⁔(ref e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Error(this ref MarshalerError e) => json_package.Error⁔(ref e);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Unwrap(this ref MarshalerError e) => json_package.Unwrap⁔(ref e);
 }
 partial class jsonᴛSyntaxError {
@@ -253,7 +253,7 @@ partial class jsonᴛUnmarshalStrictError {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this ref UnmarshalStrictError e) => json_package.Error⁔(ref e);
 }
 partial class jsonᴛUnsupportedTypeError {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this ref UnsupportedTypeError e) => json_package.Error⁔(ref e);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string Error(this ref UnsupportedTypeError e) => json_package.Error⁔(ref e);
 }
 partial class jsonᴛUnsupportedValueError {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this ref UnsupportedValueError e) => json_package.Error⁔(ref e);
@@ -262,7 +262,7 @@ partial class jsonᴛarrayEncoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void encode(this arrayEncoder ae, ж<encodeState> Ꮡe, reflect.Value v, encOpts opts) => json_package.encode⁔(ae, Ꮡe, v, opts);
 }
 partial class jsonᴛcondAddrEncoder {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void encode(this condAddrEncoder ce, ж<encodeState> Ꮡe, reflect.Value v, encOpts opts) => json_package.encode⁔(ce, Ꮡe, v, opts);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void encode(this condAddrEncoder ce, ж<encodeState> Ꮡe, reflect.Value v, encOpts opts) => json_package.encode⁔(ce, Ꮡe, v, opts);
 }
 partial class jsonᴛdecodeState {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error unmarshal(this ж<decodeState> Ꮡd, any v) => json_package.unmarshal⁔(Ꮡd, v);
@@ -271,7 +271,7 @@ partial class jsonᴛdecodeState {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void saveError(this ref decodeState d, error err) => json_package.saveError⁔(ref d, err);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error addErrorContext(this ref decodeState d, error err) => json_package.addErrorContext⁔(ref d, err);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void skip(this ж<decodeState> Ꮡd) => json_package.skip⁔(Ꮡd);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void scanNext(this ж<decodeState> Ꮡd) => json_package.scanNext⁔(Ꮡd);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void scanNext(this ж<decodeState> Ꮡd) => json_package.scanNext⁔(Ꮡd);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void scanWhile(this ж<decodeState> Ꮡd, nint op) => json_package.scanWhile⁔(Ꮡd, op);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void rescanLiteral(this ж<decodeState> Ꮡd) => json_package.rescanLiteral⁔(Ꮡd);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error value(this ж<decodeState> Ꮡd, reflect.Value v) => json_package.value⁔(Ꮡd, v);
@@ -292,7 +292,7 @@ partial class jsonᴛdecodeState {
 partial class jsonᴛencodeState {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error /*err*/ marshal(this ж<encodeState> Ꮡe, any v, encOpts opts) => json_package.marshal⁔(Ꮡe, v, opts);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void error(this ref encodeState e, error err) => json_package.error⁔(ref e, err);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void reflectValue(this ж<encodeState> Ꮡe, reflect.Value v, encOpts opts) => json_package.reflectValue⁔(Ꮡe, v, opts);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void reflectValue(this ж<encodeState> Ꮡe, reflect.Value v, encOpts opts) => json_package.reflectValue⁔(Ꮡe, v, opts);
 }
 partial class jsonᴛfloatEncoder {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void encode(this floatEncoder bits, ж<encodeState> Ꮡe, reflect.Value v, encOpts opts) => json_package.encode⁔(bits, Ꮡe, v, opts);
@@ -305,7 +305,7 @@ partial class jsonᴛptrEncoder {
 }
 partial class jsonᴛscanner {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void reset(this ref scanner s) => json_package.reset⁔(ref s);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint eof(this ж<scanner> Ꮡs) => json_package.eof⁔(Ꮡs);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static nint eof(this ж<scanner> Ꮡs) => json_package.eof⁔(Ꮡs);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint pushParseState(this ref scanner s, byte c, nint newParseState, nint successState) => json_package.pushParseState⁔(ref s, c, newParseState, successState);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void popParseState(this ref scanner s) => json_package.popParseState⁔(ref s);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint error(this ref scanner s, byte c, @string context) => json_package.error⁔(ref s, c, context);

@@ -105,10 +105,10 @@ public static partial class v1beta2_package
     internal partial struct priorityLevelConfigurationInformer {}
     internal partial struct priorityLevelConfigurationTypedInformerAdapter {}
     internal partial struct version {}
-    [GoLocalName("FlowSchemaIndexInformer")] public partial interface FlowSchemaIndexInformerᴅ {}
+    [GoLocalName("FlowSchemaIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.flowcontrol.v1beta2_package.FlowSchema>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.flowcontrol.v1beta2_package.FlowSchema>>>))] public partial interface FlowSchemaIndexInformerᴅ {}
     public partial interface FlowSchemaInformer {}
     public partial interface Interface {}
-    [GoLocalName("PriorityLevelConfigurationIndexInformer")] public partial interface PriorityLevelConfigurationIndexInformerᴅ {}
+    [GoLocalName("PriorityLevelConfigurationIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.flowcontrol.v1beta2_package.PriorityLevelConfiguration>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.flowcontrol.v1beta2_package.PriorityLevelConfiguration>>>))] public partial interface PriorityLevelConfigurationIndexInformerᴅ {}
     public partial interface PriorityLevelConfigurationInformer {}
     public partial interface TypedFlowSchemaInformer {}
     public partial interface TypedPriorityLevelConfigurationInformer {}
@@ -155,19 +155,19 @@ public static partial class v1beta2_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1beta2ᴛflowSchemaInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref flowSchemaInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta2_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<flowSchemaInformer> Ꮡf) => v1beta2_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static FlowSchemaIndexInformer TypedInformer(this ж<flowSchemaInformer> Ꮡf) => v1beta2_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static flowcontrolv1beta2.FlowSchemaLister Lister(this ж<flowSchemaInformer> Ꮡf) => v1beta2_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref flowSchemaInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta2_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<flowSchemaInformer> Ꮡf) => v1beta2_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static FlowSchemaIndexInformer TypedInformer(this ж<flowSchemaInformer> Ꮡf) => v1beta2_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static flowcontrolv1beta2.FlowSchemaLister Lister(this ж<flowSchemaInformer> Ꮡf) => v1beta2_package.Lister⁔(Ꮡf);
 }
 partial class v1beta2ᴛflowSchemaTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static FlowSchemaIndexInformer TypedInformer(this ref flowSchemaTypedInformerAdapter a) => v1beta2_package.TypedInformer⁔(ref a);
 }
 partial class v1beta2ᴛpriorityLevelConfigurationInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref priorityLevelConfigurationInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta2_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<priorityLevelConfigurationInformer> Ꮡf) => v1beta2_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static PriorityLevelConfigurationIndexInformer TypedInformer(this ж<priorityLevelConfigurationInformer> Ꮡf) => v1beta2_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static flowcontrolv1beta2.PriorityLevelConfigurationLister Lister(this ж<priorityLevelConfigurationInformer> Ꮡf) => v1beta2_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref priorityLevelConfigurationInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1beta2_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<priorityLevelConfigurationInformer> Ꮡf) => v1beta2_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static PriorityLevelConfigurationIndexInformer TypedInformer(this ж<priorityLevelConfigurationInformer> Ꮡf) => v1beta2_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static flowcontrolv1beta2.PriorityLevelConfigurationLister Lister(this ж<priorityLevelConfigurationInformer> Ꮡf) => v1beta2_package.Lister⁔(Ꮡf);
 }
 partial class v1beta2ᴛpriorityLevelConfigurationTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static PriorityLevelConfigurationIndexInformer TypedInformer(this ref priorityLevelConfigurationTypedInformerAdapter a) => v1beta2_package.TypedInformer⁔(ref a);

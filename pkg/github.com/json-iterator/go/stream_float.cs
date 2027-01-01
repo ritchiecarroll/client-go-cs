@@ -42,7 +42,7 @@ internal static void WriteFloat32Lossy⁔(/*this*/ ref Stream stream, float32 va
     }
     nint precision = 6;
     var exp = (uint64)1000000;
-    var lval = (uint64)((float64)val * (float64)exp + 0.5D);
+    var lval = trunc<uint64>((float64)val * (float64)exp + 0.5D);
     stream.WriteUint64(lval / exp);
     var fval = lval % exp;
     if (fval == 0) {
@@ -88,7 +88,7 @@ internal static void WriteFloat64Lossy⁔(/*this*/ ref Stream stream, float64 va
     }
     nint precision = 6;
     var exp = (uint64)1000000;
-    var lval = (uint64)(val * (float64)exp + 0.5D);
+    var lval = trunc<uint64>(val * (float64)exp + 0.5D);
     stream.WriteUint64(lval / exp);
     var fval = lval % exp;
     if (fval == 0) {

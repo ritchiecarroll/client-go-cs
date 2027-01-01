@@ -141,14 +141,14 @@ partial class logrᴛLogger {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void setSink(this ref Logger l, LogSink sink) => logr_package.setSink⁔(ref l, sink);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static LogSink GetSink(this Logger l) => logr_package.GetSink⁔(l);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Logger WithSink(this Logger l, LogSink sink) => logr_package.WithSink⁔(l, sink);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Enabled(this Logger l) => logr_package.Enabled⁔(l);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Info(this Logger l, @string msg, params ꓸꓸꓸany keysAndValuesʗp) => logr_package.Info⁔(l, msg, keysAndValuesʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Error(this Logger l, error err, @string msg, params ꓸꓸꓸany keysAndValuesʗp) => logr_package.Error⁔(l, err, msg, keysAndValuesʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool Enabled(this Logger l) => logr_package.Enabled⁔(l);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Info(this Logger l, @string msg, params ꓸꓸꓸany keysAndValuesʗp) => logr_package.Info⁔(l, msg, keysAndValuesʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Error(this Logger l, error err, @string msg, params ꓸꓸꓸany keysAndValuesʗp) => logr_package.Error⁔(l, err, msg, keysAndValuesʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Logger V(this Logger l, nint level) => logr_package.V⁔(l, level);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static nint GetV(this Logger l) => logr_package.GetV⁔(l);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Logger WithValues(this Logger l, params ꓸꓸꓸany keysAndValuesʗp) => logr_package.WithValues⁔(l, keysAndValuesʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Logger WithName(this Logger l, @string name) => logr_package.WithName⁔(l, name);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Logger WithCallDepth(this Logger l, nint depth) => logr_package.WithCallDepth⁔(l, depth);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static Logger WithValues(this Logger l, params ꓸꓸꓸany keysAndValuesʗp) => logr_package.WithValues⁔(l, keysAndValuesʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static Logger WithName(this Logger l, @string name) => logr_package.WithName⁔(l, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static Logger WithCallDepth(this Logger l, nint depth) => logr_package.WithCallDepth⁔(l, depth);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (Action, Logger) WithCallStackHelper(this Logger l) => logr_package.WithCallStackHelper⁔(l);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsZero(this Logger l) => logr_package.IsZero⁔(l);
 }
@@ -158,22 +158,22 @@ partial class logrᴛnotFoundError {
 }
 partial class logrᴛslogHandler {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slog.Level GetLevel(this ref slogHandler l) => logr_package.GetLevel⁔(ref l);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Enabled(this ref slogHandler l, context.Context _, slog.Level level) => logr_package.Enabled⁔(ref l, _, level);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool Enabled(this ref slogHandler l, context.Context _, slog.Level level) => logr_package.Enabled⁔(ref l, _, level);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Handle(this ж<slogHandler> Ꮡl, context.Context ctx, slog.Record record) => logr_package.Handle⁔(Ꮡl, ctx, record);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static LogSink sinkWithCallDepth(this ref slogHandler l) => logr_package.sinkWithCallDepth⁔(ref l);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static LogSink sinkWithCallDepth(this ref slogHandler l) => logr_package.sinkWithCallDepth⁔(ref l);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slog.Handler WithAttrs(this ж<slogHandler> Ꮡl, slice<slog.Attr> attrs) => logr_package.WithAttrs⁔(Ꮡl, attrs);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slog.Handler WithGroup(this ж<slogHandler> Ꮡl, @string name) => logr_package.WithGroup⁔(Ꮡl, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static slog.Handler WithGroup(this ж<slogHandler> Ꮡl, @string name) => logr_package.WithGroup⁔(Ꮡl, name);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint levelFromSlog(this ref slogHandler l, slog.Level level) => logr_package.levelFromSlog⁔(ref l, level);
 }
 partial class logrᴛslogSink {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Init(this ref slogSink l, RuntimeInfo info) => logr_package.Init⁔(ref l, info);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slog.Handler GetUnderlying(this ref slogSink l) => logr_package.GetUnderlying⁔(ref l);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static LogSink WithCallDepth(this ref slogSink l, nint depth) => logr_package.WithCallDepth⁔(ref l, depth);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Enabled(this ref slogSink l, nint level) => logr_package.Enabled⁔(ref l, level);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Info(this ref slogSink l, nint level, @string msg, params ꓸꓸꓸany kvListʗp) => logr_package.Info⁔(ref l, level, msg, kvListʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Error(this ref slogSink l, error err, @string msg, params ꓸꓸꓸany kvListʗp) => logr_package.Error⁔(ref l, err, msg, kvListʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void log(this ref slogSink l, error err, @string msg, slog.Level level, params ꓸꓸꓸany kvListʗp) => logr_package.log⁔(ref l, err, msg, level, kvListʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool Enabled(this ref slogSink l, nint level) => logr_package.Enabled⁔(ref l, level);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Info(this ref slogSink l, nint level, @string msg, params ꓸꓸꓸany kvListʗp) => logr_package.Info⁔(ref l, level, msg, kvListʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Error(this ref slogSink l, error err, @string msg, params ꓸꓸꓸany kvListʗp) => logr_package.Error⁔(ref l, err, msg, kvListʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void log(this ref slogSink l, error err, @string msg, slog.Level level, params ꓸꓸꓸany kvListʗp) => logr_package.log⁔(ref l, err, msg, level, kvListʗp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static LogSink WithName(this slogSink lʗp, @string name) => logr_package.WithName⁔(lʗp, name);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static LogSink WithValues(this slogSink lʗp, params ꓸꓸꓸany kvListʗp) => logr_package.WithValues⁔(lʗp, kvListʗp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static LogSink WithValues(this slogSink lʗp, params ꓸꓸꓸany kvListʗp) => logr_package.WithValues⁔(lʗp, kvListʗp);
 }
 // </MethodForwarders>

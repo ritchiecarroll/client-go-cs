@@ -83,10 +83,10 @@ public static partial class v1beta1_package
     internal partial struct leaseCandidates {}
     internal partial struct leases {}
     public partial interface CoordinationV1beta1Interface {}
-    [GoLocalName("LeaseCandidateExpansion")] public partial interface LeaseCandidateExpansionᴅ {}
+    [GoLocalName("LeaseCandidateExpansion", Stored = typeof(object))] public partial interface LeaseCandidateExpansionᴅ {}
     public partial interface LeaseCandidateInterface {}
     public partial interface LeaseCandidatesGetter {}
-    [GoLocalName("LeaseExpansion")] public partial interface LeaseExpansionᴅ {}
+    [GoLocalName("LeaseExpansion", Stored = typeof(object))] public partial interface LeaseExpansionᴅ {}
     public partial interface LeaseInterface {}
     public partial interface LeasesGetter {}
     public partial struct CoordinationV1beta1Client {}

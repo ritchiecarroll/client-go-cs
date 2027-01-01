@@ -78,7 +78,7 @@ public static partial class v1beta1_package
     // <TypeAccessibility>
     internal partial struct cronJobs {}
     public partial interface BatchV1beta1Interface {}
-    [GoLocalName("CronJobExpansion")] public partial interface CronJobExpansionᴅ {}
+    [GoLocalName("CronJobExpansion", Stored = typeof(object))] public partial interface CronJobExpansionᴅ {}
     public partial interface CronJobInterface {}
     public partial interface CronJobsGetter {}
     public partial struct BatchV1beta1Client {}

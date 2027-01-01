@@ -177,13 +177,13 @@ internal static void Run⁔(/*this*/ ж<CompatibilityTestOptions> Ꮡc, ж<testi
             var gvkʗ2 = gvkʗ1;
             var usedHEADFixturesʗ2 = usedHEADFixturesʗ1;
             tΔ1.Run(http.MethodHead, [MethodImpl(MethodImplOptions.NoInlining), GoFunc("(*CompatibilityTestOptions).Run.func1.1")] (ж<testing.T> tΔ2) => {
-                Ꮡc.Value.runCurrentVersionTest(tΔ2, gvkʗ2, usedHEADFixturesʗ2);
+                Ꮡc.runCurrentVersionTest(tΔ2, gvkʗ2, usedHEADFixturesʗ2);
             });
 
             foreach (var (_, previousVersionDir) in range(Ꮡc.Value.TestDataDirsPreviousVersions)) {
                 var gvkʗ3 = gvkʗ1;
                 tΔ1.Run(filepath.Base(previousVersionDir), [MethodImpl(MethodImplOptions.NoInlining), GoFunc("(*CompatibilityTestOptions).Run.func1.2")] (ж<testing.T> tΔ3) => {
-                    Ꮡc.Value.runPreviousVersionTest(tΔ3, gvkʗ3, previousVersionDir, default);
+                    Ꮡc.runPreviousVersionTest(tΔ3, gvkʗ3, previousVersionDir, default);
                 });
             }
         });

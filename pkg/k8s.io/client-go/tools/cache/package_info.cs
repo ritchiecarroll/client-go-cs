@@ -290,7 +290,7 @@ public static partial class cache_package
     internal partial struct noopMetricsProvider {}
     internal partial struct noopTicker {}
     [GoLocalName("replacement")] internal partial struct processReplacedAllInfo_replacement {}
-    [GoBoxViews] internal partial struct processorListener {}
+    internal partial struct processorListener {}
     internal partial struct retryWithDeadlineImpl {}
     [GoBoxViews] internal partial struct sharedIndexInformer {}
     internal partial struct sharedIndexInformerDone {}
@@ -546,14 +546,14 @@ public static partial class cache_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class cacheᴛDeletedObject {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ObjectName GetObjectName<T, TΔObject>(this DeletedObject<T, TΔObject> d) where TΔObject : struct, ObjectΔshape<T> => cache_package.GetObjectName⁔<T, TΔObject>(d);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static ObjectName GetObjectName<T, TΔObject>(this DeletedObject<T, TΔObject> d) where TΔObject : struct, ObjectΔshape<T> => cache_package.GetObjectName⁔<T, TΔObject>(d);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetName<T, TΔObject>(this DeletedObject<T, TΔObject> d) where TΔObject : struct, ObjectΔshape<T> => cache_package.GetName⁔<T, TΔObject>(d);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetNamespace<T, TΔObject>(this DeletedObject<T, TΔObject> d) where TΔObject : struct, ObjectΔshape<T> => cache_package.GetNamespace⁔<T, TΔObject>(d);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string GetKey<T, TΔObject>(this DeletedObject<T, TΔObject> d) where TΔObject : struct, ObjectΔshape<T> => cache_package.GetKey⁔<T, TΔObject>(d);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string GetKey<T, TΔObject>(this DeletedObject<T, TΔObject> d) where TΔObject : struct, ObjectΔshape<T> => cache_package.GetKey⁔<T, TΔObject>(d);
 }
 partial class cacheᴛDeltaFIFO {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Close(this ж<DeltaFIFO> Ꮡf) => cache_package.Close⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (@string, error) KeyOf(this ref DeltaFIFO f, any obj) => cache_package.KeyOf⁔(ref f, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (@string, error) KeyOf(this ref DeltaFIFO f, any obj) => cache_package.KeyOf⁔(ref f, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static TransformFunc Transformer(this ref DeltaFIFO f) => cache_package.Transformer⁔(ref f);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool HasSynced(this ж<DeltaFIFO> Ꮡf) => cache_package.HasSynced⁔(Ꮡf);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static DoneChecker HasSyncedChecker(this ж<DeltaFIFO> Ꮡf) => cache_package.HasSyncedChecker⁔(Ꮡf);
@@ -564,27 +564,27 @@ partial class cacheᴛDeltaFIFO {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Add(this ж<DeltaFIFO> Ꮡf, any obj) => cache_package.Add⁔(Ꮡf, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Update(this ж<DeltaFIFO> Ꮡf, any obj) => cache_package.Update⁔(Ꮡf, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Delete(this ж<DeltaFIFO> Ꮡf, any obj) => cache_package.Delete⁔(Ꮡf, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error queueActionLocked(this ж<DeltaFIFO> Ꮡf, DeltaType actionType, any obj) => cache_package.queueActionLocked⁔(Ꮡf, actionType, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error queueActionInternalLocked(this ж<DeltaFIFO> Ꮡf, DeltaType actionType, DeltaType internalActionType, any obj) => cache_package.queueActionInternalLocked⁔(Ꮡf, actionType, internalActionType, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error queueActionLocked(this ж<DeltaFIFO> Ꮡf, DeltaType actionType, any obj) => cache_package.queueActionLocked⁔(Ꮡf, actionType, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error queueActionInternalLocked(this ж<DeltaFIFO> Ꮡf, DeltaType actionType, DeltaType internalActionType, any obj) => cache_package.queueActionInternalLocked⁔(Ꮡf, actionType, internalActionType, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsClosed(this ж<DeltaFIFO> Ꮡf) => cache_package.IsClosed⁔(Ꮡf);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (any, error) Pop(this ж<DeltaFIFO> Ꮡf, PopProcessFunc process) => cache_package.Pop⁔(Ꮡf, process);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Replace(this ж<DeltaFIFO> Ꮡf, slice<any> list, @string _) => cache_package.Replace⁔(Ꮡf, list, _);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Resync(this ж<DeltaFIFO> Ꮡf) => cache_package.Resync⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error syncKeyLocked(this ж<DeltaFIFO> Ꮡf, @string key) => cache_package.syncKeyLocked⁔(Ꮡf, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error syncKeyLocked(this ж<DeltaFIFO> Ꮡf, @string key) => cache_package.syncKeyLocked⁔(Ꮡf, key);
 }
 partial class cacheᴛDeltas {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Delta> Oldest(this Deltas d) => cache_package.Oldest⁔(d);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Delta> Newest(this Deltas d) => cache_package.Newest⁔(d);
 }
 partial class cacheᴛExpirationCache {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<TimestampedEntry>, bool) getTimestampedEntry(this ref ExpirationCache c, @string key) => cache_package.getTimestampedEntry⁔(ref c, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ж<TimestampedEntry>, bool) getTimestampedEntry(this ref ExpirationCache c, @string key) => cache_package.getTimestampedEntry⁔(ref c, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (any, bool) getOrExpire(this ж<ExpirationCache> Ꮡc, @string key) => cache_package.getOrExpire⁔(Ꮡc, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (any, bool, error) GetByKey(this ж<ExpirationCache> Ꮡc, @string key) => cache_package.GetByKey⁔(Ꮡc, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (any, bool, error) Get(this ж<ExpirationCache> Ꮡc, any obj) => cache_package.Get⁔(Ꮡc, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (any, bool, error) Get(this ж<ExpirationCache> Ꮡc, any obj) => cache_package.Get⁔(Ꮡc, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<any> List(this ж<ExpirationCache> Ꮡc) => cache_package.List⁔(Ꮡc);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string LastStoreSyncResourceVersion(this ref ExpirationCache c) => cache_package.LastStoreSyncResourceVersion⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Bookmark(this ref ExpirationCache c, @string rv) => cache_package.Bookmark⁔(ref c, rv);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<@string> ListKeys(this ref ExpirationCache c) => cache_package.ListKeys⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string LastStoreSyncResourceVersion(this ref ExpirationCache c) => cache_package.LastStoreSyncResourceVersion⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Bookmark(this ref ExpirationCache c, @string rv) => cache_package.Bookmark⁔(ref c, rv);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static slice<@string> ListKeys(this ref ExpirationCache c) => cache_package.ListKeys⁔(ref c);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Add(this ж<ExpirationCache> Ꮡc, any obj) => cache_package.Add⁔(Ꮡc, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Update(this ж<ExpirationCache> Ꮡc, any obj) => cache_package.Update⁔(Ꮡc, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Delete(this ж<ExpirationCache> Ꮡc, any obj) => cache_package.Delete⁔(Ꮡc, obj);
@@ -608,25 +608,25 @@ partial class cacheᴛFIFO {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Resync(this ж<FIFO> Ꮡf) => cache_package.Resync⁔(Ꮡf);
 }
 partial class cacheᴛFakeCustomStore {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Add(this ref FakeCustomStore f, any obj) => cache_package.Add⁔(ref f, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Update(this ref FakeCustomStore f, any obj) => cache_package.Update⁔(ref f, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Delete(this ref FakeCustomStore f, any obj) => cache_package.Delete⁔(ref f, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<any> List(this ref FakeCustomStore f) => cache_package.List⁔(ref f);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<@string> ListKeys(this ref FakeCustomStore f) => cache_package.ListKeys⁔(ref f);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (any item, bool exists, error err) Get(this ref FakeCustomStore f, any obj) => cache_package.Get⁔(ref f, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (any item, bool exists, error err) GetByKey(this ref FakeCustomStore f, @string key) => cache_package.GetByKey⁔(ref f, key);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Replace(this ref FakeCustomStore f, slice<any> list, @string resourceVersion) => cache_package.Replace⁔(ref f, list, resourceVersion);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Resync(this ref FakeCustomStore f) => cache_package.Resync⁔(ref f);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Bookmark(this ref FakeCustomStore f, @string rv) => cache_package.Bookmark⁔(ref f, rv);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string LastStoreSyncResourceVersion(this ref FakeCustomStore f) => cache_package.LastStoreSyncResourceVersion⁔(ref f);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Add(this ref FakeCustomStore f, any obj) => cache_package.Add⁔(ref f, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Update(this ref FakeCustomStore f, any obj) => cache_package.Update⁔(ref f, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Delete(this ref FakeCustomStore f, any obj) => cache_package.Delete⁔(ref f, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static slice<any> List(this ref FakeCustomStore f) => cache_package.List⁔(ref f);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static slice<@string> ListKeys(this ref FakeCustomStore f) => cache_package.ListKeys⁔(ref f);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (any item, bool exists, error err) Get(this ref FakeCustomStore f, any obj) => cache_package.Get⁔(ref f, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (any item, bool exists, error err) GetByKey(this ref FakeCustomStore f, @string key) => cache_package.GetByKey⁔(ref f, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Replace(this ref FakeCustomStore f, slice<any> list, @string resourceVersion) => cache_package.Replace⁔(ref f, list, resourceVersion);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Resync(this ref FakeCustomStore f) => cache_package.Resync⁔(ref f);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Bookmark(this ref FakeCustomStore f, @string rv) => cache_package.Bookmark⁔(ref f, rv);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string LastStoreSyncResourceVersion(this ref FakeCustomStore f) => cache_package.LastStoreSyncResourceVersion⁔(ref f);
 }
 partial class cacheᴛFakeExpirationPolicy {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsExpired(this ref FakeExpirationPolicy p, ж<TimestampedEntry> Ꮡobj) => cache_package.IsExpired⁔(ref p, Ꮡobj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool IsExpired(this ref FakeExpirationPolicy p, ж<TimestampedEntry> Ꮡobj) => cache_package.IsExpired⁔(ref p, Ꮡobj);
 }
 partial class cacheᴛFilteringResourceEventHandler {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnAdd(this FilteringResourceEventHandler r, any obj, bool isInInitialList) => cache_package.OnAdd⁔(r, obj, isInInitialList);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnAdd(this FilteringResourceEventHandler r, any obj, bool isInInitialList) => cache_package.OnAdd⁔(r, obj, isInInitialList);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnUpdate(this FilteringResourceEventHandler r, any oldObj, any newObj) => cache_package.OnUpdate⁔(r, oldObj, newObj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnDelete(this FilteringResourceEventHandler r, any obj) => cache_package.OnDelete⁔(r, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnDelete(this FilteringResourceEventHandler r, any obj) => cache_package.OnDelete⁔(r, obj);
 }
 partial class cacheᴛHeap {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Close(this ж<Heap> Ꮡh) => cache_package.Close⁔(Ꮡh);
@@ -639,7 +639,7 @@ partial class cacheᴛHeap {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (any, error) Pop(this ж<Heap> Ꮡh) => cache_package.Pop⁔(Ꮡh);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<any> List(this ж<Heap> Ꮡh) => cache_package.List⁔(Ꮡh);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<@string> ListKeys(this ж<Heap> Ꮡh) => cache_package.ListKeys⁔(Ꮡh);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (any, bool, error) Get(this ж<Heap> Ꮡh, any obj) => cache_package.Get⁔(Ꮡh, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (any, bool, error) Get(this ж<Heap> Ꮡh, any obj) => cache_package.Get⁔(Ꮡh, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (any, bool, error) GetByKey(this ж<Heap> Ꮡh, @string key) => cache_package.GetByKey⁔(Ꮡh, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsClosed(this ж<Heap> Ꮡh) => cache_package.IsClosed⁔(Ꮡh);
 }
@@ -658,10 +658,10 @@ partial class cacheᴛKeyError {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Unwrap(this KeyError k) => cache_package.Unwrap⁔(k);
 }
 partial class cacheᴛListWatch {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (global::go.k8s.io.apimachinery.pkg.runtime_package.Object, error) List(this ref ListWatch lw, metav1.ListOptions options) => cache_package.List⁔(ref lw, options);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (global::go.k8s.io.apimachinery.pkg.runtime_package.Object, error) ListWithContext(this ref ListWatch lw, context.Context ctx, metav1.ListOptions options) => cache_package.ListWithContext⁔(ref lw, ctx, options);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (watch.Interface, error) Watch(this ref ListWatch lw, metav1.ListOptions options) => cache_package.Watch⁔(ref lw, options);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (watch.Interface, error) WatchWithContext(this ref ListWatch lw, context.Context ctx, metav1.ListOptions options) => cache_package.WatchWithContext⁔(ref lw, ctx, options);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (global::go.k8s.io.apimachinery.pkg.runtime_package.Object, error) List(this ref ListWatch lw, metav1.ListOptions options) => cache_package.List⁔(ref lw, options);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (global::go.k8s.io.apimachinery.pkg.runtime_package.Object, error) ListWithContext(this ref ListWatch lw, context.Context ctx, metav1.ListOptions options) => cache_package.ListWithContext⁔(ref lw, ctx, options);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (watch.Interface, error) Watch(this ref ListWatch lw, metav1.ListOptions options) => cache_package.Watch⁔(ref lw, options);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (watch.Interface, error) WatchWithContext(this ref ListWatch lw, context.Context ctx, metav1.ListOptions options) => cache_package.WatchWithContext⁔(ref lw, ctx, options);
 }
 partial class cacheᴛObjectName {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (@string @namespace, @string name) Parts(this ObjectName objName) => cache_package.Parts⁔(objName);
@@ -670,16 +670,16 @@ partial class cacheᴛObjectName {
 }
 partial class cacheᴛRealFIFO {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Close(this ж<RealFIFO> Ꮡf) => cache_package.Close⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (@string, error) keyOf(this ref RealFIFO f, any obj) => cache_package.keyOf⁔(ref f, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (@string, error) keyOf(this ref RealFIFO f, any obj) => cache_package.keyOf⁔(ref f, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool HasSynced(this ж<RealFIFO> Ꮡf) => cache_package.HasSynced⁔(Ꮡf);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static DoneChecker HasSyncedChecker(this ж<RealFIFO> Ꮡf) => cache_package.HasSyncedChecker⁔(Ꮡf);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Name(this ref RealFIFO f) => cache_package.Name⁔(ref f);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static /*<-*/channel<EmptyStruct> Done(this ref RealFIFO f) => cache_package.Done⁔(ref f);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool hasSynced_locked(this ref RealFIFO f) => cache_package.hasSynced_locked⁔(ref f);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void checkSynced_locked(this ref RealFIFO f) => cache_package.checkSynced_locked⁔(ref f);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error addToItems_locked(this ж<RealFIFO> Ꮡf, DeltaType deltaActionType, bool skipTransform, any obj) => cache_package.addToItems_locked⁔(Ꮡf, deltaActionType, skipTransform, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error addToItems_locked(this ж<RealFIFO> Ꮡf, DeltaType deltaActionType, bool skipTransform, any obj) => cache_package.addToItems_locked⁔(Ꮡf, deltaActionType, skipTransform, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error addReplaceToItemsLocked(this ж<RealFIFO> Ꮡf, slice<any> objs, @string resourceVersion) => cache_package.addReplaceToItemsLocked⁔(Ꮡf, objs, resourceVersion);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error addResyncToItemsLocked(this ж<RealFIFO> Ꮡf) => cache_package.addResyncToItemsLocked⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error addResyncToItemsLocked(this ж<RealFIFO> Ꮡf) => cache_package.addResyncToItemsLocked⁔(Ꮡf);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Add(this ж<RealFIFO> Ꮡf, any obj) => cache_package.Add⁔(Ꮡf, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Update(this ж<RealFIFO> Ꮡf, any obj) => cache_package.Update⁔(Ꮡf, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Delete(this ж<RealFIFO> Ꮡf, any obj) => cache_package.Delete⁔(Ꮡf, obj);
@@ -703,7 +703,7 @@ partial class cacheᴛReflector {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void startResync(this ж<Reflector> Ꮡr, context.Context ctx, channel<error> resyncerrc) => cache_package.startResync⁔(Ꮡr, ctx, resyncerrc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error watchWithResync(this ж<Reflector> Ꮡr, context.Context ctx, watch.Interface w) => cache_package.watchWithResync⁔(Ꮡr, ctx, w);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error watch(this ж<Reflector> Ꮡr, context.Context ctx, watch.Interface w, channel<error> resyncerrc) => cache_package.watch⁔(Ꮡr, ctx, w, resyncerrc);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error list(this ж<Reflector> Ꮡr, context.Context ctx) => cache_package.list⁔(Ꮡr, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error list(this ж<Reflector> Ꮡr, context.Context ctx) => cache_package.list⁔(Ꮡr, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (watch.Interface, error) watchList(this ж<Reflector> Ꮡr, context.Context ctx) => cache_package.watchList⁔(Ꮡr, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error syncWith(this ref Reflector r, slice<global::go.k8s.io.apimachinery.pkg.runtime_package.Object> items, @string resourceVersion) => cache_package.syncWith⁔(ref r, items, resourceVersion);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string LastSyncResourceVersion(this ж<Reflector> Ꮡr) => cache_package.LastSyncResourceVersion⁔(Ꮡr);
@@ -713,38 +713,38 @@ partial class cacheᴛReflector {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void setIsLastSyncResourceVersionUnavailable(this ж<Reflector> Ꮡr, bool isUnavailable) => cache_package.setIsLastSyncResourceVersionUnavailable⁔(Ꮡr, isUnavailable);
 }
 partial class cacheᴛResourceEventHandlerDetailedFuncs {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnAdd(this ResourceEventHandlerDetailedFuncs r, any obj, bool isInInitialList) => cache_package.OnAdd⁔(r, obj, isInInitialList);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnUpdate(this ResourceEventHandlerDetailedFuncs r, any oldObj, any newObj) => cache_package.OnUpdate⁔(r, oldObj, newObj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnDelete(this ResourceEventHandlerDetailedFuncs r, any obj) => cache_package.OnDelete⁔(r, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnAdd(this ResourceEventHandlerDetailedFuncs r, any obj, bool isInInitialList) => cache_package.OnAdd⁔(r, obj, isInInitialList);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnUpdate(this ResourceEventHandlerDetailedFuncs r, any oldObj, any newObj) => cache_package.OnUpdate⁔(r, oldObj, newObj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnDelete(this ResourceEventHandlerDetailedFuncs r, any obj) => cache_package.OnDelete⁔(r, obj);
 }
 partial class cacheᴛResourceEventHandlerFuncs {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnAdd(this ResourceEventHandlerFuncs r, any obj, bool isInInitialList) => cache_package.OnAdd⁔(r, obj, isInInitialList);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnUpdate(this ResourceEventHandlerFuncs r, any oldObj, any newObj) => cache_package.OnUpdate⁔(r, oldObj, newObj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnDelete(this ResourceEventHandlerFuncs r, any obj) => cache_package.OnDelete⁔(r, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnAdd(this ResourceEventHandlerFuncs r, any obj, bool isInInitialList) => cache_package.OnAdd⁔(r, obj, isInInitialList);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnUpdate(this ResourceEventHandlerFuncs r, any oldObj, any newObj) => cache_package.OnUpdate⁔(r, oldObj, newObj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnDelete(this ResourceEventHandlerFuncs r, any obj) => cache_package.OnDelete⁔(r, obj);
 }
 partial class cacheᴛSyncResult {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error AsError(this SyncResult c) => cache_package.AsError⁔(c);
 }
 partial class cacheᴛTTLPolicy {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsExpired(this ref TTLPolicy p, ж<TimestampedEntry> Ꮡobj) => cache_package.IsExpired⁔(ref p, Ꮡobj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool IsExpired(this ref TTLPolicy p, ж<TimestampedEntry> Ꮡobj) => cache_package.IsExpired⁔(ref p, Ꮡobj);
 }
 partial class cacheᴛTransactionError {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this ref TransactionError t) => cache_package.Error⁔(ref t);
 }
 partial class cacheᴛTypedFilteringResourceEventHandler {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnAdd<T, TΔObject>(this TypedFilteringResourceEventHandler<T, TΔObject> r, T obj, bool isInInitialList) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnAdd⁔<T, TΔObject>(r, obj, isInInitialList);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnAdd<T, TΔObject>(this TypedFilteringResourceEventHandler<T, TΔObject> r, T obj, bool isInInitialList) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnAdd⁔<T, TΔObject>(r, obj, isInInitialList);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnUpdate<T, TΔObject>(this TypedFilteringResourceEventHandler<T, TΔObject> r, T oldObj, T newObj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnUpdate⁔<T, TΔObject>(r, oldObj, newObj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnDelete<T, TΔObject>(this TypedFilteringResourceEventHandler<T, TΔObject> r, DeletedObject<T, TΔObject> obj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnDelete⁔<T, TΔObject>(r, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnDelete<T, TΔObject>(this TypedFilteringResourceEventHandler<T, TΔObject> r, DeletedObject<T, TΔObject> obj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnDelete⁔<T, TΔObject>(r, obj);
 }
 partial class cacheᴛTypedResourceEventHandlerDetailedFuncs {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnAdd<T, TΔObject>(this TypedResourceEventHandlerDetailedFuncs<T, TΔObject> r, T obj, bool isInInitialList) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnAdd⁔<T, TΔObject>(r, obj, isInInitialList);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnUpdate<T, TΔObject>(this TypedResourceEventHandlerDetailedFuncs<T, TΔObject> r, T oldObj, T newObj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnUpdate⁔<T, TΔObject>(r, oldObj, newObj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnDelete<T, TΔObject>(this TypedResourceEventHandlerDetailedFuncs<T, TΔObject> r, DeletedObject<T, TΔObject> obj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnDelete⁔<T, TΔObject>(r, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnAdd<T, TΔObject>(this TypedResourceEventHandlerDetailedFuncs<T, TΔObject> r, T obj, bool isInInitialList) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnAdd⁔<T, TΔObject>(r, obj, isInInitialList);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnUpdate<T, TΔObject>(this TypedResourceEventHandlerDetailedFuncs<T, TΔObject> r, T oldObj, T newObj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnUpdate⁔<T, TΔObject>(r, oldObj, newObj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnDelete<T, TΔObject>(this TypedResourceEventHandlerDetailedFuncs<T, TΔObject> r, DeletedObject<T, TΔObject> obj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnDelete⁔<T, TΔObject>(r, obj);
 }
 partial class cacheᴛTypedResourceEventHandlerFuncs {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnAdd<T, TΔObject>(this TypedResourceEventHandlerFuncs<T, TΔObject> r, T obj, bool isInInitialList) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnAdd⁔<T, TΔObject>(r, obj, isInInitialList);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnUpdate<T, TΔObject>(this TypedResourceEventHandlerFuncs<T, TΔObject> r, T oldObj, T newObj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnUpdate⁔<T, TΔObject>(r, oldObj, newObj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void OnDelete<T, TΔObject>(this TypedResourceEventHandlerFuncs<T, TΔObject> r, DeletedObject<T, TΔObject> obj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnDelete⁔<T, TΔObject>(r, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnAdd<T, TΔObject>(this TypedResourceEventHandlerFuncs<T, TΔObject> r, T obj, bool isInInitialList) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnAdd⁔<T, TΔObject>(r, obj, isInInitialList);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnUpdate<T, TΔObject>(this TypedResourceEventHandlerFuncs<T, TΔObject> r, T oldObj, T newObj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnUpdate⁔<T, TΔObject>(r, oldObj, newObj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void OnDelete<T, TΔObject>(this TypedResourceEventHandlerFuncs<T, TΔObject> r, DeletedObject<T, TΔObject> obj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnDelete⁔<T, TΔObject>(r, obj);
 }
 partial class cacheᴛUndeltaStore {
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Bookmark(this UndeltaStore recvᴛ, @string rv) => cache_package.Bookmark⁔(recvᴛ, rv);
@@ -754,39 +754,39 @@ partial class cacheᴛUndeltaStore {
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<any> List(this UndeltaStore recvᴛ) => cache_package.List⁔(recvᴛ);
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<@string> ListKeys(this UndeltaStore recvᴛ) => cache_package.ListKeys⁔(recvᴛ);
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Resync(this UndeltaStore recvᴛ) => cache_package.Resync⁔(recvᴛ);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Add(this ref UndeltaStore u, any obj) => cache_package.Add⁔(ref u, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Update(this ref UndeltaStore u, any obj) => cache_package.Update⁔(ref u, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Delete(this ref UndeltaStore u, any obj) => cache_package.Delete⁔(ref u, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Replace(this ref UndeltaStore u, slice<any> list, @string resourceVersion) => cache_package.Replace⁔(ref u, list, resourceVersion);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Add(this ref UndeltaStore u, any obj) => cache_package.Add⁔(ref u, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Update(this ref UndeltaStore u, any obj) => cache_package.Update⁔(ref u, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Delete(this ref UndeltaStore u, any obj) => cache_package.Delete⁔(ref u, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Replace(this ref UndeltaStore u, slice<any> list, @string resourceVersion) => cache_package.Replace⁔(ref u, list, resourceVersion);
 }
 partial class cacheᴛVeryShortWatchError {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Error(this ref VeryShortWatchError e) => cache_package.Error⁔(ref e);
 }
 partial class cacheᴛcache {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<TransactionError> Transaction(this ref cache_package.cache c, params ꓸꓸꓸTransaction txnsʗp) => cache_package.Transaction⁔(ref c, txnsʗp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Add(this ref cache_package.cache c, any obj) => cache_package.Add⁔(ref c, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Update(this ref cache_package.cache c, any obj) => cache_package.Update⁔(ref c, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Delete(this ref cache_package.cache c, any obj) => cache_package.Delete⁔(ref c, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<any> List(this ref cache_package.cache c) => cache_package.List⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<@string> ListKeys(this ref cache_package.cache c) => cache_package.ListKeys⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string LastStoreSyncResourceVersion(this ref cache_package.cache c) => cache_package.LastStoreSyncResourceVersion⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Bookmark(this ref cache_package.cache c, @string rv) => cache_package.Bookmark⁔(ref c, rv);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Indexers GetIndexers(this ref cache_package.cache c) => cache_package.GetIndexers⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<any>, error) Index(this ref cache_package.cache c, @string indexName, any obj) => cache_package.Index⁔(ref c, indexName, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<@string>, error) IndexKeys(this ref cache_package.cache c, @string indexName, @string indexedValue) => cache_package.IndexKeys⁔(ref c, indexName, indexedValue);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static slice<@string> ListIndexFuncValues(this ref cache_package.cache c, @string indexName) => cache_package.ListIndexFuncValues⁔(ref c, indexName);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<any>, error) ByIndex(this ref cache_package.cache c, @string indexName, @string indexedValue) => cache_package.ByIndex⁔(ref c, indexName, indexedValue);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error AddIndexers(this ref cache_package.cache c, Indexers newIndexers) => cache_package.AddIndexers⁔(ref c, newIndexers);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (any item, bool exists, error err) Get(this ref cache_package.cache c, any obj) => cache_package.Get⁔(ref c, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (any item, bool exists, error err) GetByKey(this ref cache_package.cache c, @string key) => cache_package.GetByKey⁔(ref c, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Add(this ref cache_package.cache c, any obj) => cache_package.Add⁔(ref c, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Update(this ref cache_package.cache c, any obj) => cache_package.Update⁔(ref c, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Delete(this ref cache_package.cache c, any obj) => cache_package.Delete⁔(ref c, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static slice<any> List(this ref cache_package.cache c) => cache_package.List⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static slice<@string> ListKeys(this ref cache_package.cache c) => cache_package.ListKeys⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static @string LastStoreSyncResourceVersion(this ref cache_package.cache c) => cache_package.LastStoreSyncResourceVersion⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Bookmark(this ref cache_package.cache c, @string rv) => cache_package.Bookmark⁔(ref c, rv);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static Indexers GetIndexers(this ref cache_package.cache c) => cache_package.GetIndexers⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (slice<any>, error) Index(this ref cache_package.cache c, @string indexName, any obj) => cache_package.Index⁔(ref c, indexName, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (slice<@string>, error) IndexKeys(this ref cache_package.cache c, @string indexName, @string indexedValue) => cache_package.IndexKeys⁔(ref c, indexName, indexedValue);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static slice<@string> ListIndexFuncValues(this ref cache_package.cache c, @string indexName) => cache_package.ListIndexFuncValues⁔(ref c, indexName);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (slice<any>, error) ByIndex(this ref cache_package.cache c, @string indexName, @string indexedValue) => cache_package.ByIndex⁔(ref c, indexName, indexedValue);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error AddIndexers(this ref cache_package.cache c, Indexers newIndexers) => cache_package.AddIndexers⁔(ref c, newIndexers);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (any item, bool exists, error err) Get(this ref cache_package.cache c, any obj) => cache_package.Get⁔(ref c, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (any item, bool exists, error err) GetByKey(this ref cache_package.cache c, @string key) => cache_package.GetByKey⁔(ref c, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Replace(this ref cache_package.cache c, slice<any> list, @string resourceVersion) => cache_package.Replace⁔(ref c, list, resourceVersion);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Resync(this ref cache_package.cache c) => cache_package.Resync⁔(ref c);
 }
 partial class cacheᴛcontroller {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Run(this ж<controller> Ꮡc, /*<-*/channel<EmptyStruct> stopCh) => cache_package.Run⁔(Ꮡc, stopCh);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void RunWithContext(this ж<controller> Ꮡc, context.Context ctx) => cache_package.RunWithContext⁔(Ꮡc, ctx);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool HasSynced(this ref controller c) => cache_package.HasSynced⁔(ref c);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static DoneChecker HasSyncedChecker(this ref controller c) => cache_package.HasSyncedChecker⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void RunWithContext(this ж<controller> Ꮡc, context.Context ctx) => cache_package.RunWithContext⁔(Ꮡc, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool HasSynced(this ref controller c) => cache_package.HasSynced⁔(ref c);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static DoneChecker HasSyncedChecker(this ref controller c) => cache_package.HasSyncedChecker⁔(ref c);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string LastSyncResourceVersion(this ж<controller> Ꮡc) => cache_package.LastSyncResourceVersion⁔(Ꮡc);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void processLoop(this ref controller c, context.Context ctx) => cache_package.processLoop⁔(ref c, ctx);
 }
@@ -800,14 +800,14 @@ partial class cacheᴛdummyController {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Run(this ref dummyController v, /*<-*/channel<EmptyStruct> stopCh) => cache_package.Run⁔(ref v, stopCh);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool HasSynced(this ref dummyController v) => cache_package.HasSynced⁔(ref v);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static DoneChecker HasSyncedChecker(this ref dummyController v) => cache_package.HasSyncedChecker⁔(ref v);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string LastSyncResourceVersion(this ref dummyController v) => cache_package.LastSyncResourceVersion⁔(ref v);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static @string LastSyncResourceVersion(this ref dummyController v) => cache_package.LastSyncResourceVersion⁔(ref v);
 }
 partial class cacheᴛdummyMutationDetector {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Run(this dummyMutationDetector _, /*<-*/channel<EmptyStruct> stopCh) => cache_package.Run⁔(_, stopCh);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void AddObject(this dummyMutationDetector _, any obj) => cache_package.AddObject⁔(_, obj);
 }
 partial class cacheᴛetcdObjectVersioner {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (uint64, error) ObjectResourceVersion(this etcdObjectVersioner a, global::go.k8s.io.apimachinery.pkg.runtime_package.Object obj) => cache_package.ObjectResourceVersion⁔(a, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (uint64, error) ObjectResourceVersion(this etcdObjectVersioner a, global::go.k8s.io.apimachinery.pkg.runtime_package.Object obj) => cache_package.ObjectResourceVersion⁔(a, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint CompareResourceVersion(this etcdObjectVersioner a, global::go.k8s.io.apimachinery.pkg.runtime_package.Object lhs, global::go.k8s.io.apimachinery.pkg.runtime_package.Object rhs) => cache_package.CompareResourceVersion⁔(a, lhs, rhs);
 }
 partial class cacheᴛfakeThreadSafeMap {
@@ -827,19 +827,19 @@ partial class cacheᴛfakeThreadSafeMap {
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Replace(this fakeThreadSafeMap recvᴛ, map<@string, any> arg1ᴛ, @string arg2ᴛ) => cache_package.Replace⁔(recvᴛ, arg1ᴛ, arg2ᴛ);
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Resync(this fakeThreadSafeMap recvᴛ) => cache_package.Resync⁔(recvᴛ);
     [global::go.GoPromoted(Depth = 1)] [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Update(this fakeThreadSafeMap recvᴛ, @string key, any obj) => cache_package.Update⁔(recvᴛ, key, obj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Delete(this ref fakeThreadSafeMap c, @string key) => cache_package.Delete⁔(ref c, key);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void Delete(this ref fakeThreadSafeMap c, @string key) => cache_package.Delete⁔(ref c, key);
 }
 partial class cacheᴛgenericLister {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<global::go.k8s.io.apimachinery.pkg.runtime_package.Object> ret, error err) List(this ref genericLister s, labels.Selector selector) => cache_package.List⁔(ref s, selector);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static GenericNamespaceLister ByNamespace(this ref genericLister s, @string @namespace) => cache_package.ByNamespace⁔(ref s, @namespace);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (global::go.k8s.io.apimachinery.pkg.runtime_package.Object, error) Get(this ref genericLister s, @string name) => cache_package.Get⁔(ref s, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (global::go.k8s.io.apimachinery.pkg.runtime_package.Object, error) Get(this ref genericLister s, @string name) => cache_package.Get⁔(ref s, name);
 }
 partial class cacheᴛgenericNamespaceLister {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<global::go.k8s.io.apimachinery.pkg.runtime_package.Object> ret, error err) List(this ref genericNamespaceLister s, labels.Selector selector) => cache_package.List⁔(ref s, selector);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (global::go.k8s.io.apimachinery.pkg.runtime_package.Object, error) Get(this ref genericNamespaceLister s, @string name) => cache_package.Get⁔(ref s, name);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (global::go.k8s.io.apimachinery.pkg.runtime_package.Object, error) Get(this ref genericNamespaceLister s, @string name) => cache_package.Get⁔(ref s, name);
 }
 partial class cacheᴛheapData {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Less(this ref heapData h, nint i, nint j) => cache_package.Less⁔(ref h, i, j);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool Less(this ref heapData h, nint i, nint j) => cache_package.Less⁔(ref h, i, j);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint Len(this ref heapData h) => cache_package.Len⁔(ref h);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Swap(this ref heapData h, nint i, nint j) => cache_package.Swap⁔(ref h, i, j);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Push(this ref heapData h, any kv) => cache_package.Push⁔(ref h, kv);
@@ -848,18 +848,18 @@ partial class cacheᴛheapData {
 partial class cacheᴛinitialEventsEndBookmarkTicker {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void observeLastEventTimeStamp(this ref initialEventsEndBookmarkTicker t, time.Time lastEventObserveTime) => cache_package.observeLastEventTimeStamp⁔(ref t, lastEventObserveTime);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void warnIfExpired(this ref initialEventsEndBookmarkTicker t) => cache_package.warnIfExpired⁔(ref t);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error produceWarningIfExpired(this ref initialEventsEndBookmarkTicker t) => cache_package.produceWarningIfExpired⁔(ref t);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error produceWarningIfExpired(this ref initialEventsEndBookmarkTicker t) => cache_package.produceWarningIfExpired⁔(ref t);
 }
 partial class cacheᴛlistWatcherWithWatchListSemanticsWrapper {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsWatchListSemanticsUnSupported(this ref listWatcherWithWatchListSemanticsWrapper lw) => cache_package.IsWatchListSemanticsUnSupported⁔(ref lw);
 }
 partial class cacheᴛlisterWrapper {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (global::go.k8s.io.apimachinery.pkg.runtime_package.Object, error) ListWithContext(this listerWrapper l, context.Context ctx, metav1.ListOptions options) => cache_package.ListWithContext⁔(l, ctx, options);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (global::go.k8s.io.apimachinery.pkg.runtime_package.Object, error) ListWithContext(this listerWrapper l, context.Context ctx, metav1.ListOptions options) => cache_package.ListWithContext⁔(l, ctx, options);
 }
 partial class cacheᴛmutationCache {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (any, bool, error) GetByKey(this ж<mutationCache> Ꮡc, @string key) => cache_package.GetByKey⁔(Ꮡc, key);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (slice<any>, error) ByIndex(this ж<mutationCache> Ꮡc, @string name, @string indexKey) => cache_package.ByIndex⁔(Ꮡc, name, indexKey);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static global::go.k8s.io.apimachinery.pkg.runtime_package.Object newerObject(this ref mutationCache c, @string key, global::go.k8s.io.apimachinery.pkg.runtime_package.Object backing) => cache_package.newerObject⁔(ref c, key, backing);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static global::go.k8s.io.apimachinery.pkg.runtime_package.Object newerObject(this ref mutationCache c, @string key, global::go.k8s.io.apimachinery.pkg.runtime_package.Object backing) => cache_package.newerObject⁔(ref c, key, backing);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Mutation(this ж<mutationCache> Ꮡc, any obj) => cache_package.Mutation⁔(Ꮡc, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void OnAddOrUpdate(this ж<mutationCache> Ꮡc, global::go.k8s.io.apimachinery.pkg.runtime_package.Object obj) => cache_package.OnAddOrUpdate⁔(Ꮡc, obj);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void OnDelete(this ж<mutationCache> Ꮡc, global::go.k8s.io.apimachinery.pkg.runtime_package.Object obj) => cache_package.OnDelete⁔(Ꮡc, obj);
@@ -891,7 +891,7 @@ partial class cacheᴛnoopTicker {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Stop(this ref noopTicker t) => cache_package.Stop⁔(ref t);
 }
 partial class cacheᴛprocessorListener {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool HasSynced(this ref processorListener p) => cache_package.HasSynced⁔(ref p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool HasSynced(this ref processorListener p) => cache_package.HasSynced⁔(ref p);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static DoneChecker HasSyncedChecker(this ref processorListener p) => cache_package.HasSyncedChecker⁔(ref p);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static /*<-*/channel<EmptyStruct> ShutdownChan(this ref processorListener p) => cache_package.ShutdownChan⁔(ref p);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void add(this ref processorListener p, any notification) => cache_package.add⁔(ref p, notification);
@@ -904,8 +904,8 @@ partial class cacheᴛprocessorListener {
 }
 partial class cacheᴛretryWithDeadlineImpl {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void reset(this ref retryWithDeadlineImpl r) => cache_package.reset⁔(ref r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void After(this ref retryWithDeadlineImpl r, error err) => cache_package.After⁔(ref r, err);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool ShouldRetry(this ref retryWithDeadlineImpl r) => cache_package.ShouldRetry⁔(ref r);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void After(this ref retryWithDeadlineImpl r, error err) => cache_package.After⁔(ref r, err);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool ShouldRetry(this ref retryWithDeadlineImpl r) => cache_package.ShouldRetry⁔(ref r);
 }
 partial class cacheᴛsharedIndexInformer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error SetWatchErrorHandler(this ж<sharedIndexInformer> Ꮡs, WatchErrorHandler handler) => cache_package.SetWatchErrorHandler⁔(Ꮡs, handler);
@@ -926,8 +926,8 @@ partial class cacheᴛsharedIndexInformer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ResourceEventHandlerRegistration, error) AddEventHandlerWithOptions(this ж<sharedIndexInformer> Ꮡs, ResourceEventHandler handler, HandlerOptions options) => cache_package.AddEventHandlerWithOptions⁔(Ꮡs, handler, options);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error handleDeltas(this ж<sharedIndexInformer> Ꮡs, logr.Logger logger, any obj, bool isInInitialList) => cache_package.handleDeltas⁔(Ꮡs, logger, obj, isInInitialList);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error handleBatchDeltas(this ж<sharedIndexInformer> Ꮡs, logr.Logger logger, slice<Delta> deltas, bool isInInitialList) => cache_package.handleBatchDeltas⁔(Ꮡs, logger, deltas, isInInitialList);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void OnAdd(this ref sharedIndexInformer s, any obj, bool isInInitialList) => cache_package.OnAdd⁔(ref s, obj, isInInitialList);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void OnUpdate(this ref sharedIndexInformer s, any old, any @new) => cache_package.OnUpdate⁔(ref s, old, @new);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void OnAdd(this ref sharedIndexInformer s, any obj, bool isInInitialList) => cache_package.OnAdd⁔(ref s, obj, isInInitialList);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void OnUpdate(this ref sharedIndexInformer s, any old, any @new) => cache_package.OnUpdate⁔(ref s, old, @new);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void OnDelete(this ref sharedIndexInformer s, any old) => cache_package.OnDelete⁔(ref s, old);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsStopped(this ж<sharedIndexInformer> Ꮡs) => cache_package.IsStopped⁔(Ꮡs);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error RemoveEventHandler(this ж<sharedIndexInformer> Ꮡs, ResourceEventHandlerRegistration handle) => cache_package.RemoveEventHandler⁔(Ꮡs, handle);
@@ -1019,9 +1019,9 @@ partial class cacheᴛtypedIndexer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error AddTypedIndexers<T>(this typedIndexer<T> i, TypedIndexers<T> newIndexers) => cache_package.AddTypedIndexers⁔<T>(i, newIndexers);
 }
 partial class cacheᴛtypedResourceEventHandler {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void OnAdd<T, TΔObject>(this ref typedResourceEventHandler<T, TΔObject> h, any obj, bool isInitialList) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnAdd⁔<T, TΔObject>(ref h, obj, isInitialList);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void OnUpdate<T, TΔObject>(this ref typedResourceEventHandler<T, TΔObject> h, any oldObj, any newObj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnUpdate⁔<T, TΔObject>(ref h, oldObj, newObj);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void OnDelete<T, TΔObject>(this ref typedResourceEventHandler<T, TΔObject> h, any obj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnDelete⁔<T, TΔObject>(ref h, obj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void OnAdd<T, TΔObject>(this ref typedResourceEventHandler<T, TΔObject> h, any obj, bool isInitialList) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnAdd⁔<T, TΔObject>(ref h, obj, isInitialList);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void OnUpdate<T, TΔObject>(this ref typedResourceEventHandler<T, TΔObject> h, any oldObj, any newObj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnUpdate⁔<T, TΔObject>(ref h, oldObj, newObj);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void OnDelete<T, TΔObject>(this ref typedResourceEventHandler<T, TΔObject> h, any obj) where TΔObject : struct, ObjectΔshape<T> => cache_package.OnDelete⁔<T, TΔObject>(ref h, obj);
 }
 partial class cacheᴛtypedSharedIndexInformer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ResourceEventHandlerRegistration, error) AddTypedEventHandler<T, TΔObject>(this typedSharedIndexInformer<T, TΔObject> s, TypedResourceEventHandler<T, TΔObject> handler, params ꓸꓸꓸHandlerOptions optionsʗp) where TΔObject : struct, ObjectΔshape<T> => cache_package.AddTypedEventHandler⁔<T, TΔObject>(s, handler, optionsʗp);
@@ -1029,6 +1029,6 @@ partial class cacheᴛtypedSharedIndexInformer {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static TypedIndexer<T> GetTypedIndexer<T, TΔObject>(this typedSharedIndexInformer<T, TΔObject> s) where TΔObject : struct, ObjectΔshape<T> => cache_package.GetTypedIndexer⁔<T, TΔObject>(s);
 }
 partial class cacheᴛwatcherWrapper {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (watch.Interface, error) WatchWithContext(this watcherWrapper l, context.Context ctx, metav1.ListOptions options) => cache_package.WatchWithContext⁔(l, ctx, options);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (watch.Interface, error) WatchWithContext(this watcherWrapper l, context.Context ctx, metav1.ListOptions options) => cache_package.WatchWithContext⁔(l, ctx, options);
 }
 // </MethodForwarders>

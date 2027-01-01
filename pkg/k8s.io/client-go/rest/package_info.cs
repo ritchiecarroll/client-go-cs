@@ -125,7 +125,7 @@ using System.Runtime.CompilerServices;
 [assembly: GoPositionMap("k8s.io/client-go@v0.37.0/rest/config.go", "config.cs", "ADxoABzoAYL8gpSC6oKUgqqCqoKClISClIKUgpSClAAVZIK8gqqCAAoYgpSClAAJPKKClIKqgoKmgoKmAAISopSClIKmgoKmgoKCgpSCgpSCuIKClP6CggACEKKClJS03KKCqoKCpoKCpqqigqaCgqaCgoKClIKClIK4goKU/oKCqqKClKiCgpSClKqCgpSCqoSClKiCuoIABxiCmJKCpoKCppSElKYAByCigoKUrKKCgoKmgoKmgqqCgpSCgoKUlKaigoKopAAXMqIAKFKCpAACEoKGpg==", "", "", "256=NewClientNegotiator/1/1/4;338=NewClientNegotiator/1/1/4;391=adjustCommand/1/1/1,Get/1/2/2,adjustVersion/1/1/2,Get/2/2/5,adjustCommit/1/1/5;421=JoinHostPort/1/1/2")]
 [assembly: GoPositionMap("k8s.io/client-go@v0.37.0/rest/exec.go", "exec.cs", "ABw+ooKCpoKCgoKUgoKUgrgAChyigoKCgpSm")]
 [assembly: GoPositionMap("k8s.io/client-go@v0.37.0/rest/plugin.go", "plugin.cs", "AClmhMqUgoKCgpyCpqKCgoKClIKU")]
-[assembly: GoPositionMap("k8s.io/client-go@v0.37.0/rest/request.go", "request.cs", "AFWkAYKmuIIAG1iigoKUgqaCgpSmgoKstAANHIKoggAHEIKClKaigoKClKailLTaooKssoKUkqqygpSSqKKClIKClIKClIKuooKCpoKqooKCpoKuooKClIKqooKoooKqsoKUgoKClIKCgqaCqKKClIKClIKClIKClIKoooKUgoKUgoKUgoKogoKUrLKClJKElKqigpSCgoKWgoSCgqiUqKKClAACEKKmooKUgoKClIKClJSmooKUgqaygpSCgpSqooKUgq6igpSCAAIUooKUlIKCgpSCtIK0graClIKCgpSCgoKUgoLEpKiCqoKCgpSCloKmgoKUlIKCgrqClIKugoKCgpSCgoKmgoKCgoKCgpiCgpSCpoKCgoKEgoScgoKWmrSElsaEhMaCAAgGooKmlISClJSCgpTEhsakpoIADiAAChqigoSSgpKUgpKCgqamqqKCvKKCqoKmgoKmhoKUlIKCgoCCtpKCpoKCgqbClIKmhJSCgpSUgoKUhpQACAqigoKClIKCppSClAAFGIKCrIKCpqKCgqqCgqauooKmgqaAgraCgqaCgoKCppKClIKChKaUgqaylIKUgoKUlIIABxyCgpSCpqSkgsamgoKUpLi2goKClIIACAqCjMSCkoKClIKSkgADEKSCksaCgqaAgraCgqyAgraCgoK2iIKWgpSogoKClJKClIaCpIKklMKWgoKUpoKmgpSCAAQWooKCpoKClIKUgqSoooKCpoKSgoKCpoKUgqSosoKCgoKUAAMSgoLagoIABxCWgoKClIKCgoKUgoTIpAAKFMyCggALFgAKFoKClKS0toKmAAIQgoCCgoaUAAc0soKCpoKohIKmgoKUgoKClAAJGIKCgpSCgpSqgoKCpgAMIIKsgoSUgqiCgpSWgraqooKsooKsgoSUgpSCuIKCmJaCtqqigq6GgqqCgoKUloK2qIKopqaCgoK4goKCuKqCgoKCuKiCgpQ=", "732-736:1;776-783:1;802-818:2;936-947:1;1014-1019:1;1020-1024:2;1035-1037:1;1066-1078:2;1101-1118:3;1105-1110:3.1;1138-1140:1;1158-1164:1;1297-1299:1", "", "726=Invoke/1/1/4;798=Invoke/1/1/16;852=FromContext/1/1/1,NewDecoder/1/1/2,NewClientErrorReporter/1/1/5;930=Invoke/1/1/11;1101=Invoke/1/1/17;1232=handleWarnings/1/1/4;1250=handleWarnings/1/1/6;1262=handleWarnings/1/1/5", "1067:21", "1035:54,1036:9")]
+[assembly: GoPositionMap("k8s.io/client-go@v0.37.0/rest/request.go", "request.cs", "AFWkAYKmuIIAG1iigoKUgqaCgpSmgoKstAANHIKoggAHEIKClKaigoKClKailLTaooKssoKUkqqygpSSqKKClIKClIKClIKuooKCpoKqooKCpoKuooKClIKqooKoooKqsoKUgoKClIKCgqaCqKKClIKClIKClIKClIKoooKUgoKUgoKUgoKogoKUrLKClJKElKqigpSCgoKWgoSCgqiUqKKClAACEKKmooKUgoKClIKClJSmooKUgqaygpSCgpSqooKUgq6igpSCAAIUooKUlIKCgpSCtIK0graClIKCgpSCgoKUgoLEpKiCqoKCgpSCloKmgoKUlIKCgrqClIKugoKCgpSCgoKmgoKCgoKCgpiCgpSCpoKCgoKEgoScgoKWmrSElsaEhMaCAAgGooKmlISClJSCgpTEhsakpoIADiAAChqigoSSgpKUgpKCgqamqqKCvKKCqoKmgoKmhoKUlIKCgoCCtpKCpoKCgqbClIKmhJSCgpSUgoKUhpQACAqigoKClIKCppSClAAFGIKCrIKCpqKCgqqCgqauooKmgqaAgraCgqaCgoKCppKClIKChKaUgqaylIKUgoKUlIIABxyCgpSCpqSkgsamgoKUpLi2goKClIIACAqCjMSCkoKClIKSkgADEKSCksaCgqaAgraCgqyAgraCgoKmiIKWgpSogoKClJKClIaCpIKklMKWgoKUpoKmgpSCAAQWooKCpoKClIKUgqSoooKCpoKSgoKCpoKUgqSosoKCgoKUAAMSgoLagoIABxCWgoKClIKCgoKUgoTIpAAKFMyCggALFgAKFoKClKS0toKmAAIQgoCCgoaUAAc0soKCpoKohIKmgoKUgoKClAAJGIKCgpSCgpSqgoKCpgAMIIKsgoSUgqiCgpSWgraqooKsooKsgoSUgpSCuIKCmJaCtqqigq6GgqqCgoKUloK2qIKopqaCgoK4goKCuKqCgoKCuKiCgpQ=", "732-736:1;776-783:1;802-818:2;936-947:1;1014-1019:1;1020-1024:2;1035-1037:1;1066-1078:2;1101-1118:3;1105-1110:3.1;1138-1140:1;1158-1164:1;1297-1299:1", "", "726=Invoke/1/1/4;798=Invoke/1/1/16;852=FromContext/1/1/1,NewDecoder/1/1/2,NewClientErrorReporter/1/1/5;930=Invoke/1/1/11;1100=Invoke/1/1/17;1231=handleWarnings/1/1/4;1249=handleWarnings/1/1/6;1261=handleWarnings/1/1/5", "1066:21", "1035:54,1036:9")]
 [assembly: GoPositionMap("k8s.io/client-go@v0.37.0/rest/transport.go", "transport.cs", "ACNCooKClIKCyqaqgoKClKyCgoKUroKCgpSoooIAHDqCpoKmgoKCgoKCpoKClICCtoKCgpSUroI=")]
 [assembly: GoPositionMap("k8s.io/client-go@v0.37.0/rest/url_utils.go", "url_utils.cs", "ABs8goKUgoKCgoKUgoKUggADGpSqgpaClqaqpoKCgoKCpoKU")]
 [assembly: GoPositionMap("k8s.io/client-go@v0.37.0/rest/urlbackoff.go", "urlbackoff.cs", "ACREAA4kggAIGqiogqaCpoKmgoKUgpIACAiYgqqogoKUqILYhIKigoKouoK6gqaCpqKClIKCAAgI3oKUgqaCpoI=", "", "", "", "86:17")]
@@ -166,7 +166,7 @@ public static partial class rest_package
     internal partial struct clientNegotiatorWithCBORSequenceStreamDecoder {}
     [GoBoxViews] [GoLocalName("dnsMetric")] internal partial struct newDNSMetricsTrace_dnsMetric {}
     internal partial struct noopPersister {}
-    [GoBoxViews] internal partial struct requestClientContentConfigProvider {}
+    internal partial struct requestClientContentConfigProvider {}
     internal partial struct sanitizedAuthConfigPersister {}
     internal partial struct sanitizedConfig {}
     internal partial struct sanitizedObject {}
@@ -310,7 +310,7 @@ partial class restᴛConfig {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Wrap(this ref Config c, transport.WrapperFunc fn) => rest_package.Wrap⁔(ref c, fn);
 }
 partial class restᴛIsRetryableErrorFunc {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsErrorRetryable(this IsRetryableErrorFunc r, ж<http.Request> Ꮡrequest, error err) => rest_package.IsErrorRetryable⁔(r, Ꮡrequest, err);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool IsErrorRetryable(this IsRetryableErrorFunc r, ж<http.Request> Ꮡrequest, error err) => rest_package.IsErrorRetryable⁔(r, Ꮡrequest, err);
 }
 partial class restᴛNoBackoff {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void UpdateBackoff(this ref NoBackoff n, ж<url.URL> ᏑactualURL, error err, nint responseCode) => rest_package.UpdateBackoff⁔(ref n, ᏑactualURL, err, responseCode);
@@ -364,17 +364,17 @@ partial class restᴛRequest {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Error(this ref Request r) => rest_package.Error⁔(ref r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<url.URL> URL(this ref Request r) => rest_package.URL⁔(ref r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static url.URL finalURLTemplate(this Request r) => rest_package.finalURLTemplate⁔(r);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error tryThrottleWithInfo(this ж<Request> Ꮡr, context.Context ctx, @string retryInfo) => rest_package.tryThrottleWithInfo⁔(Ꮡr, ctx, retryInfo);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error tryThrottle(this ж<Request> Ꮡr, context.Context ctx) => rest_package.tryThrottle⁔(Ꮡr, ctx);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (watch.Interface, error) Watch(this ж<Request> Ꮡr, context.Context ctx) => rest_package.Watch⁔(Ꮡr, ctx);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (watch.Interface, error) newStreamWatcher(this ref Request r, context.Context ctx, ж<http.Response> Ꮡresp) => rest_package.newStreamWatcher⁔(ref r, ctx, Ꮡresp);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (io.ReadCloser, error) Stream(this ж<Request> Ꮡr, context.Context ctx) => rest_package.Stream⁔(Ꮡr, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error tryThrottleWithInfo(this ж<Request> Ꮡr, context.Context ctx, @string retryInfo) => rest_package.tryThrottleWithInfo⁔(Ꮡr, ctx, retryInfo);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error tryThrottle(this ж<Request> Ꮡr, context.Context ctx) => rest_package.tryThrottle⁔(Ꮡr, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (watch.Interface, error) Watch(this ж<Request> Ꮡr, context.Context ctx) => rest_package.Watch⁔(Ꮡr, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (watch.Interface, error) newStreamWatcher(this ref Request r, context.Context ctx, ж<http.Response> Ꮡresp) => rest_package.newStreamWatcher⁔(ref r, ctx, Ꮡresp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (io.ReadCloser, error) Stream(this ж<Request> Ꮡr, context.Context ctx) => rest_package.Stream⁔(Ꮡr, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error requestPreflightCheck(this ref Request r) => rest_package.requestPreflightCheck⁔(ref r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ж<http.Request>, error) newHTTPRequest(this ref Request r, context.Context ctx) => rest_package.newHTTPRequest⁔(ref r, ctx);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error request(this ж<Request> Ꮡr, context.Context ctx, Action<ж<http.Request>, ж<http.Response>> fn) => rest_package.request⁔(Ꮡr, ctx, fn);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static Result Do(this ж<Request> Ꮡr, context.Context ctx) => rest_package.Do⁔(Ꮡr, ctx);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) DoRaw(this ж<Request> Ꮡr, context.Context ctx) => rest_package.DoRaw⁔(Ꮡr, ctx);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static Result transformResponse(this ref Request r, context.Context ctx, ж<http.Response> Ꮡresp, ж<http.Request> Ꮡreq) => rest_package.transformResponse⁔(ref r, ctx, Ꮡresp, Ꮡreq);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error request(this ж<Request> Ꮡr, context.Context ctx, Action<ж<http.Request>, ж<http.Response>> fn) => rest_package.request⁔(Ꮡr, ctx, fn);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static Result Do(this ж<Request> Ꮡr, context.Context ctx) => rest_package.Do⁔(Ꮡr, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (slice<byte>, error) DoRaw(this ж<Request> Ꮡr, context.Context ctx) => rest_package.DoRaw⁔(Ꮡr, ctx);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static Result transformResponse(this ref Request r, context.Context ctx, ж<http.Response> Ꮡresp, ж<http.Request> Ꮡreq) => rest_package.transformResponse⁔(ref r, ctx, Ꮡresp, Ꮡreq);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error transformUnstructuredResponseError(this ref Request r, ж<http.Response> Ꮡresp, ж<http.Request> Ꮡreq, slice<byte> body) => rest_package.transformUnstructuredResponseError⁔(ref r, Ꮡresp, Ꮡreq, body);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error newUnstructuredResponseError(this ref Request r, slice<byte> body, bool isTextResponse, nint statusCode, @string method, nint retryAfter) => rest_package.newUnstructuredResponseError⁔(ref r, body, isTextResponse, statusCode, method, retryAfter);
 }
@@ -400,11 +400,11 @@ partial class restᴛTLSClientConfig {
 partial class restᴛURLBackoff {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Disable(this ref URLBackoff b) => rest_package.Disable⁔(ref b);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string baseUrlKey(this ref URLBackoff b, ж<url.URL> Ꮡrawurl) => rest_package.baseUrlKey⁔(ref b, Ꮡrawurl);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void UpdateBackoff(this ref URLBackoff b, ж<url.URL> ᏑactualURL, error err, nint responseCode) => rest_package.UpdateBackoff⁔(ref b, ᏑactualURL, err, responseCode);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void UpdateBackoffWithContext(this ref URLBackoff b, context.Context ctx, ж<url.URL> ᏑactualURL, error err, nint responseCode) => rest_package.UpdateBackoffWithContext⁔(ref b, ctx, ᏑactualURL, err, responseCode);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void UpdateBackoff(this ref URLBackoff b, ж<url.URL> ᏑactualURL, error err, nint responseCode) => rest_package.UpdateBackoff⁔(ref b, ᏑactualURL, err, responseCode);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void UpdateBackoffWithContext(this ref URLBackoff b, context.Context ctx, ж<url.URL> ᏑactualURL, error err, nint responseCode) => rest_package.UpdateBackoffWithContext⁔(ref b, ctx, ᏑactualURL, err, responseCode);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static time.Duration CalculateBackoff(this ref URLBackoff b, ж<url.URL> ᏑactualURL) => rest_package.CalculateBackoff⁔(ref b, ᏑactualURL);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static time.Duration CalculateBackoffWithContext(this ref URLBackoff b, context.Context _, ж<url.URL> ᏑactualURL) => rest_package.CalculateBackoffWithContext⁔(ref b, _, ᏑactualURL);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Sleep(this ref URLBackoff b, time.Duration d) => rest_package.Sleep⁔(ref b, d);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Sleep(this ref URLBackoff b, time.Duration d) => rest_package.Sleep⁔(ref b, d);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void SleepWithContext(this ж<URLBackoff> Ꮡb, context.Context ctx, time.Duration d) => rest_package.SleepWithContext⁔(Ꮡb, ctx, d);
 }
 partial class restᴛWarningLogger {
@@ -417,15 +417,15 @@ partial class restᴛbackoffManagerNopContext {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void SleepWithContext(this ref backoffManagerNopContext b, context.Context ctx, time.Duration d) => rest_package.SleepWithContext⁔(ref b, ctx, d);
 }
 partial class restᴛclientNegotiatorWithCBORSequenceStreamDecoder {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Encoder, error) Encoder(this clientNegotiatorWithCBORSequenceStreamDecoder n, @string contentType, map<@string, @string> @params) => rest_package.Encoder⁔(n, contentType, @params);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Decoder, error) Decoder(this clientNegotiatorWithCBORSequenceStreamDecoder n, @string contentType, map<@string, @string> @params) => rest_package.Decoder⁔(n, contentType, @params);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Encoder, error) Encoder(this clientNegotiatorWithCBORSequenceStreamDecoder n, @string contentType, map<@string, @string> @params) => rest_package.Encoder⁔(n, contentType, @params);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (runtime.Decoder, error) Decoder(this clientNegotiatorWithCBORSequenceStreamDecoder n, @string contentType, map<@string, @string> @params) => rest_package.Decoder⁔(n, contentType, @params);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (runtime.Decoder, runtime.Serializer, runtime.Framer, error) StreamDecoder(this clientNegotiatorWithCBORSequenceStreamDecoder n, @string contentType, map<@string, @string> @params) => rest_package.StreamDecoder⁔(n, contentType, @params);
 }
 partial class restᴛnoopPersister {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Persist(this ref noopPersister n, map<@string, @string> _) => rest_package.Persist⁔(ref n, _);
 }
 partial class restᴛrequestClientContentConfigProvider {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (ClientContentConfig, bool) GetClientContentConfig(this ж<requestClientContentConfigProvider> Ꮡp) => rest_package.GetClientContentConfig⁔(Ꮡp);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (ClientContentConfig, bool) GetClientContentConfig(this ж<requestClientContentConfigProvider> Ꮡp) => rest_package.GetClientContentConfig⁔(Ꮡp);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void UnsupportedMediaType(this ж<requestClientContentConfigProvider> Ꮡp, @string requestContentType) => rest_package.UnsupportedMediaType⁔(Ꮡp, requestContentType);
 }
 partial class restᴛsanitizedAuthConfigPersister {
@@ -441,7 +441,7 @@ partial class restᴛthrottledLogger {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void info(this ж<throttledLogger> Ꮡb, logr.Logger logger, @string message, params ꓸꓸꓸany kvʗp) => rest_package.info⁔(Ꮡb, logger, message, kvʗp);
 }
 partial class restᴛwarningLoggerNopContext {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void HandleWarningHeaderWithContext(this warningLoggerNopContext w, context.Context _, nint code, @string agent, @string message) => rest_package.HandleWarningHeaderWithContext⁔(w, _, code, agent, message);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void HandleWarningHeaderWithContext(this warningLoggerNopContext w, context.Context _, nint code, @string agent, @string message) => rest_package.HandleWarningHeaderWithContext⁔(w, _, code, agent, message);
 }
 partial class restᴛwarningWriter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void HandleWarningHeader(this ж<warningWriter> Ꮡw, nint code, @string agent, @string message) => rest_package.HandleWarningHeader⁔(Ꮡw, code, agent, message);
@@ -450,12 +450,12 @@ partial class restᴛwarningWriter {
 partial class restᴛwithRetry {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void trackPreviousError(this ref withRetry r, error err) => rest_package.trackPreviousError⁔(ref r, err);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool IsNextRetry(this ж<withRetry> Ꮡr, context.Context ctx, ж<Request> ᏑrestReq, ж<http.Request> ᏑhttpReq, ж<http.Response> Ꮡresp, error err, IsRetryableErrorFunc f) => rest_package.IsNextRetry⁔(Ꮡr, ctx, ᏑrestReq, ᏑhttpReq, Ꮡresp, err, f);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Before(this ref withRetry r, context.Context ctx, ж<Request> Ꮡrequest) => rest_package.Before⁔(ref r, ctx, Ꮡrequest);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void After(this ref withRetry r, context.Context ctx, ж<Request> Ꮡrequest, ж<http.Response> Ꮡresp, error err) => rest_package.After⁔(ref r, ctx, Ꮡrequest, Ꮡresp, err);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error WrapPreviousError(this ref withRetry r, error currentErr) => rest_package.WrapPreviousError⁔(ref r, currentErr);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error Before(this ref withRetry r, context.Context ctx, ж<Request> Ꮡrequest) => rest_package.Before⁔(ref r, ctx, Ꮡrequest);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void After(this ref withRetry r, context.Context ctx, ж<Request> Ꮡrequest, ж<http.Response> Ꮡresp, error err) => rest_package.After⁔(ref r, ctx, Ꮡrequest, Ꮡresp, err);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static error WrapPreviousError(this ref withRetry r, error currentErr) => rest_package.WrapPreviousError⁔(ref r, currentErr);
 }
 partial class restᴛwrapPreviousError {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error Unwrap(this ref wrapPreviousError w) => rest_package.Unwrap⁔(ref w);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string Error(this ref wrapPreviousError w) => rest_package.Error⁔(ref w);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static @string Error(this ref wrapPreviousError w) => rest_package.Error⁔(ref w);
 }
 // </MethodForwarders>

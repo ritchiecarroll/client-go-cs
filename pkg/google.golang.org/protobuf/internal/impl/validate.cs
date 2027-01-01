@@ -533,8 +533,8 @@ State:
                 if (size > (uint64)len(b)) {
                     return (@out, ValidationInvalid);
                 }
-                var v = b.slice(0, (nint)(size));
-                b = b.slice((nint)(size));
+                var v = b.slice(0, size);
+                b = b.slice(size);
                 var exprᴛ5 = vi.typ;
                 var matchᴛ1 = false;
                 if (exprᴛ5 == validationTypeMessage) { matchᴛ1 = true;

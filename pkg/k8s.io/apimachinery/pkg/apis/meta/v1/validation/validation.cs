@@ -269,7 +269,7 @@ public static field.ErrorList ValidateTableOptions(ж<metav1.TableOptions> Ꮡop
     field.ErrorList allErrs = default;
     var exprᴛ1 = opts.IncludeObject;
     switch (ᐧ) {
-    case {} when exprᴛ1 == metav1.IncludeMetadata || exprᴛ1 == metav1.IncludeNone || exprᴛ1 == metav1.IncludeObject || exprᴛ1 == (metav1.IncludeObjectPolicy)(""u8): {
+    case {} when exprᴛ1 == metav1.IncludeMetadata || exprᴛ1 == metav1.IncludeNone || exprᴛ1 == metav1.IncludeObject || exprᴛ1 == ""u8: {
         break;
     }
     default: {
@@ -300,7 +300,7 @@ public static field.ErrorList ValidateManagedFields(slice<metav1.ManagedFieldsEn
         var fldPathΔ1 = fldPath.Index(i);
         var exprᴛ1 = fields.Operation;
         switch (ᐧ) {
-        case {} when exprᴛ1 == (metav1.ManagedFieldsOperationType)(""u8): {
+        case {} when exprᴛ1 == ""u8: {
             var err = field.Required(fldPathΔ1.Child("operation"), "must not be empty");
             if (coveredByDeclarative) {
                 err = err.MarkCoveredByDeclarative();

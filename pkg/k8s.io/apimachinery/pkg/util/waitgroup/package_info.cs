@@ -116,7 +116,7 @@ public static partial class waitgroup_package
 partial class waitgroupᴛRateLimitedSafeWaitGroup {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Add(this ж<RateLimitedSafeWaitGroup> Ꮡwg, nint delta) => waitgroup_package.Add⁔(Ꮡwg, delta);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Done(this ж<RateLimitedSafeWaitGroup> Ꮡwg) => waitgroup_package.Done⁔(Ꮡwg);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (nint, nint, error) Wait(this ж<RateLimitedSafeWaitGroup> Ꮡwg, RateLimiterFactoryFunc limiterFactory) => waitgroup_package.Wait⁔(Ꮡwg, limiterFactory);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (nint, nint, error) Wait(this ж<RateLimitedSafeWaitGroup> Ꮡwg, RateLimiterFactoryFunc limiterFactory) => waitgroup_package.Wait⁔(Ꮡwg, limiterFactory);
 }
 partial class waitgroupᴛSafeWaitGroup {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Add(this ж<SafeWaitGroup> Ꮡwg, nint delta) => waitgroup_package.Add⁔(Ꮡwg, delta);

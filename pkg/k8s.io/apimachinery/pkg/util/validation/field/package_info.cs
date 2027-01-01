@@ -161,7 +161,7 @@ partial class fieldᴛErrorList {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ErrorList RemoveCoveredByDeclarative(this ErrorList list) => field_package.RemoveCoveredByDeclarative⁔(list);
 }
 partial class fieldᴛErrorMatcher {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool Matches(this ErrorMatcher m, ж<Error> Ꮡwant, ж<Error> Ꮡgot) => field_package.Matches⁔(m, Ꮡwant, Ꮡgot);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static bool Matches(this ErrorMatcher m, ж<Error> Ꮡwant, ж<Error> Ꮡgot) => field_package.Matches⁔(m, Ꮡwant, Ꮡgot);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static @string normalizePath(this ErrorMatcher m, @string path) => field_package.normalizePath⁔(m, path);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string Render(this ErrorMatcher m, ж<Error> Ꮡe) => field_package.Render⁔(m, Ꮡe);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ErrorMatcher Exactly(this ErrorMatcher m) => field_package.Exactly⁔(m);

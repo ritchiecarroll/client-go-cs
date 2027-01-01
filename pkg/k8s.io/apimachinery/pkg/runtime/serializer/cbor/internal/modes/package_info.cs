@@ -143,19 +143,19 @@ public static partial class modes_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class modesᴛBufferProvider {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<buffer> Get(this ref BufferProvider b) => modes_package.Get⁔(ref b);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Put(this ref BufferProvider b, ж<buffer> Ꮡbuf) => modes_package.Put⁔(ref b, Ꮡbuf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static ж<buffer> Get(this ref BufferProvider b) => modes_package.Get⁔(ref b);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Put(this ref BufferProvider b, ж<buffer> Ꮡbuf) => modes_package.Put⁔(ref b, Ꮡbuf);
 }
 partial class modesᴛEncMode {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cbor.EncOptions options(this EncMode em) => modes_package.options⁔(em);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cbor.EncOptions options(this EncMode em) => modes_package.options⁔(em);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsDeterministic(this EncMode em) => modes_package.IsDeterministic⁔(em);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error MarshalTo(this EncMode em, any v, io.Writer w) => modes_package.MarshalTo⁔(em, v, w);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) Marshal(this EncMode em, any v) => modes_package.Marshal⁔(em, v);
 }
 partial class modesᴛTranscodeFunc {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error Transcode(this TranscodeFunc f, io.Writer dst, io.Reader src) => modes_package.Transcode⁔(f, dst, src);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error Transcode(this TranscodeFunc f, io.Writer dst, io.Reader src) => modes_package.Transcode⁔(f, dst, src);
 }
 partial class modesᴛtrailingLinefeedSuppressor {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Write(this ref trailingLinefeedSuppressor w, slice<byte> p) => modes_package.Write⁔(ref w, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Write(this ref trailingLinefeedSuppressor w, slice<byte> p) => modes_package.Write⁔(ref w, p);
 }
 // </MethodForwarders>

@@ -5,6 +5,7 @@
     <Platform Name="x86" />
   </Configurations>
   <Folder Name="/pkg/">
+    <Project Path="../../../../../github.com/google/uuid/github.com.google.uuid.csproj" />
     <Project Path="../../types/k8s.io.apimachinery.pkg.types.csproj" />
     <Project Path="k8s.io.apimachinery.pkg.util.uuid.csproj" DefaultStartup="true" />
   </Folder>

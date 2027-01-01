@@ -124,7 +124,9 @@ internal static void VisitKind⁔(/*this*/ ref convert c, ж<proto.Kind> Ꮡk) {
     }
 
     var evalᴛ2 = Ꮡk.of(proto.Kind.ᏑBaseSchema).GetExtensions();
-    (a.Map.ElementRelationship, err) = getMapElementRelationship(evalᴛ2);
+
+    var (ᴛ1, ᴛ2) = getMapElementRelationship(evalᴛ2);
+    (a.Map.ElementRelationship, err) = (ᴛ1, ᴛ2);
     if (err != nil) {
         c.reportError("%v", err);
     }

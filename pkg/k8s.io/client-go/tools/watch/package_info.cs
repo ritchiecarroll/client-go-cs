@@ -64,7 +64,7 @@ using System.Runtime.CompilerServices;
 
 // <GoSourcePositionMaps>
 [assembly: GoPositionMap("k8s.io/client-go@v0.37.0/tools/watch/informerwatcher.go", "informerwatcher.cs", "ACI6ggANKqKCgoKCyqKClIKmgoKmgoLmyqKCgoKClIKkpLiCggACEIKsgoKClOTc3IKIpgAGEKSC0oKWgoKClA==", "123-128:1;129-134:2;135-148:3;155-163:4", "", "36=NewCond/1/1/2", "166:21")]
-[assembly: GoPositionMap("k8s.io/client-go@v0.37.0/tools/watch/retrywatcher.go", "retrywatcher.cs", "ADt+gqyCpoKYpLaUAAgSkqaGtKQACgyivpS4poKmgoKEqoSUgpS4hpSqpqqCgqaEpoKEpoKUgrSCpIKCqKSCgrqmgoK6qIKCgqaUuIKCgoSmlIKCppaCqAACEpbYgrr+ooKUgoKkgqiigoKCpoK0gtiUloKogqiC", "302-318:1", "", "197=New/1/1/2,NewInternalError/1/1/2;206=Errorf/1/1/2,NewInternalError/1/1/2;257=Errorf/1/1/2,NewInternalError/1/1/2", "272:17,273:17,278:23,282:17")]
+[assembly: GoPositionMap("k8s.io/client-go@v0.37.0/tools/watch/retrywatcher.go", "retrywatcher.cs", "ADt+gqyCpoKYpLaUAAgSkqaGtKQACgyivpS4poKmgoKEqoSUgpS4hpSqpqqCgqaEpoKEpoKUgrSCpIKCqKSCgrqmgoK6qIKCgqaUuIKCgoSmlIKCppaCqAACEpbYgrr+ooKUgoKkgpiigoKCpoK0gtiUloKogqiC", "302-318:1", "", "197=New/1/1/2,NewInternalError/1/1/2;206=Errorf/1/1/2,NewInternalError/1/1/2;257=Errorf/1/1/2,NewInternalError/1/1/2", "272:17,273:17,278:23,281:17")]
 [assembly: GoPositionMap("k8s.io/client-go@v0.37.0/tools/watch/until.go", "until.cs", "AClWAAEaooKCgoSCgoKUgqaCgsSClJSCgpSCyNgAAhyigoKmAAIeooaQlpSCgqaCgqaCuKiChIKmgqY=", "132-132:1", "", "", "", "107:49,108:9")]
 // </GoSourcePositionMaps>
 
@@ -137,7 +137,7 @@ partial class watchᴛRetryWatcher {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (bool, time.Duration) doReceive(this ж<RetryWatcher> Ꮡrw, context.Context ctx) => watch_package.doReceive⁔(Ꮡrw, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void receive(this ж<RetryWatcher> Ꮡrw, context.Context ctx) => watch_package.receive⁔(Ꮡrw, ctx);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static /*<-*/channel<watch.Event> ResultChan(this ref RetryWatcher rw) => watch_package.ResultChan⁔(ref rw);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Stop(this ref RetryWatcher rw) => watch_package.Stop⁔(ref rw);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Stop(this ref RetryWatcher rw) => watch_package.Stop⁔(ref rw);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static /*<-*/channel<EmptyStruct> Done(this ref RetryWatcher rw) => watch_package.Done⁔(ref rw);
 }
 partial class watchᴛeventProcessor {

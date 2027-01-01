@@ -131,7 +131,7 @@ public static partial class consistencydetector_package
 // <MethodForwarders>
 partial class consistencydetectorᴛbyUID {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static nint Len(this byUID a) => consistencydetector_package.Len⁔(a);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static bool Less(this byUID a, nint i, nint j) => consistencydetector_package.Less⁔(a, i, j);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static bool Less(this byUID a, nint i, nint j) => consistencydetector_package.Less⁔(a, i, j);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void Swap(this byUID a, nint i, nint j) => consistencydetector_package.Swap⁔(a, i, j);
 }
 // </MethodForwarders>

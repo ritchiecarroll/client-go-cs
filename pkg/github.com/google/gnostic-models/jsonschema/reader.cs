@@ -287,7 +287,7 @@ internal static ж<int64> intValue⁔(/*this*/ ref Schema schema, ж<yaml.Node> 
         switch (ᐧ) {
         case {} when exprᴛ2 == "!!float"u8: {
             var (v2, _) = strconv.ParseFloat(v.Value, 64);
-            ref var v3 = ref heap<int64>((int64)v2, out var Ꮡv3);
+            ref var v3 = ref heap<int64>(trunc<int64>(v2), out var Ꮡv3);
             return Ꮡv3;
         }
         case {} when exprᴛ2 == "!!int"u8: {

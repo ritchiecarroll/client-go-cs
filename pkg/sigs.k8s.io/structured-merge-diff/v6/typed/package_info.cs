@@ -178,7 +178,7 @@ partial class typedᴛComparison {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsSame(this ref Comparison c) => typed_package.IsSame⁔(ref c);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static @string String(this ref Comparison c) => typed_package.String⁔(ref c);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Comparison> ExcludeFields(this ж<Comparison> Ꮡc, ж<fieldpath.Set> Ꮡfields) => typed_package.ExcludeFields⁔(Ꮡc, Ꮡfields);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<Comparison> FilterFields(this ж<Comparison> Ꮡc, fieldpath.Filter filter) => typed_package.FilterFields⁔(Ꮡc, filter);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static ж<Comparison> FilterFields(this ж<Comparison> Ꮡc, fieldpath.Filter filter) => typed_package.FilterFields⁔(Ꮡc, filter);
 }
 partial class typedᴛParseableType {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static bool IsValid(this ParseableType p) => typed_package.IsValid⁔(p);
@@ -230,8 +230,8 @@ partial class typedᴛcompareWalker {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ValidationErrors /*errs*/ doMap(this ж<compareWalker> Ꮡw, ж<schema.Map> Ꮡt) => typed_package.doMap⁔(Ꮡw, Ꮡt);
 }
 partial class typedᴛmergingWalker {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ValidationErrors /*errs*/ merge(this ж<mergingWalker> Ꮡw, Func<@string> prefixFn) => typed_package.merge⁔(Ꮡw, prefixFn);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void doLeaf(this ж<mergingWalker> Ꮡw) => typed_package.doLeaf⁔(Ꮡw);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ValidationErrors /*errs*/ merge(this ж<mergingWalker> Ꮡw, Func<@string> prefixFn) => typed_package.merge⁔(Ꮡw, prefixFn);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static void doLeaf(this ж<mergingWalker> Ꮡw) => typed_package.doLeaf⁔(Ꮡw);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ValidationErrors doScalar(this ж<mergingWalker> Ꮡw, ж<schema.Scalar> Ꮡt) => typed_package.doScalar⁔(Ꮡw, Ꮡt);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<mergingWalker> prepareDescent(this ref mergingWalker w, fieldpath.PathElement pe, schema.TypeRef tr) => typed_package.prepareDescent⁔(ref w, pe, tr);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void finishDescent(this ref mergingWalker w, ж<mergingWalker> Ꮡw2) => typed_package.finishDescent⁔(ref w, Ꮡw2);
@@ -257,7 +257,7 @@ partial class typedᴛreconcileWithSchemaWalker {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ValidationErrors /*errs*/ doMap(this ж<reconcileWithSchemaWalker> Ꮡv, ж<schema.Map> Ꮡt) => typed_package.doMap⁔(Ꮡv, Ꮡt);
 }
 partial class typedᴛremovingWalker {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ValidationErrors doScalar(this ref removingWalker w, ж<schema.Scalar> Ꮡt) => typed_package.doScalar⁔(ref w, Ꮡt);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static ValidationErrors doScalar(this ref removingWalker w, ж<schema.Scalar> Ꮡt) => typed_package.doScalar⁔(ref w, Ꮡt);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ValidationErrors /*errs*/ doList(this ж<removingWalker> Ꮡw, ж<schema.List> Ꮡt) => typed_package.doList⁔(Ꮡw, Ꮡt);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ValidationErrors doMap(this ж<removingWalker> Ꮡw, ж<schema.Map> Ꮡt) => typed_package.doMap⁔(Ꮡw, Ꮡt);
 }

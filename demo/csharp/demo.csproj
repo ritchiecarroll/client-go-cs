@@ -6,16 +6,9 @@
     <LangVersion>14</LangVersion>
     <ImplicitUsings>disable</ImplicitUsings>
     <InterceptorsNamespaces>$(InterceptorsNamespaces);go2cs.Interceptors</InterceptorsNamespaces>
-    <!-- Keeps the build small: no package debug symbols, and (below) no library copies its references beside its
-         own dll. A plain `dotnet build` of this project applies both. -->
+    <!-- Keeps the build small: no package debug symbols. -->
     <CopyDebugSymbolFilesFromPackages>false</CopyDebugSymbolFilesFromPackages>
   </PropertyGroup>
-
-  <ItemDefinitionGroup>
-    <ProjectReference>
-      <AdditionalProperties>CustomAfterMicrosoftCommonTargets=$(MSBuildThisFileDirectory)../no-library-copies.targets;CopyDebugSymbolFilesFromPackages=false</AdditionalProperties>
-    </ProjectReference>
-  </ItemDefinitionGroup>
 
   <ItemGroup>
     <PackageReference Include="go.lib" Version="$(GoStdLibVersion)" />

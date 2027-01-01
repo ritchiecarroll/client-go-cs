@@ -215,7 +215,7 @@ public static partial class testing_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class testingᴛEmbeddedTest {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void DeepCopyInto(this ref EmbeddedTest @in, ж<EmbeddedTest> Ꮡout) => testing_package.DeepCopyInto⁔(ref @in, Ꮡout);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void DeepCopyInto(this ref EmbeddedTest @in, ж<EmbeddedTest> Ꮡout) => testing_package.DeepCopyInto⁔(ref @in, Ꮡout);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<EmbeddedTest> DeepCopy(this ж<EmbeddedTest> Ꮡin) => testing_package.DeepCopy⁔(Ꮡin);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static runtime.Object DeepCopyObject(this ж<EmbeddedTest> Ꮡin) => testing_package.DeepCopyObject⁔(Ꮡin);
 }
@@ -276,12 +276,12 @@ partial class testingᴛInternalComplex {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static runtime.Object DeepCopyObject(this ж<InternalComplex> Ꮡin) => testing_package.DeepCopyObject⁔(Ꮡin);
 }
 partial class testingᴛInternalExtensionType {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void DeepCopyInto(this ref InternalExtensionType @in, ж<InternalExtensionType> Ꮡout) => testing_package.DeepCopyInto⁔(ref @in, Ꮡout);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void DeepCopyInto(this ref InternalExtensionType @in, ж<InternalExtensionType> Ꮡout) => testing_package.DeepCopyInto⁔(ref @in, Ꮡout);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<InternalExtensionType> DeepCopy(this ж<InternalExtensionType> Ꮡin) => testing_package.DeepCopy⁔(Ꮡin);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static runtime.Object DeepCopyObject(this ж<InternalExtensionType> Ꮡin) => testing_package.DeepCopyObject⁔(Ꮡin);
 }
 partial class testingᴛInternalOptionalExtensionType {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void DeepCopyInto(this ref InternalOptionalExtensionType @in, ж<InternalOptionalExtensionType> Ꮡout) => testing_package.DeepCopyInto⁔(ref @in, Ꮡout);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void DeepCopyInto(this ref InternalOptionalExtensionType @in, ж<InternalOptionalExtensionType> Ꮡout) => testing_package.DeepCopyInto⁔(ref @in, Ꮡout);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ж<InternalOptionalExtensionType> DeepCopy(this ж<InternalOptionalExtensionType> Ꮡin) => testing_package.DeepCopy⁔(Ꮡin);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static runtime.Object DeepCopyObject(this ж<InternalOptionalExtensionType> Ꮡin) => testing_package.DeepCopyObject⁔(Ꮡin);
 }
@@ -296,7 +296,7 @@ partial class testingᴛMockCacheableObject {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static schema.GroupVersionKind GroupVersionKind(this ref MockCacheableObject m) => testing_package.GroupVersionKind⁔(ref m);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void SetGroupVersionKind(this ref MockCacheableObject m, schema.GroupVersionKind gvk) => testing_package.SetGroupVersionKind⁔(ref m, gvk);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (slice<byte>, error) Marshal(this ref MockCacheableObject _) => testing_package.Marshal⁔(ref _);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static error CacheEncode(this ж<MockCacheableObject> Ꮡm, runtime.Identifier id, Func<runtime.Object, io.Writer, error> encode, io.Writer w) => testing_package.CacheEncode⁔(Ꮡm, id, encode, w);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static error CacheEncode(this ж<MockCacheableObject> Ꮡm, runtime.Identifier id, Func<runtime.Object, io.Writer, error> encode, io.Writer w) => testing_package.CacheEncode⁔(Ꮡm, id, encode, w);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static runtime.Object GetObject(this ж<MockCacheableObject> Ꮡm) => testing_package.GetObject⁔(Ꮡm);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static slice<runtime.Identifier> interceptedCalls(this ref MockCacheableObject m) => testing_package.interceptedCalls⁔(ref m);
 }
@@ -360,6 +360,6 @@ partial class testingᴛnoncacheableTestObject {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void SetGroupVersionKind(this ref noncacheableTestObject o, schema.GroupVersionKind gvk) => testing_package.SetGroupVersionKind⁔(ref o, gvk);
 }
 partial class testingᴛtestBuffer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (nint, error) Write(this ref testBuffer b, slice<byte> p) => testing_package.Write⁔(ref b, p);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (nint, error) Write(this ref testBuffer b, slice<byte> p) => testing_package.Write⁔(ref b, p);
 }
 // </MethodForwarders>

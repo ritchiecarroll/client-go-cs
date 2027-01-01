@@ -174,7 +174,8 @@ internal static error marshalSingular⁔(/*this*/ encoder e, protoreflect.Value 
     var kind = fd.Kind();
     switch (kind) {
     case var ᴛ when ᴛ == protoreflect.BoolKind: {
-        e.Encoder.WriteBool(val.Bool());
+        var evalᴛ1 = val.Bool();
+        e.Encoder.WriteBool(evalᴛ1);
         break;
     }
     case var ᴛ when ᴛ == protoreflect.StringKind: {
@@ -186,37 +187,43 @@ internal static error marshalSingular⁔(/*this*/ encoder e, protoreflect.Value 
         break;
     }
     case var ᴛ when ᴛ == protoreflect.Int32Kind || ᴛ == protoreflect.Int64Kind || ᴛ == protoreflect.Sint32Kind || ᴛ == protoreflect.Sint64Kind || ᴛ == protoreflect.Sfixed32Kind || ᴛ == protoreflect.Sfixed64Kind: {
-        e.Encoder.WriteInt(val.Int());
+        var evalᴛ2 = val.Int();
+        e.Encoder.WriteInt(evalᴛ2);
         break;
     }
     case var ᴛ when ᴛ == protoreflect.Uint32Kind || ᴛ == protoreflect.Uint64Kind || ᴛ == protoreflect.Fixed32Kind || ᴛ == protoreflect.Fixed64Kind: {
-        e.Encoder.WriteUint(val.Uint());
+        var evalᴛ3 = val.Uint();
+        e.Encoder.WriteUint(evalᴛ3);
         break;
     }
     case var ᴛ when ᴛ == protoreflect.FloatKind: {
-        e.Encoder.WriteFloat(val.Float(), 32);
+        var evalᴛ4 = val.Float();
+        e.Encoder.WriteFloat(evalᴛ4, 32);
         break;
     }
     case var ᴛ when ᴛ == protoreflect.DoubleKind: {
-        e.Encoder.WriteFloat(val.Float(), 64);
+        var evalᴛ5 = val.Float();
+        e.Encoder.WriteFloat(evalᴛ5, 64);
         break;
     }
     case var ᴛ when ᴛ == protoreflect.BytesKind: {
-        e.Encoder.WriteString((@string)val.Bytes());
+        var evalᴛ6 = val.Bytes();
+        e.Encoder.WriteString((@string)evalᴛ6);
         break;
     }
     case var ᴛ when ᴛ == protoreflect.EnumKind: {
         var num = val.Enum();
         var desc = fd.Enum().Values().ByNumber(num); if (desc != nil) {
-            e.Encoder.WriteLiteral((@string)desc.Name());
+            var evalᴛ7 = desc.Name();
+            e.Encoder.WriteLiteral((@string)evalᴛ7);
         } else {
             e.Encoder.WriteInt((int64)num);
         }
         break;
     }
     case var ᴛ when ᴛ == protoreflect.MessageKind || ᴛ == protoreflect.GroupKind: {
-        var evalᴛ1 = val.Message();
-        return e.marshalMessage(evalᴛ1, true);
+        var evalᴛ8 = val.Message();
+        return e.marshalMessage(evalᴛ8, true);
     }
     default: {
         throw panic(fmt.Sprintf("%v has unknown kind: %v"u8, fd.FullName(), kind));
@@ -272,7 +279,8 @@ internal static void marshalUnknown⁔(/*this*/ encoder e, slice<byte> b) {
     while (len(b) > 0) {
         var (num, wtype, n) = protowire.ConsumeTag(b);
         b = b.slice(n);
-        e.Encoder.WriteName(strconv.FormatInt((int64)num, dec));
+        var evalᴛ1 = strconv.FormatInt((int64)num, dec);
+        e.Encoder.WriteName(evalᴛ1);
 
         switch (wtype) {
         case var ᴛ when ᴛ == protowire.VarintType: {
@@ -284,13 +292,15 @@ internal static void marshalUnknown⁔(/*this*/ encoder e, slice<byte> b) {
         case var ᴛ when ᴛ == protowire.Fixed32Type: {
             uint32 v = default;
             (v, n) = protowire.ConsumeFixed32(b);
-            e.Encoder.WriteLiteral("0x"u8 + strconv.FormatUint((uint64)v, hex));
+            var evalᴛ2 = strconv.FormatUint((uint64)v, hex);
+            e.Encoder.WriteLiteral("0x"u8 + evalᴛ2);
             break;
         }
         case var ᴛ when ᴛ == protowire.Fixed64Type: {
             uint64 v = default;
             (v, n) = protowire.ConsumeFixed64(b);
-            e.Encoder.WriteLiteral("0x"u8 + strconv.FormatUint(v, hex));
+            var evalᴛ3 = strconv.FormatUint(v, hex);
+            e.Encoder.WriteLiteral("0x"u8 + evalᴛ3);
             break;
         }
         case var ᴛ when ᴛ == protowire.BytesType: {

@@ -278,15 +278,14 @@ internal static void receive⁔(/*this*/ ж<RetryWatcher> Ꮡrw, context.Context
     defer((ᴛ0, ᴛ1) => ᴛ0.Info(ᴛ1), loggerʗ1.V(4), (@string)"Stopping RetryWatcher", ref ᒐ);
 
     (ctx, var cancel) = context.WithCancel(ctx);
-    var cancelʗ1 = cancel;
-    defer(() => cancelʗ1(), ref ᒐ);
+    defer(ᴛ0 => ᴛ0(), cancel, ref ᒐ);
 
-    var cancelʗ2 = cancel;
+    var cancelʗ1 = cancel;
     var loggerʗ2 = logger;
     wait.NonSlidingUntilWithContext(ctx, [GoFunc("(*RetryWatcher).receive.func1")] (context.Context ctxΔ1) => {
         var (done, retryAfter) = Ꮡrw.doReceive(ctxΔ1);
         if (done) {
-            cancelʗ2();
+            cancelʗ1();
             return;
         }
 

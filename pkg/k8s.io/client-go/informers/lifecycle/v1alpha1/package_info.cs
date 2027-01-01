@@ -105,9 +105,9 @@ public static partial class v1alpha1_package
     internal partial struct evictionRequestTypedInformerAdapter {}
     internal partial struct evictionTypedInformerAdapter {}
     internal partial struct version {}
-    [GoLocalName("EvictionIndexInformer")] public partial interface EvictionIndexInformerᴅ {}
+    [GoLocalName("EvictionIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.lifecycle.v1alpha1_package.Eviction>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.lifecycle.v1alpha1_package.Eviction>>>))] public partial interface EvictionIndexInformerᴅ {}
     public partial interface EvictionInformer {}
-    [GoLocalName("EvictionRequestIndexInformer")] public partial interface EvictionRequestIndexInformerᴅ {}
+    [GoLocalName("EvictionRequestIndexInformer", Stored = typeof(global::go.k8s.io.client_go.tools.cache_package.TypedSharedIndexInformer<global::go.ж<global::go.k8s.io.api.lifecycle.v1alpha1_package.EvictionRequest>, global::go.k8s.io.client_go.tools.cache_package.ObjectΔshapeDyn<global::go.ж<global::go.k8s.io.api.lifecycle.v1alpha1_package.EvictionRequest>>>))] public partial interface EvictionRequestIndexInformerᴅ {}
     public partial interface EvictionRequestInformer {}
     public partial interface Interface {}
     public partial interface TypedEvictionInformer {}
@@ -155,16 +155,16 @@ public static partial class v1alpha1_package
 // the body's frame as the Go method.
 // <MethodForwarders>
 partial class v1alpha1ᴛevictionInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref evictionInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<evictionInformer> Ꮡf) => v1alpha1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static EvictionIndexInformer TypedInformer(this ж<evictionInformer> Ꮡf) => v1alpha1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static lifecyclev1alpha1.EvictionLister Lister(this ж<evictionInformer> Ꮡf) => v1alpha1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref evictionInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<evictionInformer> Ꮡf) => v1alpha1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static EvictionIndexInformer TypedInformer(this ж<evictionInformer> Ꮡf) => v1alpha1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static lifecyclev1alpha1.EvictionLister Lister(this ж<evictionInformer> Ꮡf) => v1alpha1_package.Lister⁔(Ꮡf);
 }
 partial class v1alpha1ᴛevictionRequestInformer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer defaultInformer(this ref evictionRequestInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha1_package.defaultInformer⁔(ref f, client, resyncPeriod);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static cache.SharedIndexInformer Informer(this ж<evictionRequestInformer> Ꮡf) => v1alpha1_package.Informer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static EvictionRequestIndexInformer TypedInformer(this ж<evictionRequestInformer> Ꮡf) => v1alpha1_package.TypedInformer⁔(Ꮡf);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static lifecyclev1alpha1.EvictionRequestLister Lister(this ж<evictionRequestInformer> Ꮡf) => v1alpha1_package.Lister⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer defaultInformer(this ref evictionRequestInformer f, kubernetes.Interface client, time.Duration resyncPeriod) => v1alpha1_package.defaultInformer⁔(ref f, client, resyncPeriod);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static cache.SharedIndexInformer Informer(this ж<evictionRequestInformer> Ꮡf) => v1alpha1_package.Informer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static EvictionRequestIndexInformer TypedInformer(this ж<evictionRequestInformer> Ꮡf) => v1alpha1_package.TypedInformer⁔(Ꮡf);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static lifecyclev1alpha1.EvictionRequestLister Lister(this ж<evictionRequestInformer> Ꮡf) => v1alpha1_package.Lister⁔(Ꮡf);
 }
 partial class v1alpha1ᴛevictionRequestTypedInformerAdapter {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static EvictionRequestIndexInformer TypedInformer(this ref evictionRequestTypedInformerAdapter a) => v1alpha1_package.TypedInformer⁔(ref a);

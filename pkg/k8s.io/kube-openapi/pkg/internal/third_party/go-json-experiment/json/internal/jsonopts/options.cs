@@ -73,36 +73,36 @@ public static (T, bool) GetOption<T>(Options opts, Func<T, Options> setter) {
     case jsonflags.Bools opt: {
         var v = structOpts.Flags.Get(opt);
         var okΔ1 = structOpts.Flags.Has(opt);
-        return (((any)v)._<T>(), okΔ1);
+        return (((any)v)._<T>([]), okΔ1);
     }
     case Indent opt: {
         if (!structOpts.Flags.Has(jsonflags.Indent)) {
             return (zero, false);
         }
-        return (((any)structOpts.Indent)._<T>(), true);
+        return (((any)structOpts.Indent)._<T>([]), true);
     }
     case IndentPrefix opt: {
         if (!structOpts.Flags.Has(jsonflags.IndentPrefix)) {
             return (zero, false);
         }
-        return (((any)structOpts.IndentPrefix)._<T>(), true);
+        return (((any)structOpts.IndentPrefix)._<T>([]), true);
     }
     case ByteLimit opt: {
         if (!structOpts.Flags.Has(jsonflags.ByteLimit)) {
             return (zero, false);
         }
-        return (((any)structOpts.ByteLimit)._<T>(), true);
+        return (((any)structOpts.ByteLimit)._<T>([]), true);
     }
     case DepthLimit opt: {
         if (!structOpts.Flags.Has(jsonflags.DepthLimit)) {
             return (zero, false);
         }
-        return (((any)structOpts.DepthLimit)._<T>(), true);
+        return (((any)structOpts.DepthLimit)._<T>([]), true);
     }
     default: {
         var opt = switchᴛ1;
         var (v, okΔ2) = GetUnknownOption(structOpts.Value, opt);
-        return (v._<T>(), okΔ2);
+        return (v._<T>([]), okΔ2);
     }}
 }
 

@@ -139,7 +139,7 @@ internal static (ж<Δhttp.Response>, error) roundTripViaPool⁔(/*this*/ ref Tr
                     }
                     var backoff = (float64)(((nuint)1).Lsh(((nuint)retry - 1)));
                     backoff += backoff * (0.1D * mathrand.Float64());
-                    var d = time.Second * ((time.Duration)(int64)backoff);
+                    var d = time.Second * ((time.Duration)trunc<int64>(backoff));
                     var tm = time.NewTimer(d);
                     var selᴛ78 = tm.C;
                     var selᴛ79 = req.Context().Done();

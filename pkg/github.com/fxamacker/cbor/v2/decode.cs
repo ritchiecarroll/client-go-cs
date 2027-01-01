@@ -1246,7 +1246,7 @@ internal static (time.Time, bool, error) parseToTime⁔(/*this*/ ref decoder d) 
                     errorMsg: fmt.Sprintf("%v overflows Go's int64"u8, f)
                 ))));
             }
-            return (time.Unix((int64)seconds, (int64)(fractional * 1e9D)), true, default);
+            return (time.Unix(trunc<int64>(seconds), trunc<int64>(fractional * 1e9D)), true, default);
         }
         default: {
             return (new time.Time(), false, new UnmarshalTypeErrorжerror(Ꮡ(new UnmarshalTypeError(CBORType: t.String(), ΔGoType: typeTime.String()))));

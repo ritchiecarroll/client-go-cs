@@ -154,10 +154,10 @@ partial class socksᴛConn {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static net.Addr BoundAddr(this ж<Conn> Ꮡc) => socks_package.BoundAddr⁔(Ꮡc);
 }
 partial class socksᴛDialer {
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (net.Addr, error ctxErr) connect(this ж<Dialer> Ꮡd, context.Context ctx, net.Conn c, @string address) => socks_package.connect⁔(Ꮡd, ctx, c, address);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (net.Conn, error) DialContext(this ж<Dialer> Ꮡd, context.Context ctx, @string network, @string address) => socks_package.DialContext⁔(Ꮡd, ctx, network, address);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] internal static (net.Addr, error ctxErr) connect(this ж<Dialer> Ꮡd, context.Context ctx, net.Conn c, @string address) => socks_package.connect⁔(Ꮡd, ctx, c, address);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (net.Conn, error) DialContext(this ж<Dialer> Ꮡd, context.Context ctx, @string network, @string address) => socks_package.DialContext⁔(Ꮡd, ctx, network, address);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (net.Addr, error) DialWithConn(this ж<Dialer> Ꮡd, context.Context ctx, net.Conn c, @string network, @string address) => socks_package.DialWithConn⁔(Ꮡd, ctx, c, network, address);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static (net.Conn, error) Dial(this ж<Dialer> Ꮡd, @string network, @string address) => socks_package.Dial⁔(Ꮡd, network, address);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static (net.Conn, error) Dial(this ж<Dialer> Ꮡd, @string network, @string address) => socks_package.Dial⁔(Ꮡd, network, address);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static error validateTarget(this ref Dialer d, @string network, @string address) => socks_package.validateTarget⁔(ref d, network, address);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static (net.Addr proxy, net.Addr dst, error err) pathAddrs(this ref Dialer d, @string address) => socks_package.pathAddrs⁔(ref d, address);
 }

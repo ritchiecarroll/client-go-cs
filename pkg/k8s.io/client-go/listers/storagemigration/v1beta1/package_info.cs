@@ -69,7 +69,7 @@ public static partial class v1beta1_package
     // <TypeAccessibility>
     internal partial struct storageVersionMigrationLister {}
     public partial interface StorageVersionMigrationLister {}
-    [GoLocalName("StorageVersionMigrationListerExpansion")] public partial interface StorageVersionMigrationListerExpansionᴅ {}
+    [GoLocalName("StorageVersionMigrationListerExpansion", Stored = typeof(object))] public partial interface StorageVersionMigrationListerExpansionᴅ {}
     // </TypeAccessibility>
 
     // Go initializes an imported package before the importing package, for every import

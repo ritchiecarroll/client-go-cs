@@ -125,9 +125,9 @@ public static partial class adapters_package
 // <MethodForwarders>
 partial class adaptersᴛRegistrar {
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void ClearCache(this ж<Registrar> Ꮡr) => adapters_package.ClearCache⁔(Ꮡr);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void Reset(this ж<Registrar> Ꮡr) => adapters_package.Reset⁔(Ꮡr);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static void Reset(this ж<Registrar> Ꮡr) => adapters_package.Reset⁔(Ꮡr);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static void RegisterFor(this ж<Registrar> Ꮡr, ifaces.RegistryEntry entry) => adapters_package.RegisterFor⁔(Ꮡr, entry);
-    [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] public static ifaces.Adapter AdapterFor(this ж<Registrar> Ꮡr, ifaces.Capability capability, any value) => adapters_package.AdapterFor⁔(Ꮡr, capability, value);
+    [MethodImpl(MethodImplOptions.NoInlining), StackTraceHidden, DebuggerStepThrough, global::System.Security.DynamicSecurityMethod] public static ifaces.Adapter AdapterFor(this ж<Registrar> Ꮡr, ifaces.Capability capability, any value) => adapters_package.AdapterFor⁔(Ꮡr, capability, value);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static void clearCache(this ref Registrar r) => adapters_package.clearCache⁔(ref r);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<ifaces.RegistryEntry> findFirstFor(this ж<Registrar> Ꮡr, ifaces.Capability capability, any value) => adapters_package.findFirstFor⁔(Ꮡr, capability, value);
     [MethodImpl(MethodImplOptions.AggressiveInlining), StackTraceHidden, DebuggerStepThrough] internal static ж<ifaces.RegistryEntry> findFirstInRegistryFor(this ж<Registrar> Ꮡr, registry reg, map<reflect.Type, ж<ifaces.RegistryEntry>> cache, ifaces.Capability capability, any value) => adapters_package.findFirstInRegistryFor⁔(Ꮡr, reg, cache, capability, value);

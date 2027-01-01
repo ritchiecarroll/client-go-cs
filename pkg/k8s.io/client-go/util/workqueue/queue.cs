@@ -67,7 +67,7 @@ internal static T /*item*/ Pop⁔<T>(/*this*/ ref queue<T> q) {
 
     item = (q)[0].ΔCopy();
 
-    (q)[0] = @new<T>().ValueSlot;
+    assign(ref (q)[0], @new<T>().ValueSlot);
     q = (q)[1..];
 
     return item;
